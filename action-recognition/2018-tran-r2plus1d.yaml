@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: A Closer Look at Spatiotemporal Convolutions for Action Recognition
+  authors:
+  - Du Tran
+  - Heng Wang
+  - Lorenzo Torresani
+  - Jamie Ray
+  - Yann LeCun
+  - Manohar Paluri
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00675
+  arxiv: '1711.11248'
+method: R(2+1)D
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: R(2+1)D-Two-Stream
+  protocol_stated: Validation set. RGB and optical flow. Pretrained on Sports1M. 34-layer R(2+1)D, center crop, 10 clips, 112 x 112, scores of the RGB and the optical flow network averaged, Farneback flow, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 75.4
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: R(2+1)D-RGB
+  protocol_stated: Validation set. RGB only. Pretrained on Sports1M. 34-layer R(2+1)D, center crop, 10 clips, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 74.3
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: R(2+1)D-Two-Stream
+  protocol_stated: Validation set. RGB and optical flow. No pretraining. 34-layer R(2+1)D, center crop, 10 clips, 112 x 112, scores of the RGB and the optical flow network averaged, Farneback flow, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 73.9
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: R(2+1)D-RGB
+  protocol_stated: Validation set. RGB only. No pretraining. 34-layer R(2+1)D, center crop, 10 clips, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 72.0
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v3. The rows with optical flow only (67.5 from scratch and 68.5 pretrained on Sports-1M) are left out because of the limit of four. Also reported and not recorded: a study of 18-layer networks with other spatiotemporal convolutions on Kinetics (Table 2), Sports-1M, UCF101, HMDB51, clip-level accuracy. The clip length of the models in Table 5 is not printed.'

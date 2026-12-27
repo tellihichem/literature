@@ -1,0 +1,63 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ViViT: A Video Vision Transformer'
+  authors:
+  - Anurag Arnab
+  - Mostafa Dehghani
+  - Georg Heigold
+  - Chen Sun
+  - Mario Lučić
+  - Cordelia Schmid
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.00676
+  arxiv: '2103.15691'
+method: ViViT
+taxonomy:
+  task: action-recognition
+code: https://github.com/google-research/scenic
+weights: https://github.com/google-research/scenic
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: ViViT-H/14x2 (JFT)
+  protocol_stated: Split not stated. RGB only. Pretrained on JFT. ViViT-H/14x2, 3 crops, 4 clips (views 4 x 3), 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 84.9
+  source: Table 6 (a)
+  checked: false
+- dataset: Kinetics-400
+  method: ViViT-L/16x2 FE (JFT)
+  protocol_stated: Split not stated. RGB only. Pretrained on JFT. ViViT-L/16x2 Factorised Encoder, 3 crops, 1 clip (views 1 x 3), 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 83.5
+  source: Table 6 (a)
+  checked: false
+- dataset: Kinetics-400
+  method: ViViT-L/16x2 FE
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. ViViT-L/16x2 Factorised Encoder, 3 crops, 1 clip (views 1 x 3), 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 81.7
+  source: Table 6 (a)
+  checked: false
+- dataset: Kinetics-400
+  method: ViViT-L/16x2 FE
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. ViViT-L/16x2 Factorised Encoder, 1 crop, 1 clip (views 1 x 1), 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 80.6
+  source: Table 6 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: ViViT-L/16x2 FE
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K and Kinetics-400. ViViT-L/16x2 Factorised Encoder, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 65.9
+  source: Table 6 (e)
+  checked: false
+notes: 'Read arXiv v2. The paper never names the split of Kinetics-400 or Something-Something v2. Table 6 does not print the number of input frames; the TFLOPs of one view of ViViT-L/16x2 FE on Kinetics-400 equal those that Section 4.2 gives for the model with 128 frames. Also reported and not recorded: Kinetics-600, Moments in Time, Epic Kitchens 100, ablations on Kinetics-400 with other model variants and with 320 x 320 crops, top-5 accuracy.'

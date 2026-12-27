@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'STM: SpatioTemporal and Motion Encoding for Action Recognition'
+  authors:
+  - Boyuan Jiang
+  - Mengmeng Wang
+  - Weihao Gan
+  - Wei Wu
+  - Junjie Yan
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00209
+  arxiv: '1908.02486'
+method: STM
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 16 frames, 3 spatial crops, 10 temporal clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 73.7
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 16 frames, 3 spatial crops, 10 temporal clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 64.2
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 8 frames, 3 spatial crops, 10 temporal clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 62.3
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Test set. RGB only. Pretrained on ImageNet. ResNet-50, 16 frames, 3 spatial crops, 10 temporal clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 63.5
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Test set. RGB only. Pretrained on ImageNet. ResNet-50, 8 frames, 3 spatial crops, 10 temporal clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 61.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: Something-Something V1 (also with a single center crop), Jester, UCF-101, HMDB-51 and ablations on Something-Something V1.'

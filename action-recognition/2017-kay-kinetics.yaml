@@ -1,0 +1,61 @@
+schema: literature/1
+paper:
+  type: dataset
+  title: The Kinetics Human Action Video Dataset
+  authors:
+  - Will Kay
+  - Joao Carreira
+  - Karen Simonyan
+  - Brian Zhang
+  - Chloe Hillier
+  - Sudheendra Vijayanarasimhan
+  - Fabio Viola
+  - Tim Green
+  - Trevor Back
+  - Paul Natsev
+  - Mustafa Suleyman
+  - Andrew Zisserman
+  year: 2017
+  venue: null
+  doi: null
+  arxiv: '1705.06950'
+method: null
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: ConvNet+LSTM
+  protocol_stated: Test set. RGB only. No pretraining. ResNet-50, 50 frames at test time, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 57.0
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: Two-Stream
+  protocol_stated: Test set. RGB only. No pretraining. ResNet-50, RGB stream alone, 25 frames at test time, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 56.0
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: Two-Stream
+  protocol_stated: Test set. RGB and optical flow. No pretraining. ResNet-50, 25 RGB frames and 250 flow frames at test time, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 61.0
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: 3D-ConvNet
+  protocol_stated: Test set. RGB only. No pretraining. Variation of C3D, 240 frames at test time in clips of 16 frames, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 56.1
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. The paper introduces the Kinetics dataset with 400 classes and trains three baselines on it. Also reported and not recorded: the flow stream alone (49.5 top-1 on Kinetics), UCF-101, HMDB-51, top-5 accuracy and the accuracy of single classes. Section 4.4 and Table 4 say that the models are trained from scratch for Kinetics, while a remark in Section 4.5 calls the 3D-ConvNet the only baseline without ImageNet pretraining.'

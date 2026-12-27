@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: An Image is Worth 16x16 Words, What is a Video Worth?
+  authors:
+  - Gilad Sharir
+  - Asaf Noy
+  - Lihi Zelnik-Manor
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2103.13915'
+method: STAM
+taxonomy:
+  task: action-recognition
+code: https://github.com/Alibaba-MIIL/STAM
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: STAM (64 Frames)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT-B, 64 frames, 1 view, center crop, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 80.5
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: STAM (16 Frames)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT-B, 16 frames, 1 view, center crop, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 79.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the ablation rows on Kinetics-400 with 4, 8 and 32 frames and with TResNet and ResNet50 backbones, UCF101 and Charades. Table 2 prints 77.8 for ViT with the temporal transformer at 270 GFLOPs, and Tables 1, 3 and 4 print 79.3 for the model with 16 frames at the same cost.'

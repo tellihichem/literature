@@ -1,0 +1,89 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TEINet: Towards an Efficient Architecture for Video Recognition'
+  authors:
+  - Zhaoyang Liu
+  - Donghao Luo
+  - Yabiao Wang
+  - Limin Wang
+  - Ying Tai
+  - Chengjie Wang
+  - Jilin Li
+  - Feiyue Huang
+  - Tong Lu
+  year: 2020
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v34i07.6836
+  arxiv: '1911.09435'
+method: TEINet
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. ResNet-50, 8 frames, 3 crops, 10 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 74.9
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. ResNet-50, 16 frames, 3 crops, 10 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 76.2
+  source: Table 5
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 8 frames, 3 crops, 10 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 64.0
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Test set. RGB only. Pretrained on ImageNet. ResNet-50, 8 frames, 3 crops, 10 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 62.7
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 16 frames, center crop, 1 clip.
+  protocol_id: null
+  metric: accuracy
+  value: 62.1
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 16 frames, 3 crops, 10 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 64.7
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Test set. RGB only. Pretrained on ImageNet. ResNet-50, 16 frames, 3 crops, 10 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 63.0
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, ensemble of the 16-frame and the 8-frame model.
+  protocol_id: null
+  metric: accuracy
+  value: 66.5
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Test set. RGB only. Pretrained on ImageNet. ResNet-50, ensemble of the 16-frame and the 8-frame model.
+  protocol_id: null
+  metric: accuracy
+  value: 64.6
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the row with 8 frames and one clip on Something-Something V2 (61.3 on the validation set), Something-Something V1, UCF101, HMDB51 and top-5 accuracy. Table 4 has one column for the validation set and one for the test set of Something-Something V2. The split of Kinetics-400 is not named.'

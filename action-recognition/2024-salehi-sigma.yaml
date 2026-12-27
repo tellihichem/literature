@@ -1,0 +1,80 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SIGMA: Sinkhorn-Guided Masked Video Modeling'
+  authors:
+  - Mohammadreza Salehi
+  - Michael Dorkenwald
+  - Fida Mohammad Thoker
+  - Efstratios Gavves
+  - Cees G. M. Snoek
+  - Yuki M. Asano
+  year: 2024
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-72691-0_17
+  arxiv: '2407.15447'
+  coverage: partial
+method: SIGMA
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: SIGMA-DINO (ViT-B)
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. ViT-B, 16 frames, 224 x 224, self-supervised pretraining for 800 epochs, frozen DINO projection network with IN-1K as extra data, full finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 81.6
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: SIGMA-MLP (ViT-B)
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. ViT-B, 16 frames, 224 x 224, self-supervised pretraining for 800 epochs, MLP projection network, full finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 80.2
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: SIGMA-DINO (ViT-S)
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. ViT-S, 16 frames, 224 x 224, self-supervised pretraining for 800 epochs, frozen DINO projection network with IN-1K as extra data, full finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 79.4
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: SIGMA-MLP (ViT-B)
+  protocol_stated: Split not stated. RGB only. Pretrained on Something-Something V2. ViT-B, 16 frames, 224 x 224, self-supervised pretraining for 800 epochs with motion guided masking, MLP projection network, full finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 71.2
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: SIGMA-DINO (ViT-B)
+  protocol_stated: Split not stated. RGB only. Pretrained on Something-Something V2. ViT-B, 16 frames, 224 x 224, self-supervised pretraining for 800 epochs with motion guided masking, frozen DINO projection network with IN-1K as extra data, full finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 71.2
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: SIGMA-DINO (ViT-B)
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. ViT-B, 16 frames, 224 x 224, self-supervised pretraining for 800 epochs, frozen DINO projection network with IN-1K as extra data, full finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 71.1
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: SIGMA-DINO (ViT-B)
+  protocol_stated: Split not stated. RGB only. Pretrained on Something-Something V2. ViT-B, 16 frames, 224 x 224, self-supervised pretraining for 800 epochs, frozen DINO projection network with IN-1K as extra data, full finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 70.9
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The part on full finetuning on Kinetics-400 and Something-Something V2 was read for this file. Also reported and not recorded: four more own rows on Something-Something V2 with lower values, linear probing of the frozen backbone, unsupervised video object segmentation, and the SEVERE benchmark with UCF101, FineGym and Charades. The SEVERE table prints 70.9 for the SIGMA-DINO model that was pretrained on Kinetics-400 on Something-Something V2, and Table 2 prints 71.1. Table 3 prints 87M parameters for ViT-S, and Table 2 prints 22M.'

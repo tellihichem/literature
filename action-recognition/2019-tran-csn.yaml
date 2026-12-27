@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: Video Classification with Channel-Separated Convolutional Networks
+  authors:
+  - Du Tran
+  - Heng Wang
+  - Lorenzo Torresani
+  - Matt Feiszli
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00565
+  arxiv: '1904.02811'
+method: CSN
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/VMZ
+weights: https://github.com/facebookresearch/VMZ
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: ir-CSN-152
+  protocol_stated: Validation set. RGB only. Pretrained on IG-65M. ir-CSN-152, 32 frames with sampling rate 2, 30 crops.
+  protocol_id: null
+  metric: accuracy
+  value: 82.6
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: ip-CSN-152
+  protocol_stated: Validation set. RGB only. Pretrained on IG-65M. ip-CSN-152, 32 frames with sampling rate 2, 30 crops.
+  protocol_id: null
+  metric: accuracy
+  value: 82.5
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: ip-CSN-152
+  protocol_stated: Validation set. RGB only. Pretrained on Sports1M. ip-CSN-152, 32 frames with sampling rate 2, 30 crops.
+  protocol_id: null
+  metric: accuracy
+  value: 79.2
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: ir-CSN-152
+  protocol_stated: Validation set. RGB only. Pretrained on Sports1M. ir-CSN-152, 32 frames with sampling rate 2, 30 crops.
+  protocol_id: null
+  metric: accuracy
+  value: 79.0
+  source: Table 5
+  checked: false
+notes: Read arXiv v4. On Kinetics-400 the models without pretraining (76.2 to 77.8) and the 101-layer models from Sports1M (78.1 and 78.5) are left out because of the limit of four variants. The Something-Something values are on version 1 and are not recorded. Sports1M, top-5 accuracy and the ablation rows with 8 frames are also reported and not recorded.

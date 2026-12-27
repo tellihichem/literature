@@ -1,0 +1,72 @@
+schema: literature/1
+paper:
+  type: method
+  title: Multiview Transformers for Video Recognition
+  authors:
+  - Shen Yan
+  - Xuehan Xiong
+  - Anurag Arnab
+  - Zhichao Lu
+  - Mi Zhang
+  - Chen Sun
+  - Cordelia Schmid
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00333
+  arxiv: '2201.04288'
+method: MTV
+taxonomy:
+  task: action-recognition
+code: https://github.com/google-research/scenic
+weights: https://github.com/google-research/scenic
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: MTV-H (WTS 280p)
+  protocol_stated: Split not stated. RGB only. Pretrained on WTS. H/2+B/4+S/8+Ti/16, 32 frames with stride 2, 4 temporal x 3 spatial views, 280 x 280.
+  protocol_id: null
+  metric: accuracy
+  value: 89.9
+  source: Table 2 (a)
+  checked: false
+- dataset: Kinetics-400
+  method: MTV-H (WTS)
+  protocol_stated: Split not stated. RGB only. Pretrained on WTS. H/2+B/4+S/8+Ti/16, 32 frames with stride 2, 4 temporal x 3 spatial views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 89.1
+  source: Table 2 (a)
+  checked: false
+- dataset: Kinetics-400
+  method: MTV-H (JFT)
+  protocol_stated: Split not stated. RGB only. Pretrained on JFT-300M. H/2+B/4+S/8+Ti/16, 32 frames with stride 2, 4 temporal x 3 spatial views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 85.8
+  source: Table 2 (a)
+  checked: false
+- dataset: Kinetics-400
+  method: MTV-L (JFT)
+  protocol_stated: Split not stated. RGB only. Pretrained on JFT-300M. L/2+B/4+S/8+Ti/16, 32 frames with stride 2, 4 temporal x 3 spatial views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 84.3
+  source: Table 2 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: MTV-B (320p)
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K and Kinetics-400. B/2+S/4+Ti/8, 32 frames with stride 2, 4 temporal x 3 spatial views, 320 x 320.
+  protocol_id: null
+  metric: accuracy
+  value: 68.5
+  source: Table 2 (c)
+  checked: false
+- dataset: Something-Something-V2
+  method: MTV-B
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K and Kinetics-400. B/2+S/4+Ti/8, 32 frames with stride 2, 4 temporal x 3 spatial views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 67.6
+  source: Table 2 (c)
+  checked: false
+notes: Read arXiv v4. On Kinetics-400 the two ImageNet-21K models, MTV-B (81.8) and MTV-B at 320p (82.4), are left out because of the limit of four variants. Top-5 accuracy, Kinetics-600, Kinetics-700, Epic-Kitchens-100, Moments in Time and the ablation rows are also reported and not recorded.

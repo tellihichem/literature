@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ST-Adapter: Parameter-Efficient Image-to-Video Transfer Learning'
+  authors:
+  - Junting Pan
+  - Ziyi Lin
+  - Xiatian Zhu
+  - Jing Shao
+  - Hongsheng Li
+  year: 2022
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/068431-1919
+  arxiv: '2206.13559'
+method: ST-Adapter
+taxonomy:
+  task: action-recognition
+code: https://github.com/linziyi96/st-adapter
+weights: https://github.com/linziyi96/st-adapter
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: ViT-L w/ ST-Adapter
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L, 32 frames, 3 temporal clips, 1 spatial crop, 400M image-text pairs, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 87.2
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: ViT-L w/ ST-Adapter
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L, 16 frames, 3 temporal clips, 1 spatial crop, 400M image-text pairs, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 86.9
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: ViT-L w/ ST-Adapter
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L, 8 frames, 3 temporal clips, 1 spatial crop, 400M image-text pairs, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 86.7
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: ViT-B w/ ST-Adapter
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-B, 32 frames, 3 temporal clips, 1 spatial crop, 400M image-text pairs, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 82.7
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: ViT-L w/ ST-Adapter
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L, 32 x 3 x 1 frames as printed in the table, 400M image-text pairs, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 72.3
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: ViT-L w/ ST-Adapter
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L, 16 x 3 x 1 frames as printed in the table, 400M image-text pairs, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 71.9
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: ViT-L w/ ST-Adapter
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L, 8 x 3 x 1 frames as printed in the table, 400M image-text pairs, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 70.0
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: ViT-B w/ ST-Adapter
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-B, 32 x 3 x 1 frames as printed in the table, 400M image-text pairs, 2 adapters per block, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 69.5
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: ViT-B with 8 and 16 frames on both datasets, the benchmark of fine-tuning methods, ImageNet-21K and SWAG pretraining, Swin backbones, Epic-Kitchens-100, UCF101, HMDB51, the ablations and top-5 accuracy. For Something-Something V2, Table 3 prints the views as 3 temporal clips x 1 spatial crop, and Table 8 gives 1 temporal x 3 spatial views. For ViT-B with 8 frames on Something-Something V2, Table 1 prints 66.3 and Table 3 prints 67.1 with two adapters in each block.'

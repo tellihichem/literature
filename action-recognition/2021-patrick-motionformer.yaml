@@ -1,0 +1,73 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Keeping Your Eye on the Ball: Trajectory Attention in Video Transformers'
+  authors:
+  - Mandela Patrick
+  - Dylan Campbell
+  - Yuki M. Asano
+  - Ishan Misra
+  - Florian Metze
+  - Christoph Feichtenhofer
+  - Andrea Vedaldi
+  - João F. Henriques
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2106.05392'
+method: Motionformer
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/Motionformer
+weights: https://github.com/facebookresearch/Motionformer
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: Mformer
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. ViT-B, 16 frames, 3 crops, 10 clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 79.7
+  source: Table 6 (b)
+  checked: false
+- dataset: Kinetics-400
+  method: Mformer-L
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. 32 frames, 3 crops, 10 clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 80.2
+  source: Table 6 (b)
+  checked: false
+- dataset: Kinetics-400
+  method: Mformer-HR
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. 16 frames, 3 crops, 10 clips, 336 x 336.
+  protocol_id: null
+  metric: accuracy
+  value: 81.1
+  source: Table 6 (b)
+  checked: false
+- dataset: Something-Something-V2
+  method: Mformer
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K and Kinetics-400. ViT-B, 16 frames, 3 x 1 views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 66.5
+  source: Table 6 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: Mformer-L
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K and Kinetics-400. 32 frames, 3 x 1 views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 68.1
+  source: Table 6 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: Mformer-HR
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K and Kinetics-400. 16 frames, 3 x 1 views, 336 x 336.
+  protocol_id: null
+  metric: accuracy
+  value: 67.1
+  source: Table 6 (a)
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: Kinetics-600, Epic-Kitchens, top-5 accuracy, the ablations, and a larger model with approximate attention (Mformer-H, 80.0 on Kinetics-400 in Table 7) that is not in the comparison table. The paper does not name the split of Kinetics-400 or of Something-Something V2. The appendix gives 10 clips with 3 crops for testing in general, while Table 6 gives 3 x 1 views for Something-Something V2.'

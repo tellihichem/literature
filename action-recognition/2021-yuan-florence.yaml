@@ -1,0 +1,48 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Florence: A New Foundation Model for Computer Vision'
+  authors:
+  - Lu Yuan
+  - Dongdong Chen
+  - Yi-Ling Chen
+  - Noel Codella
+  - Xiyang Dai
+  - Jianfeng Gao
+  - Houdong Hu
+  - Xuedong Huang
+  - Boxin Li
+  - Chunyuan Li
+  - Ce Liu
+  - Mengchen Liu
+  - Zicheng Liu
+  - Yumao Lu
+  - Yu Shi
+  - Lijuan Wang
+  - Jianfeng Wang
+  - Bin Xiao
+  - Zhen Xiao
+  - Jianwei Yang
+  - Michael Zeng
+  - Luowei Zhou
+  - Pengchuan Zhang
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2111.11432'
+  coverage: partial
+method: Florence
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on FLD-900M. Video CoSwin adapter on the CoSwin image encoder, 4 temporal clips x 3 spatial crops, 384 x 384.
+  protocol_id: null
+  metric: accuracy
+  value: 86.5
+  source: Table 10
+  checked: false
+notes: Read arXiv v1. The part on video action recognition is used here; the paper is a foundation model for vision that is also tested on classification, retrieval, detection and question answering. Top-5 accuracy and Kinetics-600 are also reported and not recorded. The number of input frames is not stated.

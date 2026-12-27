@@ -1,0 +1,72 @@
+schema: literature/1
+paper:
+  type: method
+  title: Masked Feature Prediction for Self-Supervised Visual Pre-Training
+  authors:
+  - Chen Wei
+  - Haoqi Fan
+  - Saining Xie
+  - Chao-Yuan Wu
+  - Alan Yuille
+  - Christoph Feichtenhofer
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01426
+  arxiv: '2112.09133'
+  coverage: partial
+method: MaskFeat
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/pytorchvideo
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: MViT-L↑352, 40×3
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-600. MViT-L, 40 frames with stride 3, 3 crops, 4 clips, 352 x 352, self-supervised MaskFeat pretraining, 300 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 87.0
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: MViT-L↑352, 40×3
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. MViT-L, 40 frames with stride 3, 3 crops, 4 clips, 352 x 352, self-supervised MaskFeat pretraining, 800 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 86.7
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: MViT-L↑312, 40×3
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. MViT-L, 40 frames with stride 3, 3 crops, 4 clips, 312 x 312, self-supervised MaskFeat pretraining, 800 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 86.4
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: MViT-L↑312, 32×3
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. MViT-L, 32 frames with stride 3, 3 crops, 5 clips, 312 x 312, self-supervised MaskFeat pretraining, 800 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 86.3
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: MViT-L↑312, 40×3
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-600. MViT-L, 40 frames, 3 crops, 1 clip, 312 x 312, self-supervised MaskFeat pretraining, then supervised fine-tuning on Kinetics-600.
+  protocol_id: null
+  metric: accuracy
+  value: 75.0
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: MViT-L↑312, 40×3
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. MViT-L, 40 frames, 3 crops, 1 clip, 312 x 312, self-supervised MaskFeat pretraining, then supervised fine-tuning on Kinetics-400.
+  protocol_id: null
+  metric: accuracy
+  value: 74.4
+  source: Table 6
+  checked: false
+notes: Read arXiv v2. The part on video recognition is used here; the paper also covers ImageNet-1K classification and action detection on AVA. Smaller or shorter MaskFeat models on Kinetics-400 (MViT-S and MViT-L at 16×4), top-5 accuracy, Kinetics-600 and Kinetics-700 are also reported and not recorded. The paper says that its code will be available in PyTorchVideo and names the PyTorchVideo and SlowFast repositories.

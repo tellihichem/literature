@@ -1,0 +1,45 @@
+schema: literature/1
+paper:
+  type: method
+  title: Video Modeling with Correlation Networks
+  authors:
+  - Heng Wang
+  - Du Tran
+  - Lorenzo Torresani
+  - Matt Feiszli
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00043
+  arxiv: '1906.03349'
+method: CorrNet
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: CorrNet-101
+  protocol_stated: Validation set. RGB only. Pretrained on Sports1M. CorrNet-101, 32 frames, 30 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 81.0
+  source: Table 6
+  checked: false
+- dataset: Kinetics-400
+  method: CorrNet-101
+  protocol_stated: Validation set. RGB only. No pretraining. CorrNet-101, 32 frames, 30 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 79.2
+  source: Table 6
+  checked: false
+- dataset: Kinetics-400
+  method: CorrNet-50
+  protocol_stated: Validation set. RGB only. No pretraining. CorrNet-50, 32 frames, 10 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 77.2
+  source: Table 6
+  checked: false
+notes: Read arXiv v2. CorrNet-101 without pretraining is also printed with 10 clips (78.5), and this row is not recorded. The Something-Something values are on version 1 and are not recorded. Diving48, Sports1M and the ablation rows with CorrNet-26 are also reported and not recorded.

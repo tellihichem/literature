@@ -1,0 +1,64 @@
+schema: literature/1
+paper:
+  type: method
+  title: Video Swin Transformer
+  authors:
+  - Ze Liu
+  - Jia Ning
+  - Yue Cao
+  - Yixuan Wei
+  - Zheng Zhang
+  - Stephen Lin
+  - Han Hu
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00320
+  arxiv: '2106.13230'
+method: Video Swin Transformer
+taxonomy:
+  task: action-recognition
+code: https://github.com/SwinTransformer/Video-Swin-Transformer
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: Swin-L (384↑)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. Swin-L, 32 frames, stride 2, 5 crops, 10 clips (views 10 x 5), 384 x 384.
+  protocol_id: null
+  metric: accuracy
+  value: 84.9
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: Swin-L (384↑)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. Swin-L, 32 frames, stride 2, 3 crops, 4 clips (views 4 x 3), 384 x 384.
+  protocol_id: null
+  metric: accuracy
+  value: 84.6
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: Swin-L
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. Swin-L, 32 frames, stride 2, 3 crops, 4 clips (views 4 x 3), 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 83.1
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: Swin-B
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. Swin-B, 32 frames, stride 2, 3 crops, 4 clips (views 4 x 3), 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 82.7
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: Swin-B
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. Swin-B, 32 frames, stride 2, 3 crops, 1 clip (views 1 x 3), 224 x 224, temporal window 16.
+  protocol_id: null
+  metric: accuracy
+  value: 69.6
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. The models pretrained on ImageNet-1K on Kinetics-400 (Swin-T 78.8, Swin-S 80.6, Swin-B 80.6) are left out because of the limit of four. Also reported and not recorded: Kinetics-600, ablations with Swin-T and Swin-B, top-5 accuracy. Table 1 gives 82.7 for Swin-B pretrained on ImageNet-21K, while the ablation in Table 7 prints 82.6 for the same setting.'

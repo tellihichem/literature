@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MotionSqueeze: Neural Motion Feature Learning for Video Understanding'
+  authors:
+  - Heeseung Kwon
+  - Manjin Kim
+  - Suha Kwak
+  - Minsu Cho
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58517-4_21
+  arxiv: '2007.09933'
+method: MotionSqueeze
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Something-Something-V2
+  method: MSNet-R50En
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. TSM ResNet-50, 16+8 frames, center crop, 10 clips, 224 x 224, ensemble of the 8-frame and 16-frame models.
+  protocol_id: null
+  metric: accuracy
+  value: 67.1
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: MSNet-R50En
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. TSM ResNet-50, 16+8 frames, center crop, 1 clip, 224 x 224, ensemble of the 8-frame and 16-frame models.
+  protocol_id: null
+  metric: accuracy
+  value: 66.6
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: MSNet-R50
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. TSM ResNet-50, 16 frames, center crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 64.7
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: MSNet-R50
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. TSM ResNet-50, 8 frames, center crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 63.0
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: MSNet-R50
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. TSM ResNet-50, 16 frames, center crop, 10 clips, 224 x 224, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 76.4
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: MSNet-R50
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. TSM ResNet-50, 8 frames, center crop, 10 clips, 224 x 224, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 75.0
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The module is called MotionSqueeze and the network with it MSNet. The table writes Kinetics, and the text describes it with 400 classes and more than 250,000 videos. Also reported and not recorded: top-5 accuracy, Something-Something V1 (Table 1 and the ablations) and HMDB51.'

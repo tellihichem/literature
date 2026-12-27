@@ -1,0 +1,80 @@
+schema: literature/1
+paper:
+  type: method
+  title: Disentangling Spatial and Temporal Learning for Efficient Image-to-Video Transfer Learning
+  authors:
+  - Zhiwu Qing
+  - Shiwei Zhang
+  - Ziyuan Huang
+  - Yingya Zhang
+  - Changxin Gao
+  - Deli Zhao
+  - Nong Sang
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.01281
+  arxiv: '2309.07911'
+method: DiST
+taxonomy:
+  task: action-recognition
+code: https://github.com/alibaba-mmai-research/DiST
+weights: https://github.com/alibaba-mmai-research/DiST
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data and Kinetics-710. ViT-L/14, 32 frames, 1 crop, 3 clips, 336 x 336, frozen spatial encoder, trained temporal encoder and integration branch, the paper writes CLIP-400M and K710.
+  protocol_id: null
+  metric: accuracy
+  value: 89.7
+  source: Table A11
+  checked: false
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data and Kinetics-710. ViT-L/14, 32 frames, 1 crop, 3 clips, 224 x 224, frozen spatial encoder, trained temporal encoder and integration branch, the paper writes CLIP-400M and K710.
+  protocol_id: null
+  metric: accuracy
+  value: 89.5
+  source: Table A11
+  checked: false
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data and Kinetics-710. ViT-L/14, 16 frames, 1 crop, 3 clips, 336 x 336, frozen spatial encoder, trained temporal encoder and integration branch, the paper writes CLIP-400M and K710.
+  protocol_id: null
+  metric: accuracy
+  value: 88.9
+  source: Table A11
+  checked: false
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data and Kinetics-710. ViT-L/14, 16 frames, 1 crop, 3 clips, 224 x 224, frozen spatial encoder, trained temporal encoder and integration branch, the paper writes CLIP-400M and K710.
+  protocol_id: null
+  metric: accuracy
+  value: 88.6
+  source: Table A11
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 1 crop, 3 clips, 336 x 336, frozen spatial encoder, trained temporal encoder and integration branch, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 73.3
+  source: Table A9
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 1 crop, 3 clips, 224 x 224, frozen spatial encoder, trained temporal encoder and integration branch, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 73.1
+  source: Table A9
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 16 frames, 1 crop, 3 clips, 336 x 336, frozen spatial encoder, trained temporal encoder and integration branch, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 72.6
+  source: Table A9
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 16 frames, 1 crop, 3 clips, 224 x 224, frozen spatial encoder, trained temporal encoder and integration branch, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 72.5
+  source: Table A9
+  checked: false
+notes: 'Read arXiv v1. Tables A9 and A11 of the appendix extend Tables 4 and 6 of the main text; only the four best rows for each dataset are recorded, so the ViT-B models, the 8-frame models and the Kinetics-400 models without Kinetics-710 (best 88.5) are left out. Also reported and not recorded: Epic-Kitchens-100, zero-shot accuracy on HMDB51 and UCF101, and models from ImageNet weights. The paper does not name the split for Kinetics-400 and Something-Something V2.'

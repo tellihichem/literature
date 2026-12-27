@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MoViNets: Mobile Video Networks for Efficient Video Recognition'
+  authors:
+  - Dan Kondratyuk
+  - Liangzhe Yuan
+  - Yandong Li
+  - Li Zhang
+  - Mingxing Tan
+  - Matthew Brown
+  - Boqing Gong
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.01576
+  arxiv: '2103.11511'
+method: MoViNet
+taxonomy:
+  task: action-recognition
+code: https://github.com/tensorflow/models/tree/master/official/vision
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: MoViNet-A6
+  protocol_stated: Validation set. RGB only. No pretraining. Ensemble of the architectures A4 and A5, single clip that covers the whole video.
+  protocol_id: null
+  metric: accuracy
+  value: 81.5
+  source: Table 9
+  checked: false
+- dataset: Kinetics-400
+  method: MoViNet-A5
+  protocol_stated: Validation set. RGB only. No pretraining. Searched 3D CNN, single clip that covers the whole video.
+  protocol_id: null
+  metric: accuracy
+  value: 80.9
+  source: Table 9
+  checked: false
+- dataset: Kinetics-400
+  method: MoViNet-A4
+  protocol_stated: Validation set. RGB only. No pretraining. Searched 3D CNN, single clip that covers the whole video.
+  protocol_id: null
+  metric: accuracy
+  value: 80.5
+  source: Table 9
+  checked: false
+- dataset: Kinetics-400
+  method: MoViNet-A3
+  protocol_stated: Validation set. RGB only. No pretraining. Searched 3D CNN, single clip that covers the whole video.
+  protocol_id: null
+  metric: accuracy
+  value: 78.2
+  source: Table 9
+  checked: false
+- dataset: Something-Something-V2
+  method: MoViNet-A3
+  protocol_stated: Split not stated. RGB only. No pretraining. Searched 3D CNN, 50 frames at 12 fps, single clip.
+  protocol_id: null
+  metric: accuracy
+  value: 64.1
+  source: Table 14
+  checked: false
+- dataset: Something-Something-V2
+  method: MoViNet-A2
+  protocol_stated: Split not stated. RGB only. No pretraining. Searched 3D CNN, 50 frames at 12 fps, single clip.
+  protocol_id: null
+  metric: accuracy
+  value: 63.5
+  source: Table 14
+  checked: false
+- dataset: Something-Something-V2
+  method: MoViNet-A2-Stream
+  protocol_stated: Split not stated. RGB only. No pretraining. Causal model with stream buffer, 50 frames at 12 fps, single clip.
+  protocol_id: null
+  metric: accuracy
+  value: 63.1
+  source: Table 14
+  checked: false
+- dataset: Something-Something-V2
+  method: MoViNet-A1
+  protocol_stated: Split not stated. RGB only. No pretraining. Searched 3D CNN, 50 frames at 12 fps, single clip.
+  protocol_id: null
+  metric: accuracy
+  value: 62.7
+  source: Table 14
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the smaller models A0 to A2 on Kinetics-400, the models A0, A0-Stream and A1-Stream on Something-Something V2, the top-5 accuracy, and results on Kinetics-600, Kinetics-700, Moments in Time, Charades and Epic Kitchens 100. The Kinetics-400 models were trained and tested on the videos that were still online, 87.5% of the training and 88.4% of the validation examples. The parameters of MoViNet-A4 are 5.9M in the Kinetics-400 table and 4.9M in the other tables.'

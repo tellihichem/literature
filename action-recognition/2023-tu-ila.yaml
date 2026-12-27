@@ -1,0 +1,87 @@
+schema: literature/1
+paper:
+  type: method
+  title: Implicit Temporal Modeling with Learnable Alignment for Video Recognition
+  authors:
+  - Shuyuan Tu
+  - Qi Dai
+  - Zuxuan Wu
+  - Zhi-Qi Cheng
+  - Han Hu
+  - Yu-Gang Jiang
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.01825
+  arxiv: '2304.10465'
+method: ILA
+taxonomy:
+  task: action-recognition
+code: https://github.com/Francis-Rings/ILA
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: ILA-ViT-L/14@336px
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 16 frames, 4 x 3 views, 336 px, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 88.7
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: ILA-ViT-L/14
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 8 frames, 4 x 3 views, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 88.0
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: ILA-ViT-B/16
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-B/16, 16 frames, 4 x 3 views, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 85.7
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: ILA-ViT-B/16
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-B/16, 8 frames, 4 x 3 views, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 84.0
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: ILA-ViT-L/14@336px
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 16 frames, 4 x 3 views, 336 px, frozen CLIP weights, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 70.2
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: ILA-ViT-L/14
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 8 frames, 4 x 3 views, frozen CLIP weights, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 67.8
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: ILA-ViT-B/16
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-B/16, 16 frames, 4 x 3 views, frozen CLIP weights, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 66.8
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: ILA-ViT-B/16
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-B/16, 8 frames, 4 x 3 views, frozen CLIP weights, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 65.0
+  source: Table 2
+  checked: false
+notes: Read arXiv v2. On Kinetics-400 the two ViT-B/32 models (81.3 and 82.4) are left out because of the limit of four variants. Top-5 accuracy, the ablation rows on Kinetics-400 (ILA inside EVL and TimeSformer, ILA from ImageNet-21K weights), zero-shot results on Something-Something V2 and results on the Temporal-50 and Static-50 classes are also reported and not recorded.

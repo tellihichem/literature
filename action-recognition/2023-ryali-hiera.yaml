@@ -1,0 +1,87 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Hiera: A Hierarchical Vision Transformer without the Bells-and-Whistles'
+  authors:
+  - Chaitanya Ryali
+  - Yuan-Ting Hu
+  - Daniel Bolya
+  - Chen Wei
+  - Haoqi Fan
+  - Po-Yao Huang
+  - Vaibhav Aggarwal
+  - Arkabandhu Chowdhury
+  - Omid Poursaeed
+  - Judy Hoffman
+  - Jitendra Malik
+  - Yanghao Li
+  - Christoph Feichtenhofer
+  year: 2023
+  venue: International Conference on Machine Learning (ICML)
+  doi: null
+  arxiv: '2306.00989'
+  coverage: partial
+method: Hiera
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/hiera
+weights: https://github.com/facebookresearch/hiera
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: Hiera-H
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. Hiera-H, 16 frames with stride 4, 3 crops, 5 clips, 224 x 224, self-supervised MAE pretraining, 3200 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 87.8
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: Hiera-L
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. Hiera-L, 16 frames with stride 4, 3 crops, 5 clips, 224 x 224, self-supervised MAE pretraining, 3200 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: Hiera-B+
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. Hiera-B+, 16 frames with stride 4, 3 crops, 5 clips, 224 x 224, self-supervised MAE pretraining, 3200 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 85.0
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: Hiera-B
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. Hiera-B, 16 frames with stride 4, 3 crops, 5 clips, 224 x 224, self-supervised MAE pretraining, 3200 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 84.0
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: Hiera-L32
+  protocol_stated: Split not stated. RGB only. Pretrained on Something-Something V2. Hiera-L, 3 crops, 1 clip, self-supervised MAE pretraining, 1600 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 76.5
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: Hiera-L
+  protocol_stated: Split not stated. RGB only. Pretrained on Something-Something V2. Hiera-L, 16 frames, 3 crops, 2 clips, 224 x 224, self-supervised MAE pretraining, 1600 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 75.1
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: Hiera-L
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. Hiera-L, 16 frames, 3 crops, 2 clips, 224 x 224, self-supervised MAE pretraining.
+  protocol_id: null
+  metric: accuracy
+  value: 75.0
+  source: Table 6
+  checked: false
+notes: Read arXiv v1. The part on video recognition is used here; the paper is a general backbone that is also tested on ImageNet-1K, iNaturalist, Places, COCO and AVA. On Something-Something V2 the same Hiera-L is also printed with one temporal clip, 74.7 from Kinetics-400 and 74.9 from Something-Something V2, and these rows are not recorded. Kinetics-600, Kinetics-700 and the ablation rows are not recorded.

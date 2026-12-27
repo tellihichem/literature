@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'VideoMAE: Masked Autoencoders are Data-Efficient Learners for Self-Supervised Video Pre-Training'
+  authors:
+  - Zhan Tong
+  - Yibing Song
+  - Jue Wang
+  - Limin Wang
+  year: 2022
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/068431-0732
+  arxiv: '2203.12602'
+method: VideoMAE
+taxonomy:
+  task: action-recognition
+code: https://github.com/MCG-NJU/VideoMAE
+weights: https://github.com/MCG-NJU/VideoMAE/blob/main/MODEL_ZOO.md
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: VideoMAE↑320 (ViT-H)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-H, 32 frames, 3 crops, 4 clips, 320 x 320, self-supervised pretraining for 1600 epochs, no external data.
+  protocol_id: null
+  metric: accuracy
+  value: 87.4
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: VideoMAE (ViT-H)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-H, 16 frames, stride 4, 3 crops, 5 clips, 224 x 224, self-supervised pretraining for 1600 epochs, no external data.
+  protocol_id: null
+  metric: accuracy
+  value: 86.6
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: VideoMAE↑320 (ViT-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-L, 32 frames, 3 crops, 4 clips, 320 x 320, self-supervised pretraining for 1600 epochs, no external data.
+  protocol_id: null
+  metric: accuracy
+  value: 86.1
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: VideoMAE (ViT-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-L, 16 frames, stride 4, 3 crops, 5 clips, 224 x 224, self-supervised pretraining for 1600 epochs, no external data.
+  protocol_id: null
+  metric: accuracy
+  value: 85.2
+  source: Table 7
+  checked: false
+- dataset: Something-Something-V2
+  method: VideoMAE (ViT-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Something-Something V2. ViT-L, 32 frames, 3 crops, 1 clip, self-supervised pretraining for 2400 epochs, no external data.
+  protocol_id: null
+  metric: accuracy
+  value: 75.4
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: VideoMAE (ViT-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Something-Something V2. ViT-L, 16 frames, 3 crops, 2 clips, self-supervised pretraining for 2400 epochs, no external data.
+  protocol_id: null
+  metric: accuracy
+  value: 74.3
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: VideoMAE (ViT-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-L, 16 frames, 3 crops, 2 clips, self-supervised pretraining, labels of Kinetics-400 not used.
+  protocol_id: null
+  metric: accuracy
+  value: 74.0
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: VideoMAE (ViT-B)
+  protocol_stated: Validation set. RGB only. Pretrained on Something-Something V2. ViT-B, 16 frames, 3 crops, 2 clips, self-supervised pretraining for 2400 epochs, no external data.
+  protocol_id: null
+  metric: accuracy
+  value: 70.8
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v3. The comparison tables also hold smaller models that are left out because of the limit of four: ViT-S and ViT-B on Kinetics-400 (79.0 and 81.5), ViT-S and the ViT-B pretrained on Kinetics-400 on Something-Something V2 (66.8 and 69.7). Also reported and not recorded: UCF101, HMDB51, action detection on AVA, linear probing, ablations with 800 epochs of pretraining, top-5 accuracy. The text gives 5 clips and 3 crops for all models on Kinetics-400, while Table 7 prints 4 x 3 for the models with 320 x 320 input.'

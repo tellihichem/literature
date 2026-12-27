@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Rethinking Spatiotemporal Feature Learning: Speed-Accuracy Trade-offs in Video Classification'
+  authors:
+  - Saining Xie
+  - Chen Sun
+  - Jonathan Huang
+  - Zhuowen Tu
+  - Kevin Murphy
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01267-0_19
+  arxiv: '1712.04851'
+method: S3D-G
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Validation set. RGB and optical flow. Pretrained on ImageNet. Inception backbone, all frames, 224 x 224 center crop, the paper writes Kinetics-Full.
+  protocol_id: null
+  metric: accuracy
+  value: 77.2
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. Inception backbone, all frames, 224 x 224 center crop, the paper writes Kinetics-Full.
+  protocol_id: null
+  metric: accuracy
+  value: 74.7
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. Kinetics-Full is the original Kinetics dataset with 400 classes. Also reported and not recorded: the flow stream alone, S3D without the gating, the authors'' own I3D and I2D runs, the top-5 accuracy, and results on Mini-Kinetics-200, UCF-101, HMDB-51, JHMDB and UCF-101-24. The Something-something dataset of the paper has 110k videos, which is the first version, so its values are not recorded. The text gives the two-stream value with two decimals, 77.22.'

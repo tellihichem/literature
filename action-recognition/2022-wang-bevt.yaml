@@ -1,0 +1,58 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'BEVT: BERT Pretraining of Video Transformers'
+  authors:
+  - Rui Wang
+  - Dongdong Chen
+  - Zuxuan Wu
+  - Yinpeng Chen
+  - Xiyang Dai
+  - Mengchen Liu
+  - Yu-Gang Jiang
+  - Luowei Zhou
+  - Lu Yuan
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01432
+  arxiv: '2112.01529'
+method: BEVT
+taxonomy:
+  task: action-recognition
+code: https://github.com/xyzforever/BEVT
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: BEVT †
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-1K and Kinetics-400. Video Swin-Base, 32 frames, 12 crops, 224 x 224, self-supervised pretraining (800 epochs of the image stream, then 150 epochs of joint training), PeCo tokenizer pretrained on IN-1K, the paper writes about 20K videos for testing.
+  protocol_id: null
+  metric: accuracy
+  value: 81.1
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: BEVT
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-1K and Kinetics-400. Video Swin-Base, 32 frames, 12 crops, 224 x 224, self-supervised pretraining (800 epochs of the image stream, then 150 epochs of joint training), DALL-E tokenizer, the paper writes about 20K videos for testing.
+  protocol_id: null
+  metric: accuracy
+  value: 80.6
+  source: Table 5
+  checked: false
+- dataset: Something-Something-V2
+  method: BEVT †
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-1K and Kinetics-400. Video Swin-Base, 32 frames, 3 crops, 224 x 224, self-supervised pretraining (800 epochs of the image stream, then 150 epochs of joint training), PeCo tokenizer pretrained on IN-1K, the paper writes about 20K videos for testing.
+  protocol_id: null
+  metric: accuracy
+  value: 71.4
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: BEVT
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-1K and Kinetics-400. Video Swin-Base, 32 frames, 3 crops, 224 x 224, self-supervised pretraining (800 epochs of the image stream, then 150 epochs of joint training), DALL-E tokenizer, the paper writes about 20K videos for testing.
+  protocol_id: null
+  metric: accuracy
+  value: 70.6
+  source: Table 3
+  checked: false
+notes: Read arXiv v3. Tables 1, 6, 7 and 8 have ablations on both datasets with one stream only, other pretraining data or a smaller backbone, and they are not recorded. Diving48 is not recorded. The paper announces the code at the printed link and does not mention released weights.

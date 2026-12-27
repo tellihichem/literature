@@ -1,0 +1,89 @@
+schema: literature/1
+paper:
+  type: method
+  title: Multiscale Vision Transformers
+  authors:
+  - Haoqi Fan
+  - Bo Xiong
+  - Karttikeya Mangalam
+  - Yanghao Li
+  - Zhicheng Yan
+  - Jitendra Malik
+  - Christoph Feichtenhofer
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.00675
+  arxiv: '2104.11227'
+  coverage: partial
+method: MViT
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/SlowFast
+weights: https://github.com/facebookresearch/SlowFast
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: MViT-B, 64x3
+  protocol_stated: Validation set. RGB only. No pretraining. MViT-B, 64 frames, stride 3, 3 x 3 views (space x time), 224 x 224, fine-tuned from the 32x3 model.
+  protocol_id: null
+  metric: accuracy
+  value: 81.2
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: MViT-B, 32x3
+  protocol_stated: Validation set. RGB only. No pretraining. MViT-B, 32 frames, stride 3, 1 x 5 views (space x time), 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 80.2
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: MViT-B, 16x4
+  protocol_stated: Validation set. RGB only. No pretraining. MViT-B, 16 frames, stride 4, 1 x 5 views (space x time), 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 78.4
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: MViT-S
+  protocol_stated: Validation set. RGB only. No pretraining. MViT-S, 16 frames, stride 4, 1 x 5 views (space x time), 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 76.0
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: MViT-B-24, 32x3
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-600. MViT-B-24, 32 frames, 3 x 1 views (space x time).
+  protocol_id: null
+  metric: accuracy
+  value: 68.7
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: MViT-B, 32x3
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-600. MViT-B, 32 frames, 3 x 1 views (space x time).
+  protocol_id: null
+  metric: accuracy
+  value: 67.8
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: MViT-B, 64x3
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. MViT-B, 64 frames, 3 x 1 views (space x time).
+  protocol_id: null
+  metric: accuracy
+  value: 67.7
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: MViT-B, 32x3
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. MViT-B, 32 frames, 3 x 1 views (space x time).
+  protocol_id: null
+  metric: accuracy
+  value: 67.1
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v1. A general backbone for video and images; only the action recognition part is recorded. On Something-Something V2 the two MViT-B 16x4 models have lower values and are left out. Also reported and not recorded: the ViT-B baselines, ablations with max-pooling, Kinetics-600, Charades, AVA and ImageNet.'

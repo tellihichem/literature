@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: Video Transformer Network
+  authors:
+  - Daniel Neimark
+  - Omri Bar
+  - Maya Zohar
+  - Dotan Asselmann
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+  doi: 10.1109/iccvw54120.2021.00355
+  arxiv: '2102.00719'
+method: VTN
+taxonomy:
+  task: action-recognition
+code: https://github.com/bomri/SlowFast/blob/master/projects/vtn/README.md
+weights: https://github.com/bomri/SlowFast/blob/master/projects/vtn/README.md
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: ViT-B-VTN
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT-B, 250 frames of the full video, 1 crop, 1 clip, 224 x 224, trained with extensive data augmentation.
+  protocol_id: null
+  metric: accuracy
+  value: 79.8
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: ViT-B-VTN
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT-B, 250 frames of the full video, 1 crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 78.6
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: DeiT-BD-VTN
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. DeiT-B distilled, 250 frames of the full video, 1 crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 75.6
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: DeiT-B-VTN
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. DeiT-B, 250 frames of the full video, 1 crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 75.5
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. The ResNet-50, ResNet-101 and DeiT-Ti variants, the variant with one attention layer (78.6 too), the values with 30 views and the ablation rows are left out. Also reported and not recorded: Moments in Time and FLOPs. The authors trained on 234,584 of the 246,535 training videos and one validation video is missing.'

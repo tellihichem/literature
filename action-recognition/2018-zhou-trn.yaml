@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: Temporal Relational Reasoning in Videos
+  authors:
+  - Bolei Zhou
+  - Alex Andonian
+  - Aude Oliva
+  - Antonio Torralba
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01246-5_49
+  arxiv: '1711.08496'
+method: TRN
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Something-Something-V2
+  method: MultiScale TRN
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. BN-Inception, 8 frames.
+  protocol_id: null
+  metric: accuracy
+  value: 48.8
+  source: Table 2 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: MultiScale TRN
+  protocol_stated: Test set. RGB only. Pretrained on ImageNet. BN-Inception, 8 frames.
+  protocol_id: null
+  metric: accuracy
+  value: 50.85
+  source: Table 2 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: 2-Stream TRN
+  protocol_stated: Validation set. RGB and optical flow. Pretrained on ImageNet. BN-Inception, average of the predictions of the RGB stream and of an 8-frame TSN on optical flow.
+  protocol_id: null
+  metric: accuracy
+  value: 55.52
+  source: Table 2 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: 2-Stream TRN
+  protocol_stated: Test set. RGB and optical flow. Pretrained on ImageNet. BN-Inception, average of the predictions of the RGB stream and of an 8-frame TSN on optical flow.
+  protocol_id: null
+  metric: accuracy
+  value: 56.24
+  source: Table 2 (a)
+  checked: false
+notes: 'Read arXiv v2. The link for code and models is a project page, so no code link is given. Also reported and not recorded: Something-Something V1, the flow stream alone, Jester, Charades, and a comparison of pooling methods on six datasets, where Kinetics has 200 classes.'

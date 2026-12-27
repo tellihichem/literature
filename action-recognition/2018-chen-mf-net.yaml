@@ -1,0 +1,29 @@
+schema: literature/1
+paper:
+  type: method
+  title: Multi-Fiber Networks for Video Recognition
+  authors:
+  - Yunpeng Chen
+  - Yannis Kalantidis
+  - Jianshu Li
+  - Shuicheng Yan
+  - Jiashi Feng
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01246-5_22
+  arxiv: '1807.11195'
+method: MF-Net
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. 3D MF-Net, 16 frames, 224 x 224, average of the predictions of randomly sampled clips, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 72.8
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v3. Kinetics has 400 action categories in the text of the paper. Also reported and not recorded: the top-5 accuracy, the clip accuracy curves, results on UCF-101 and HMDB51, and image classification on ImageNet-1K. The number of test clips is not given.'

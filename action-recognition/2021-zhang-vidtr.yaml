@@ -1,0 +1,74 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'VidTr: Video Transformer Without Convolutions'
+  authors:
+  - Yanyi Zhang
+  - Xinyu Li
+  - Chunhui Liu
+  - Bing Shuai
+  - Yi Zhu
+  - Biagio Brattoli
+  - Hao Chen
+  - Ivan Marsic
+  - Joseph Tighe
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01332
+  arxiv: '2104.11746'
+method: VidTr
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: En-VidTr-L
+  protocol_stated: Validation set. RGB only. Pretraining not stated. Ensemble of VidTr and I3D50, 32 x 2 input (frames x sample rate), 10 temporal segments, 3 spatial crops, weights initialized from ViT-B, data not named.
+  protocol_id: null
+  metric: accuracy
+  value: 80.5
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: En-VidTr-M
+  protocol_stated: Validation set. RGB only. Pretraining not stated. Ensemble of VidTr and I3D50, 16 x 4 input (frames x sample rate), 10 temporal segments, 3 spatial crops, weights initialized from ViT-B, data not named.
+  protocol_id: null
+  metric: accuracy
+  value: 79.7
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: En-VidTr-S
+  protocol_stated: Validation set. RGB only. Pretraining not stated. Ensemble of VidTr and I3D50, 8 x 8 input (frames x sample rate), 10 temporal segments, 3 spatial crops, weights initialized from ViT-B, data not named.
+  protocol_id: null
+  metric: accuracy
+  value: 79.4
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: VidTr-L
+  protocol_stated: Validation set. RGB only. Pretraining not stated. 32 x 2 input (frames x sample rate), 10 temporal segments, 3 spatial crops, weights initialized from ViT-B, data not named.
+  protocol_id: null
+  metric: accuracy
+  value: 79.1
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: VidTr-L
+  protocol_stated: Split not stated. RGB only. Pretraining not stated. 32 x 2 input, TSN styled dataloader, weights initialized from ViT-B, data not named, the paper names 24.7K evaluation videos.
+  protocol_id: null
+  metric: accuracy
+  value: 63.0
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: VidTr-M
+  protocol_stated: Split not stated. RGB only. Pretraining not stated. 16 x 4 input, TSN styled dataloader, weights initialized from ViT-B, data not named, the paper names 24.7K evaluation videos.
+  protocol_id: null
+  metric: accuracy
+  value: 61.9
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: VidTr-S, VidTr-M and the compact models C-VidTr-S and C-VidTr-M on Kinetics-400, the top-5 accuracy, and results on Kinetics-700, Charades, UCF-101 and HMDB-51. The models En-VidTr average the outputs of VidTr and a light I3D50 network. The paper says that the weights start from ViT-B and does not name the data.'

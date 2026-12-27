@@ -1,0 +1,74 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'VideoMAE V2: Scaling Video Masked Autoencoders with Dual Masking'
+  authors:
+  - Limin Wang
+  - Bingkun Huang
+  - Zhiyu Zhao
+  - Zhan Tong
+  - Yinan He
+  - Yi Wang
+  - Yali Wang
+  - Yu Qiao
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.01398
+  arxiv: '2303.16727'
+  coverage: partial
+method: VideoMAE V2
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: VideoMAE V2-g (64 x 266^2)
+  protocol_stated: Validation set. RGB only. Pretrained on UnlabeledHybrid and Kinetics-710. ViT-g, 64 frames, 2 x 3 views, 266 x 266, self-supervised pretraining on UnlabeledHybrid (1200 epochs), then supervised on K710.
+  protocol_id: null
+  metric: accuracy
+  value: 90.0
+  source: Table 6 (a)
+  checked: false
+- dataset: Kinetics-400
+  method: VideoMAE V2-H (64 x 288^2)
+  protocol_stated: Validation set. RGB only. Pretrained on UnlabeledHybrid and Kinetics-710. ViT-H, 64 frames, 4 x 3 views, 288 x 288, self-supervised pretraining on UnlabeledHybrid (1200 epochs), then supervised on K710.
+  protocol_id: null
+  metric: accuracy
+  value: 89.8
+  source: Table 14
+  checked: false
+- dataset: Kinetics-400
+  method: VideoMAE V2-H
+  protocol_stated: Validation set. RGB only. Pretrained on UnlabeledHybrid and Kinetics-710. ViT-H, 16 frames, stride 4, 5 x 3 views, 224 x 224, self-supervised pretraining on UnlabeledHybrid (1200 epochs), then supervised on K710.
+  protocol_id: null
+  metric: accuracy
+  value: 88.6
+  source: Table 6 (a)
+  checked: false
+- dataset: Kinetics-400
+  method: VideoMAE V2-g
+  protocol_stated: Validation set. RGB only. Pretrained on UnlabeledHybrid and Kinetics-710. ViT-g, 16 frames, stride 4, 5 x 3 views, 224 x 224, self-supervised pretraining on UnlabeledHybrid (1200 epochs), then supervised on K710.
+  protocol_id: null
+  metric: accuracy
+  value: 88.5
+  source: Table 6 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: VideoMAE V2-g
+  protocol_stated: Validation set. RGB only. Pretrained on UnlabeledHybrid. ViT-g, 16 frames, 2 x 3 views, 224 x 224, self-supervised pretraining (1200 epochs).
+  protocol_id: null
+  metric: accuracy
+  value: 77.0
+  source: Table 6 (c)
+  checked: false
+- dataset: Something-Something-V2
+  method: VideoMAE V2-H
+  protocol_stated: Validation set. RGB only. Pretrained on UnlabeledHybrid. ViT-H, 16 frames, 2 x 3 views, 224 x 224, self-supervised pretraining (1200 epochs).
+  protocol_id: null
+  metric: accuracy
+  value: 76.8
+  source: Table 6 (c)
+  checked: false
+notes: 'Read arXiv v2. A video foundation model for several tasks; only the action classification part is recorded. Also reported and not recorded: the smaller ViT-B and ViT-L models, the models without the supervised step on K710, single view results and a distilled ViT-B on both datasets, Kinetics-600, Something-Something V1, UCF101, HMDB51, and spatial and temporal action detection.'

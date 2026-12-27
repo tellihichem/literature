@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Uni-AdaFocus: Spatial-temporal Dynamic Computation for Video Recognition'
+  authors:
+  - Yulin Wang
+  - Haoji Zhang
+  - Yang Yue
+  - Shiji Song
+  - Chao Deng
+  - Junlan Feng
+  - Gao Huang
+  year: 2025
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2024.3514654
+  arxiv: '2412.11228'
+method: Uni-AdaFocus
+taxonomy:
+  task: action-recognition
+code: https://github.com/LeapLabTHU/Uni-AdaFocus
+weights: https://github.com/LeapLabTHU/Uni-AdaFocus
+tysirai_model: null
+results:
+- dataset: Something-Something-V2
+  method: Uni-AdaFocus-TSM
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. MobileNet-V2 and ResNet-50 with TSM, 8+16 frames, 1 crop, 1 clip, 224 x 224, patch size 128 x 128, without sample-wise dynamic computation.
+  protocol_id: null
+  metric: accuracy
+  value: 64.2
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: Uni-AdaFocus-TSM
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. MobileNet-V2 and ResNet-50 with TSM, 8+16 frames, 1 crop, 1 clip, 224 x 224, patch size 128 x 128, with sample-wise dynamic computation.
+  protocol_id: null
+  metric: accuracy
+  value: 64.2
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: Uni-AdaFocus-TSM
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. MobileNet-V2 and ResNet-50 with TSM, 8+12 frames, 1 crop, 1 clip, 224 x 224, patch size 128 x 128, without sample-wise dynamic computation.
+  protocol_id: null
+  metric: accuracy
+  value: 63.2
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: Uni-AdaFocus-TSM
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. MobileNet-V2 and ResNet-50 with TSM, 8+12 frames, 1 crop, 1 clip, 224 x 224, patch size 96 x 96, without sample-wise dynamic computation.
+  protocol_id: null
+  metric: accuracy
+  value: 62.6
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: Uni-AdaFocus-X3D
+  protocol_stated: Validation set. RGB only. Pretraining not stated. X3D-S and X3D-L, 16+32 frames, 3 crops, 1 clip, 224 x 224, patch size 128 x 128, without sample-wise dynamic computation. Backbones initialized from the official pretrained X3D models, data not named.
+  protocol_id: null
+  metric: accuracy
+  value: 76.6
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: Uni-AdaFocus-X3D
+  protocol_stated: Validation set. RGB only. Pretraining not stated. X3D-S and X3D-L, 16+32 frames, 3 crops, 1 clip, 224 x 224, patch size 128 x 128, with sample-wise dynamic computation. Backbones initialized from the official pretrained X3D models, data not named.
+  protocol_id: null
+  metric: accuracy
+  value: 76.2
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: Uni-AdaFocus-X3D
+  protocol_stated: Validation set. RGB only. Pretraining not stated. X3D-S and X3D-L, 16+32 frames, 1 crop, 1 clip, 224 x 224, patch size 128 x 128, without sample-wise dynamic computation. Backbones initialized from the official pretrained X3D models, data not named.
+  protocol_id: null
+  metric: accuracy
+  value: 75.3
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: Uni-AdaFocus-X3D
+  protocol_stated: Validation set. RGB only. Pretraining not stated. X3D-S and X3D-L, 16+32 frames, 1 crop, 1 clip, 224 x 224, patch size 128 x 128, with sample-wise dynamic computation. Backbones initialized from the official pretrained X3D models, data not named.
+  protocol_id: null
+  metric: accuracy
+  value: 75.0
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. Two more Something-Something V2 rows of Table 4 with lower values (60.8 and 62.5) are left out because of the limit of four variants. Also reported and not recorded: Something-Something V1, Jester, ActivityNet, FCVID, Mini-Kinetics, Diving48, RLVS and medical image datasets, FLOPs and throughput.'
