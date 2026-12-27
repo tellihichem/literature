@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: Visual Attention Network
+  authors:
+  - Meng-Hao Guo
+  - Cheng-Ze Lu
+  - Zheng-Ning Liu
+  - Ming-Ming Cheng
+  - Shi-Min Hu
+  year: 2023
+  venue: Computational Visual Media
+  doi: 10.1007/s41095-023-0364-2
+  arxiv: '2202.09741'
+  coverage: partial
+method: VAN
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/Visual-Attention-Network
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: VAN-B6
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-22K. Input size 512 x 512.
+  protocol_id: null
+  metric: miou
+  value: 54.7
+  source: Table 13
+  checked: false
+- dataset: ADE20K
+  method: VAN-B5
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-22K. Input size 512 x 512.
+  protocol_id: null
+  metric: miou
+  value: 53.9
+  source: Table 13
+  checked: false
+- dataset: ADE20K
+  method: VAN-B4
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. UperNet head. Backbones are pretrained on ImageNet-1K or ImageNet-22K, not said which for this table.
+  protocol_id: null
+  metric: miou
+  value: 52.2
+  source: Table 12
+  checked: false
+- dataset: ADE20K
+  method: VAN-B3
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. UperNet head. Backbones are pretrained on ImageNet-1K or ImageNet-22K, not said which for this table.
+  protocol_id: null
+  metric: miou
+  value: 50.6
+  source: Table 12
+  checked: false
+notes: 'Read arXiv v5. The part about this task is Section 4.3 with Tables 12 and 13. Also reported and not recorded: VAN-B2 with UperNet (Table 12), VAN-B0 to B3 with Semantic FPN (Table 12), ImageNet classification, COCO detection, instance and panoptic segmentation, pose estimation and fine-grained classification. The paper does not state the test scale, and it does not name the segmentation head of Table 13.'

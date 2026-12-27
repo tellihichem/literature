@@ -1,0 +1,23 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SCASeg: Strip Cross-Attention for Efficient Semantic Segmentation'
+  authors:
+  - Guoan Xu
+  - Jiaming Chen
+  - Wenfeng Huang
+  - Wenjing Jia
+  - Guangwei Gao
+  - Guo-Jun Qi
+  year: 2026
+  venue: IEEE Transactions on Image Processing
+  doi: 10.1109/tip.2026.3688157
+  arxiv: '2411.17061'
+method: SCASeg
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v2. Tables I, II and III give the mIoU of SCASeg on ADE20K and Cityscapes with single-scale inference for ten backbones (LVT, MiT-B0 to B5, MSCAN-T, MSCAN-S and MSCAN-B); the paper lists the sizes of the training, validation and test sets but does not say on which of them the results are measured, so none is recorded. Also reported and not recorded: COCO-Stuff 164k, Pascal VOC2012 with the ablations, frames per second and GFLOPs.'

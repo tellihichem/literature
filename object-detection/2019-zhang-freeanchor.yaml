@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'FreeAnchor: Learning to Match Anchors for Visual Object Detection'
+  authors:
+  - Xiaosong Zhang
+  - Fang Wan
+  - Chang Liu
+  - Rongrong Ji
+  - Qixiang Ye
+  year: 2019
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '1909.02466'
+method: FreeAnchor
+taxonomy:
+  task: object-detection
+code: https://github.com/zhangxiaosong18/FreeAnchor
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: FreeAnchor**
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. ResNeXt-101 backbone (64x4d), 180k iterations, scale jitter with the range 480 to 960, test scales 480, 640, 800, 960, 1120 and 1280.
+  protocol_id: null
+  metric: ap
+  value: 47.3
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: FreeAnchor*
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-101 backbone (64x4d), 180k iterations, scale jitter with the range 480 to 960.
+  protocol_id: null
+  metric: ap
+  value: 46.0
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: FreeAnchor
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-101 backbone (64x4d), 180k iterations, scale jitter with the range 640 to 800.
+  protocol_id: null
+  metric: ap
+  value: 44.9
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: FreeAnchor
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101 backbone, 180k iterations, scale jitter with the range 640 to 800.
+  protocol_id: null
+  metric: ap
+  value: 43.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: Table 2 with ResNet-50 (38.7) and ResNet-101 (40.9) and 90k iterations, because its split is not named, the NMS recall on the val set (Table 1), AP50, AP75 and AP by object size. The caption of Table 3 does not name the split; the experiment section says that the final results are on test-dev. The pretraining of the backbones is not stated.'

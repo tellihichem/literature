@@ -1,0 +1,67 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Rethinking Decoders for Transformer-based Semantic Segmentation: A Compression Perspective'
+  authors:
+  - Qishuai Wen
+  - Chun-Guang Li
+  year: 2024
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/079017-1577
+  arxiv: '2411.03033'
+method: DEPICT
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/QishuaiWen/DEPICT
+weights: https://github.com/QishuaiWen/DEPICT
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: DEPICT-SA
+  protocol_stated: Validation set. Single scale. Pretraining not stated. ViT-L backbone, resolution 640 x 640, same settings as Segmenter.
+  protocol_id: null
+  metric: miou
+  value: 52.9
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: DEPICT-SA
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ViT-L backbone, resolution 640 x 640, same settings as Segmenter.
+  protocol_id: null
+  metric: miou
+  value: 54.3
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: DEPICT-SA
+  protocol_stated: Validation set. Single scale. Pretraining not stated. ViT-L backbone, resolution 512 x 512, same settings as Segmenter.
+  protocol_id: null
+  metric: miou
+  value: 52.5
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: DEPICT-SA
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ViT-L backbone, resolution 512 x 512, same settings as Segmenter.
+  protocol_id: null
+  metric: miou
+  value: 54.0
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: DEPICT-SA
+  protocol_stated: Validation set. Single scale. Pretraining not stated. ViT-L backbone, two MSSA layers, same settings as Segmenter.
+  protocol_id: null
+  metric: miou
+  value: 78.8
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: DEPICT-SA
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ViT-L backbone, two MSSA layers, same settings as Segmenter.
+  protocol_id: null
+  metric: miou
+  value: 81.0
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v4. Also reported and not recorded: DEPICT-CA with four backbones and DEPICT-SA with ViT-T, ViT-S and ViT-B on ADE20K (Table 1), training on parts of the ADE20K training set (Table 3), ablations (Table 5) and Pascal Context. The paper refers to the Segmenter paper for the training settings and does not say how the backbones are pretrained. For DEPICT-SA with ViT-B and 3 x 100 heads on ADE20K, Table 1 prints 49.2 and Table 5 prints 49.3.'

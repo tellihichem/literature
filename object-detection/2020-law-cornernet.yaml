@@ -1,0 +1,40 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'CornerNet: Detecting Objects as Paired Keypoints'
+  authors:
+  - Hei Law
+  - Jia Deng
+  year: 2020
+  venue: International Journal of Computer Vision
+  doi: 10.1007/s11263-019-01204-1
+  arxiv: '1808.01244'
+method: CornerNet
+taxonomy:
+  task: object-detection
+code: https://github.com/princeton-vl/CornerNet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Hourglass-104, trained from scratch on trainval35k, training input 511 x 511, 250k iterations and an extra 250k, original and flipped images, soft-NMS.
+  protocol_id: null
+  metric: ap
+  value: 40.6
+  source: Table 7
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. Hourglass-104, trained from scratch on trainval35k, training input 511 x 511, 250k iterations and an extra 250k, original and flipped images, soft-NMS.
+  protocol_id: null
+  metric: ap
+  value: 42.2
+  source: Table 7
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Hourglass-104, trained from scratch on trainval35k, training input 511 x 511, 250k iterations, remaining 5k validation images, original and flipped images, soft-NMS.
+  protocol_id: null
+  metric: ap
+  value: 38.4
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. The validation value comes from the ablation study, where the complete model is trained without the extra 250k iterations of the test-dev model. Also reported and not recorded: the ablation rows without corner pooling or without the reduced penalty, the variants with FPN or with anchor boxes, the corner detection mAP, the error analysis with ground truth, AP at other IoU thresholds and by object size, and average recall.'

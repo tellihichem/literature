@@ -1,0 +1,45 @@
+schema: literature/1
+paper:
+  type: method
+  title: Golden Cudgel Network for Real-Time Semantic Segmentation
+  authors:
+  - Guoyu Yang
+  - Yuan Wang
+  - Daming Shi
+  - Yanzhong Wang
+  year: 2025
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52734.2025.02362
+  arxiv: '2503.03325'
+method: GCNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/gyyang23/GCNet
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: GCNet-S
+  protocol_stated: Validation set. Test scale not stated. No pretraining. Trained from scratch, input resolution 1024 x 2048, crop 1024 x 1024, 120000 iterations.
+  protocol_id: null
+  metric: miou
+  value: 77.3
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: GCNet-M
+  protocol_stated: Validation set. Test scale not stated. No pretraining. Trained from scratch, input resolution 1024 x 2048, crop 1024 x 1024, 120000 iterations.
+  protocol_id: null
+  metric: miou
+  value: 79.0
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: GCNet-L
+  protocol_stated: Validation set. Test scale not stated. No pretraining. Trained from scratch, input resolution 1024 x 2048, crop 1024 x 1024, 120000 iterations.
+  protocol_id: null
+  metric: miou
+  value: 79.6
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: CamVid and Pascal VOC 2012, inference speed on several GPUs, parameters, FLOPs and training time, and the ablations on GCNet-S.'

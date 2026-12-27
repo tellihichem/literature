@@ -1,0 +1,23 @@
+schema: literature/1
+paper:
+  type: method
+  title: Expectation-Maximization Attention Networks for Semantic Segmentation
+  authors:
+  - Xia Li
+  - Zhisheng Zhong
+  - Jianlong Wu
+  - Yibo Yang
+  - Zhouchen Lin
+  - Hong Liu
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00926
+  arxiv: '1907.13426'
+method: EMANet
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v2. The paper has no result on ADE20K or Cityscapes. It reports the mean IoU on PASCAL VOC (validation set in Table 1, test set in Table 2), PASCAL Context (Table 3) and COCO Stuff (Table 4). It prints the address of a project page, not a link to the code.

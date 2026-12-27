@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'RepPoints: Point Set Representation for Object Detection'
+  authors:
+  - Ze Yang
+  - Shaohui Liu
+  - Han Hu
+  - Liwei Wang
+  - Stephen Lin
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00975
+  arxiv: '1904.11490'
+method: RepPoints
+taxonomy:
+  task: object-detection
+code: https://github.com/microsoft/RepPoints
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: RPDet (ms train & ms test)
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. ResNet-101-DCN backbone pretrained on ImageNet, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 46.5
+  source: Table 7
+  checked: false
+- dataset: COCO-Detection
+  method: RPDet (ms train)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-DCN backbone pretrained on ImageNet, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 45.0
+  source: Table 7
+  checked: false
+- dataset: COCO-Detection
+  method: RPDet
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-DCN backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 42.8
+  source: Table 7
+  checked: false
+- dataset: COCO-Detection
+  method: RPDet
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101 backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 41.0
+  source: Table 7
+  checked: false
+- dataset: COCO-Detection
+  method: RPDet
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. The paper writes minival, X-101-DCN (ResNeXt-101) backbone pretrained on ImageNet, 2x schedule, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 46.8
+  source: Table 8
+  checked: false
+- dataset: COCO-Detection
+  method: RPDet
+  protocol_stated: COCO val2017. Single scale. No extra data stated. The paper writes minival, X-101-DCN (ResNeXt-101) backbone pretrained on ImageNet, 2x schedule, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 45.6
+  source: Table 8
+  checked: false
+- dataset: COCO-Detection
+  method: RPDet
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. The paper writes minival, R-101-DCN backbone pretrained on ImageNet, 2x schedule, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 46.4
+  source: Table 8
+  checked: false
+- dataset: COCO-Detection
+  method: RPDet
+  protocol_stated: COCO val2017. Single scale. No extra data stated. The paper writes minival, R-101-DCN backbone pretrained on ImageNet, 2x schedule, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 44.8
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v2. RepPoints is the object representation and RPDet is the detector built on it. Also reported and not recorded: eight more minival rows of Table 8 (ResNet-50, ResNet-101 and the DCN models without multi-scale training), the ablations on minival with the 1x schedule (Tables 1 to 6), AP50, AP75 and AP by object size. The training schedule of the test-dev models of Table 7 is not given next to the table.'

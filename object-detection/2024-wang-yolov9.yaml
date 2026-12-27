@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information'
+  authors:
+  - Chien-Yao Wang
+  - I-Hau Yeh
+  - Hong-Yuan Mark Liao
+  year: 2024
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-72751-1_1
+  arxiv: '2402.13616'
+method: YOLOv9
+taxonomy:
+  task: object-detection
+code: https://github.com/WongKinYiu/yolov9
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: YOLOv9-E
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MS COCO 2017 splitting, train-from-scratch, 500 epochs.
+  protocol_id: null
+  metric: ap
+  value: 55.6
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv9-C
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MS COCO 2017 splitting, train-from-scratch, 500 epochs.
+  protocol_id: null
+  metric: ap
+  value: 53.0
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv9-M
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MS COCO 2017 splitting, train-from-scratch, 500 epochs.
+  protocol_id: null
+  metric: ap
+  value: 51.4
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv9-S
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MS COCO 2017 splitting, train-from-scratch, 500 epochs.
+  protocol_id: null
+  metric: ap
+  value: 46.8
+  source: Table 1
+  checked: false
+notes: Read arXiv v2. The GELAN models, which are the same architecture without programmable gradient information, are also in Table 1 (up to 55.0) and are left out. The appendix has two smaller versions of YOLOv9-E (55.1 and 54.5), left out because of the limit of four. AP50, AP75, AP by object size and the ablation tables are not recorded.

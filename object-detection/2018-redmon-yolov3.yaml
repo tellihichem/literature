@@ -1,0 +1,19 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'YOLOv3: An Incremental Improvement'
+  authors:
+  - Joseph Redmon
+  - Ali Farhadi
+  year: 2018
+  venue: null
+  doi: null
+  arxiv: '1804.02767'
+method: YOLOv3
+taxonomy:
+  task: object-detection
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v1. The paper reports COCO AP, AP50, AP75 and AP by object size for YOLOv3 with Darknet-53 at the input sizes 320, 416 and 608 (Table 3 and the table in Figure 1). It names no split for these values, neither in the captions nor in the text, so nothing is recorded. The comparison rows of Table 3 are copied from the RetinaNet paper.

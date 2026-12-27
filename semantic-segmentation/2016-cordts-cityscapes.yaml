@@ -1,0 +1,59 @@
+schema: literature/1
+paper:
+  type: dataset
+  title: The Cityscapes Dataset for Semantic Urban Scene Understanding
+  authors:
+  - Marius Cordts
+  - Mohamed Omran
+  - Sebastian Ramos
+  - Timo Rehfeld
+  - Markus Enzweiler
+  - Rodrigo Benenson
+  - Uwe Franke
+  - Stefan Roth
+  - Bernt Schiele
+  year: 2016
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2016.350
+  arxiv: '1604.01685'
+  coverage: partial
+method: null
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: FCN-32s
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. VGG16 backbone, full resolution images, trained on train+val.
+  protocol_id: null
+  metric: miou
+  value: 61.3
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: FCN-16s
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. VGG16 backbone, full resolution images, trained on train+val.
+  protocol_id: null
+  metric: miou
+  value: 64.3
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: FCN-8s
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. VGG16 backbone, full resolution images, trained on train+val.
+  protocol_id: null
+  metric: miou
+  value: 65.3
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: FCN-8s
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. VGG16 backbone, images downscaled by a factor of 2, trained on train+val.
+  protocol_id: null
+  metric: miou
+  value: 61.9
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. The part on this task is Section 3 (pixel-level semantic labeling); the paper also covers instance-level labeling. Not recorded from Table 4: FCN-8s trained only on the 500 validation images (58.3) and only on the coarse annotations (58.0), and the second block, which holds results provided by third parties. Also reported and not recorded: control experiments with ground truth segments (Table 3), instance-normalized IoU, category IoU, IoU per class, tests on CamVid and KITTI, and instance-level average precision.'

@@ -1,0 +1,90 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SpineNet: Learning Scale-Permuted Backbone for Recognition and Localization'
+  authors:
+  - Xianzhi Du
+  - Tsung-Yi Lin
+  - Pengchong Jin
+  - Golnaz Ghiasi
+  - Mingxing Tan
+  - Yin Cui
+  - Quoc V. Le
+  - Xiaodan Song
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.01161
+  arxiv: '1912.05027'
+  coverage: partial
+method: SpineNet
+taxonomy:
+  task: object-detection
+code: https://github.com/tensorflow/tpu/tree/master/models/official/detection
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: SpineNet-190
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Mask R-CNN, input 1536 x 1536, multi-scale training, training protocol C, 500 epochs, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 52.5
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  method: SpineNet-190
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. RetinaNet, input 1280 x 1280, multi-scale training, training protocol C, 500 epochs, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 52.1
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: SpineNet-143
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. RetinaNet, input 1280 x 1280, multi-scale training, training protocol C, 500 epochs, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 50.7
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: SpineNet-96
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. RetinaNet, input 1024 x 1024, multi-scale training, training protocol C, 500 epochs, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 48.6
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: SpineNet-190
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Mask R-CNN, input 1536 x 1536, multi-scale training, training protocol C, 500 epochs, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 52.2
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  method: SpineNet-143
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Mask R-CNN, input 1280 x 1280, multi-scale training, training protocol B, 350 epochs, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 48.8
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  method: SpineNet-96
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Mask R-CNN, input 1024 x 1024, multi-scale training, training protocol B, 350 epochs, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 47.2
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  method: SpineNet-49
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Mask R-CNN, input 640 x 640, multi-scale training, training protocol B, 350 epochs, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 42.9
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v3. SpineNet is a backbone; only the box AP of its detection tables is used. The four best models for each split are recorded; smaller models, and the RetinaNet models trained with protocol B, are left out. Also reported and not recorded: AP50, AP75, AP by object size, the mask AP, the latency table with RetinaNet (Table 4, split not named), mobile-size models on test-dev (Table 9), ablation studies, and image classification on ImageNet and iNaturalist. The paper says that the models are trained from scratch on train2017.'

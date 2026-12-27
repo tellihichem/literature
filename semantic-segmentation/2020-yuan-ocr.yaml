@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Segmentation Transformer: Object-Contextual Representations for Semantic Segmentation'
+  authors:
+  - Yuhui Yuan
+  - Xiaokang Chen
+  - Xilin Chen
+  - Jingdong Wang
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: null
+  arxiv: '1909.11065'
+method: OCR
+taxonomy:
+  task: semantic-segmentation
+code: https://git.io/openseg
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: OCR
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. HRNetV2-W48 backbone, trained on train+val with the coarse annotations, crop 769 x 769.
+  protocol_id: null
+  metric: miou
+  value: 83.0
+  source: Table 5
+  checked: false
+- dataset: Cityscapes
+  method: OCR
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. HRNetV2-W48 backbone, also pretrained on Mapillary, without the coarse annotations, crop 769 x 769.
+  protocol_id: null
+  metric: miou
+  value: 83.6
+  source: Table 5
+  checked: false
+- dataset: Cityscapes
+  method: OCR
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. HRNetV2-W48 backbone, also pretrained on Mapillary, trained on train+val with the coarse annotations, crop 769 x 769.
+  protocol_id: null
+  metric: miou
+  value: 84.2
+  source: Table 5
+  checked: false
+- dataset: Cityscapes
+  method: HRNet + OCR + SegFix
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. HRNet-W48 backbone, also pretrained on Mapillary, SegFix post-processing, crop 769 x 769.
+  protocol_id: null
+  metric: miou
+  value: 84.5
+  source: Section 4.4
+  checked: false
+- dataset: ADE20K
+  method: OCR
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. Dilated ResNet-101 backbone, crop 520 x 520, 150k iterations.
+  protocol_id: null
+  metric: miou
+  value: 45.28
+  source: Table 5
+  checked: false
+- dataset: ADE20K
+  method: OCR
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. HRNetV2-W48 backbone, crop 520 x 520, 150k iterations.
+  protocol_id: null
+  metric: miou
+  value: 45.66
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v6. Three more Cityscapes test values with lower scores exist in Table 5: ResNet-101 with and without the coarse annotations, and HRNetV2-W48 without them. Also reported and not recorded: ablation values on the Cityscapes validation set, single-scale values in the bar chart of Figure 1, LIP, PASCAL-Context, COCO-Stuff and COCO panoptic segmentation. The paper says for LIP that only flip testing was used, and does not state the test scale for the Cityscapes test set or for ADE20K.'

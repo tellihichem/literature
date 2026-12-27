@@ -1,0 +1,77 @@
+schema: literature/1
+paper:
+  type: method
+  title: In Defense of Pre-trained ImageNet Architectures for Real-time Semantic Segmentation of Road-driving Images
+  authors:
+  - Marin Oršić
+  - Ivan Krešo
+  - Petra Bevandić
+  - Siniša Šegvić
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.01289
+  arxiv: '1903.08469'
+method: SwiftNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/orsic/swiftnet
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: SwiftNetRN-18
+  protocol_stated: Validation set. Test scale not stated. No pretraining. ResNet-18 backbone, single scale model, resolution 2048 x 1024, trained from scratch.
+  protocol_id: null
+  metric: miou
+  value: 70.4
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: SwiftNetRN-18 pyr
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. ResNet-18 backbone, pyramid fusion model, resolution 2048 x 1024.
+  protocol_id: null
+  metric: miou
+  value: 74.4
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: SwiftNetMN V2
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. MobileNetV2 backbone, single scale model, resolution 2048 x 1024.
+  protocol_id: null
+  metric: miou
+  value: 75.3
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: SwiftNetRN-18
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. ResNet-18 backbone, single scale model, resolution 2048 x 1024.
+  protocol_id: null
+  metric: miou
+  value: 75.4
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: SwiftNetRN-18 pyr
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. ResNet-18 backbone, pyramid fusion model, resolution 2048 x 1024.
+  protocol_id: null
+  metric: miou
+  value: 75.1
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: SwiftNetRN-18
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. ResNet-18 backbone, single scale model, resolution 2048 x 1024.
+  protocol_id: null
+  metric: miou
+  value: 75.5
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: SwiftNetRN-18 ens
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. ResNet-18 backbone, ensemble of the single scale model and the pyramid model, resolution 2048 x 1024.
+  protocol_id: null
+  metric: miou
+  value: 76.5
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Two more validation rows of Table 1 exist with lower values: MobileNetV2 trained from scratch, and ResNet-18 at 1024 x 512. Also reported and not recorded: CamVid, speed, and the validation of the decoder width and of the lateral connections. For ResNet-18 at 1024 x 512, Table 1 and Table 3 print slightly different values, 70.2 and 70.35.'

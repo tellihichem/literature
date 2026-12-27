@@ -1,0 +1,89 @@
+schema: literature/1
+paper:
+  type: method
+  title: Deep Dual-resolution Networks for Real-time and Accurate Semantic Segmentation of Road Scenes
+  authors:
+  - Yuanduo Hong
+  - Huihui Pan
+  - Weichao Sun
+  - Yisong Jia
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2101.06085'
+method: DDRNet
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: DDRNet-23-slim
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. Input 2048 x 1024, crop 1024 x 1024, 484 epochs.
+  protocol_id: null
+  metric: miou
+  value: 77.3
+  source: Table IV
+  checked: false
+  notes: Mean of four trials, printed with a standard deviation of 0.4; the best trial is the other value for this model.
+- dataset: Cityscapes
+  method: DDRNet-23-slim
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. Input 2048 x 1024, crop 1024 x 1024, 484 epochs.
+  protocol_id: null
+  metric: miou
+  value: 77.8
+  source: Table IV
+  checked: false
+  notes: Best of four trials; the mean is the other value for this model.
+- dataset: Cityscapes
+  method: DDRNet-23
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. Input 2048 x 1024, crop 1024 x 1024, 484 epochs.
+  protocol_id: null
+  metric: miou
+  value: 79.1
+  source: Table IV
+  checked: false
+  notes: Mean of four trials, printed with a standard deviation of 0.3; the best trial is the other value for this model.
+- dataset: Cityscapes
+  method: DDRNet-23
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. Input 2048 x 1024, crop 1024 x 1024, 484 epochs.
+  protocol_id: null
+  metric: miou
+  value: 79.5
+  source: Table IV
+  checked: false
+  notes: Best of four trials; the mean is the other value for this model.
+- dataset: Cityscapes
+  method: DDRNet-23
+  protocol_stated: Test set. Single scale. Pretrained on ImageNet. Input 2048 x 1024, crop 1024 x 1024, 484 epochs, trained on the training and validation sets, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 79.4
+  source: Table IV
+  checked: false
+- dataset: Cityscapes
+  method: DDRNet-39
+  protocol_stated: Test set. Single scale. Pretrained on ImageNet. Input 2048 x 1024, crop 1024 x 1024, 484 epochs, trained on the training and validation sets, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 80.4
+  source: Table IV
+  checked: false
+- dataset: Cityscapes
+  method: DDRNet-39
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. Crop 1024 x 1024, 484 epochs, trained on the training and validation sets, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 81.9
+  source: Table VII
+  checked: false
+- dataset: Cityscapes
+  method: DDRNet-39 1.5×
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. Crop 1024 x 1024, 484 epochs, trained on the training and validation sets, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 82.4
+  source: Table VII
+  checked: false
+notes: 'Read arXiv v2. Four of the five variants on the Cityscapes test set are recorded, those with the highest mean IoU; DDRNet-23-slim (Table IV) is left out. On the validation set the paper prints the best of four trials with the average and the standard deviation in brackets; both the average and the best are recorded. Also reported and not recorded: CamVid, COCOStuff, ablations and the comparison with HRNet on Cityscapes, and speed.'

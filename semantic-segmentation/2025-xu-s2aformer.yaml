@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'S2AFormer: Strip Self-Attention for Efficient Vision Transformer'
+  authors:
+  - Guoan Xu
+  - Wenfeng Huang
+  - Wenjing Jia
+  - Jiamao Li
+  - Guangwei Gao
+  - Guo-Jun Qi
+  year: 2025
+  venue: IEEE Transactions on Image Processing
+  doi: 10.1109/tip.2025.3639919
+  arxiv: '2505.22195'
+  coverage: partial
+method: S2AFormer
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: S2AFormer-T
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-1K. Semantic FPN, crop 512 x 512, 40,000 iterations.
+  protocol_id: null
+  metric: miou
+  value: 38.0
+  source: Table V
+  checked: false
+- dataset: ADE20K
+  method: S2AFormer-XS
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-1K. Semantic FPN, crop 512 x 512, 40,000 iterations.
+  protocol_id: null
+  metric: miou
+  value: 39.2
+  source: Table V
+  checked: false
+- dataset: ADE20K
+  method: S2AFormer-S
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-1K. Semantic FPN, crop 512 x 512, 40,000 iterations.
+  protocol_id: null
+  metric: miou
+  value: 40.8
+  source: Table V
+  checked: false
+- dataset: ADE20K
+  method: S2AFormer-M
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-1K. Semantic FPN, crop 512 x 512, 40,000 iterations.
+  protocol_id: null
+  metric: miou
+  value: 43.7
+  source: Table V
+  checked: false
+notes: 'Read arXiv v2. The paper presents a general backbone; the part on semantic segmentation is Table V, with Semantic FPN on ADE20K. A fifth and smaller variant, S2AFormer-mini, is in the same table and is not recorded. Also reported and not recorded: ImageNet-1K accuracy, object detection and instance segmentation on COCO, and throughput.'

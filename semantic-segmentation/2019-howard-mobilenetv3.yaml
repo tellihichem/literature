@@ -1,0 +1,78 @@
+schema: literature/1
+paper:
+  type: method
+  title: Searching for MobileNetV3
+  authors:
+  - Andrew Howard
+  - Mark Sandler
+  - Grace Chu
+  - Liang-Chieh Chen
+  - Bo Chen
+  - Mingxing Tan
+  - Weijun Wang
+  - Yukun Zhu
+  - Ruoming Pang
+  - Vijay Vasudevan
+  - Quoc V. Le
+  - Hartwig Adam
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00140
+  arxiv: '1905.02244'
+  coverage: partial
+method: MobileNetV3
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: MobileNetV3-Large
+  protocol_stated: Validation set. Single scale. No pretraining. LR-ASPP head with 128 filters, fine annotations only.
+  protocol_id: null
+  metric: miou
+  value: 72.36
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: MobileNetV3-Small
+  protocol_stated: Validation set. Single scale. No pretraining. LR-ASPP head with 128 filters, fine annotations only.
+  protocol_id: null
+  metric: miou
+  value: 68.38
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: MobileNetV3-Large
+  protocol_stated: Test set. Single scale. No pretraining. Output stride 16, full-resolution input 1024 x 2048, fine annotations only.
+  protocol_id: null
+  metric: miou
+  value: 72.6
+  source: Table 8
+  checked: false
+- dataset: Cityscapes
+  method: MobileNetV3-Large
+  protocol_stated: Test set. Single scale. No pretraining. Output stride 32, full-resolution input 1024 x 2048, fine annotations only.
+  protocol_id: null
+  metric: miou
+  value: 72.0
+  source: Table 8
+  checked: false
+- dataset: Cityscapes
+  method: MobileNetV3-Small
+  protocol_stated: Test set. Single scale. No pretraining. Output stride 16, full-resolution input 1024 x 2048, fine annotations only.
+  protocol_id: null
+  metric: miou
+  value: 69.4
+  source: Table 8
+  checked: false
+- dataset: Cityscapes
+  method: MobileNetV3-Small
+  protocol_stated: Test set. Single scale. No pretraining. Output stride 32, full-resolution input 1024 x 2048, fine annotations only.
+  protocol_id: null
+  metric: miou
+  value: 68.3
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v5. The part on semantic segmentation (Section 6.4) is on this task; the paper is about a general backbone and also covers ImageNet classification and COCO object detection. From Table 7 only rows 8 and 11 are recorded, which the caption names as the segmentation candidates; the other MobileNetV3 rows and the MobileNetV2 rows are not recorded. Also reported and not recorded: multiply-adds and CPU time.'

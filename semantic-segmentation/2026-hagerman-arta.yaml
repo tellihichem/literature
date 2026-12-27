@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ARTA: Adaptive Mixed-Resolution Token Allocation for Efficient Dense Feature Extraction'
+  authors:
+  - David Hagerman
+  - Roman Naeem
+  - Erik Brorsson
+  - Fredrik Kahl
+  - Lennart Svensson
+  year: 2026
+  venue: null
+  doi: null
+  arxiv: '2603.26258'
+method: ARTA
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: ARTA-Base
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. ARTA-Base encoder, Mask2Former decoder, crop 512 x 512, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 53.5
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: ARTA-Base
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ARTA-Base encoder, Mask2Former decoder, crop 512 x 512, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 54.6
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: ARTA-Small
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. ARTA-Small encoder, Mask2Former decoder, crop 512 x 512, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 52.1
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: ARTA-Small
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ARTA-Small encoder, Mask2Former decoder, crop 512 x 512, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 53.9
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: ARTA-Base
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. ARTA-Base encoder, Mask2Former decoder, crop 1024 x 1024, 90k iterations, sliding window test.
+  protocol_id: null
+  metric: miou
+  value: 82.6
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: ARTA-Base
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ARTA-Base encoder, Mask2Former decoder, crop 1024 x 1024, 90k iterations, sliding window test.
+  protocol_id: null
+  metric: miou
+  value: 83.3
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: ARTA-Small
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. ARTA-Small encoder, Mask2Former decoder, crop 1024 x 1024, 90k iterations, sliding window test.
+  protocol_id: null
+  metric: miou
+  value: 81.9
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: ARTA-Small
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ARTA-Small encoder, Mask2Former decoder, crop 1024 x 1024, 90k iterations, sliding window test.
+  protocol_id: null
+  metric: miou
+  value: 83.2
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. The two largest models are recorded with both test scales; ARTA-Tiny on ADE20K and Cityscapes is not (Tables 2 and 3). Also reported and not recorded: COCO-Stuff, the ablations of ARTA-Tiny on ADE20K, speed and memory. The paper says ImageNet for the pretraining and leaves the details to a supplement that is not in this version.'

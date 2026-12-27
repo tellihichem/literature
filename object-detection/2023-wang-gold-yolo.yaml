@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Gold-YOLO: Efficient Object Detector via Gather-and-Distribute Mechanism'
+  authors:
+  - Chengcheng Wang
+  - Wei He
+  - Ying Nie
+  - Jianyuan Guo
+  - Chuanjian Liu
+  - Kai Han
+  - Yunhe Wang
+  year: 2023
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/075280-2224
+  arxiv: '2309.11331'
+method: Gold-YOLO
+taxonomy:
+  task: object-detection
+code: https://github.com/huawei-noah/Efficient-Computing/tree/master/Detection/Gold-YOLO
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: Gold-YOLO-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Input 640 x 640, 300 epochs, with self-distillation, backbone with MIM pretraining on ImageNet-1K.
+  protocol_id: null
+  metric: ap
+  value: 53.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: Gold-YOLO-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Input 640 x 640, 300 epochs, with self-distillation, no MIM pretraining.
+  protocol_id: null
+  metric: ap
+  value: 53.2
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: Gold-YOLO-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Input 640 x 640, 300 epochs, without self-distillation, backbone with MIM pretraining on ImageNet-1K.
+  protocol_id: null
+  metric: ap
+  value: 52.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: Gold-YOLO-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Input 640 x 640, 300 epochs, without self-distillation, no MIM pretraining.
+  protocol_id: null
+  metric: ap
+  value: 51.8
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v5. The four best values of the comparison table are recorded, all of the size L; the sizes N, S and M are left out. Table 7 of the appendix repeats the values with two decimals. Also reported and not recorded: AP50, AP by object size, models without the LAF module, and the same neck in Mask R-CNN and EfficientDet on COCO (Tables 4 and 6), whose split is not named.'

@@ -1,0 +1,40 @@
+schema: literature/1
+paper:
+  type: method
+  title: Your ViT is Secretly an Image Segmentation Model
+  authors:
+  - Tommie Kerssies
+  - Niccolò Cavagnero
+  - Alexander Hermans
+  - Narges Norouzi
+  - Giuseppe Averta
+  - Bastian Leibe
+  - Gijs Dubbelman
+  - Daan de Geus
+  year: 2025
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52734.2025.02356
+  arxiv: '2503.19108'
+  coverage: partial
+method: EoMT
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Validation set. Test scale not stated. Pretrained on DINOv2. ViT-L backbone, input size 1024 x 1024, windowed inference, 107 epochs.
+  protocol_id: null
+  metric: miou
+  value: 84.2
+  source: Table 5
+  checked: false
+- dataset: ADE20K
+  protocol_stated: Validation set. Test scale not stated. Pretrained on DINOv2. ViT-L backbone, input size 512 x 512, windowed inference, 31 epochs.
+  protocol_id: null
+  metric: miou
+  value: 58.4
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. The part on semantic segmentation is Table 5, with Tables 8 and 9 on Cityscapes. Also reported and not recorded: panoptic segmentation on COCO and ADE20K, instance segmentation on COCO, out-of-distribution results on BRAVO, and the Cityscapes result with token merging. The values of ViT-Adapter with Mask2Former in Table 5 are a re-implementation of a baseline by the authors and are not recorded.'

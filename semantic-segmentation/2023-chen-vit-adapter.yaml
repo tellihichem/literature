@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: Vision Transformer Adapter for Dense Predictions
+  authors:
+  - Zhe Chen
+  - Yuchen Duan
+  - Wenhai Wang
+  - Junjun He
+  - Tong Lu
+  - Jifeng Dai
+  - Yu Qiao
+  year: 2023
+  venue: International Conference on Learning Representations (ICLR)
+  doi: null
+  arxiv: '2205.08534'
+  coverage: partial
+method: ViT-Adapter
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/czczup/ViT-Adapter
+weights: https://github.com/czczup/ViT-Adapter
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: ViT-Adapter-L (w/ BEiTv2)
+  protocol_stated: Validation set. Single scale. Pretrained on multi-modal data (BEiTv2). ViT-L backbone with BEiTv2 pre-training, Mask2Former, crop 896, 80k iterations after 80k iterations on COCO-Stuff.
+  protocol_id: null
+  metric: miou
+  value: 61.2
+  source: Table 9
+  checked: false
+- dataset: ADE20K
+  method: ViT-Adapter-L (w/ BEiTv2)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on multi-modal data (BEiTv2). ViT-L backbone with BEiTv2 pre-training, Mask2Former, crop 896, 80k iterations after 80k iterations on COCO-Stuff.
+  protocol_id: null
+  metric: miou
+  value: 61.5
+  source: Table 9
+  checked: false
+- dataset: ADE20K
+  method: ViT-Adapter-L (w/ BEiT)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. ViT-L backbone with BEiT pre-training, Mask2Former, crop 896, 80k iterations after 80k iterations on COCO-Stuff.
+  protocol_id: null
+  metric: miou
+  value: 59.4
+  source: Table 9
+  checked: false
+- dataset: ADE20K
+  method: ViT-Adapter-L (w/ BEiT)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. ViT-L backbone with BEiT pre-training, Mask2Former, crop 896, 80k iterations after 80k iterations on COCO-Stuff.
+  protocol_id: null
+  metric: miou
+  value: 60.5
+  source: Table 9
+  checked: false
+notes: 'Read arXiv v4. The part on semantic segmentation is Section 4.2, Tables 3, 5, 9 and 11 and Appendix A.2; the rest is object detection and instance segmentation on COCO. Also reported and not recorded: the T, S, B and L models with Semantic FPN and UperNet (Table 3), the L models without COCO-Stuff (Table 9), and a model with a frozen ViT (Table 11). The BEiT-3 row of Tables 5 and 9 is taken by the authors from the BEiT-3 paper and is not recorded here.'

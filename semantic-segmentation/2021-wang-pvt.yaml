@@ -1,0 +1,59 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Pyramid Vision Transformer: A Versatile Backbone for Dense Prediction without Convolutions'
+  authors:
+  - Wenhai Wang
+  - Enze Xie
+  - Xiang Li
+  - Deng-Ping Fan
+  - Kaitao Song
+  - Ding Liang
+  - Tong Lu
+  - Ping Luo
+  - Ling Shao
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.00061
+  arxiv: '2102.12122'
+  coverage: partial
+method: PVT
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/whai362/PVT
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: PVT-Large
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. Semantic FPN, PVT-Large backbone, crop 512 x 512, 320k iterations, multi-scale flip test.
+  protocol_id: null
+  metric: miou
+  value: 44.8
+  source: Table 5
+  checked: false
+- dataset: ADE20K
+  method: PVT-Large
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. Semantic FPN, PVT-Large backbone, crop 512 x 512, 80k iterations, shorter side 512 at test.
+  protocol_id: null
+  metric: miou
+  value: 42.1
+  source: Table 5
+  checked: false
+- dataset: ADE20K
+  method: PVT-Medium
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. Semantic FPN, PVT-Medium backbone, crop 512 x 512, 80k iterations, shorter side 512 at test.
+  protocol_id: null
+  metric: miou
+  value: 41.6
+  source: Table 5
+  checked: false
+- dataset: ADE20K
+  method: PVT-Small
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. Semantic FPN, PVT-Small backbone, crop 512 x 512, 80k iterations, shorter side 512 at test.
+  protocol_id: null
+  metric: miou
+  value: 39.8
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. A general backbone; only Section 5.3 and a part of Section 5.4 are about semantic segmentation. Also reported and not recorded: PVT-Tiny with Semantic FPN (Table 5), PVT-Small with the Trans2Seg head on ADE20K (Table 7, where the split is not named), ImageNet classification, and COCO detection and instance segmentation.'

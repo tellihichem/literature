@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'K-Net: Towards Unified Image Segmentation'
+  authors:
+  - Wenwei Zhang
+  - Jiangmiao Pang
+  - Kai Chen
+  - Chen Change Loy
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2106.14855'
+  coverage: partial
+method: K-Net
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/ZwwWayne/K-Net
+weights: https://github.com/ZwwWayne/K-Net
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: UperNet + K-Net (Swin-L)
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. Swin-L backbone, 640 x 640 images, test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 54.3
+  source: Table 3 (b)
+  checked: false
+- dataset: ADE20K
+  method: UperNet + K-Net (Swin-L)
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. Swin-L backbone, 512 x 512 images, 80k iterations, test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 53.3
+  source: Table 3 (b)
+  checked: false
+- dataset: ADE20K
+  method: UperNet + K-Net (Swin-L)
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. Swin-L backbone, 512 x 512 images, 80k iterations, before test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 52.0
+  source: Table 3 (a)
+  checked: false
+  notes: Table 3 (a) prints 52 and Appendix B.2 prints 52.0.
+- dataset: ADE20K
+  method: DLab.v3 + K-Net (R50)
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. R50 backbone, 512 x 512 images, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 44.6
+  source: Table 3 (a)
+  checked: false
+notes: 'Read arXiv v2. The part on semantic segmentation is Table 3, Table 5 and Appendix B.2; the paper also covers panoptic and instance segmentation on COCO. Also reported and not recorded: K-Net added to FCN, PSPNet and UperNet with an R50 backbone on ADE20K (Table 3 (a)), and the number of kernel update rounds (Table 5). The paper speaks of test-time augmentation for Table 3 (b) and does not say which scales are used.'

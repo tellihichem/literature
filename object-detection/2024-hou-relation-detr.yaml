@@ -1,0 +1,44 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Relation DETR: Exploring Explicit Position Relation Prior for Object Detection'
+  authors:
+  - Xiuquan Hou
+  - Meiqin Liu
+  - Senlin Zhang
+  - Ping Wei
+  - Badong Chen
+  - Xuguang Lan
+  year: 2024
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-72973-7_6
+  arxiv: '2407.11699'
+method: Relation-DETR
+taxonomy:
+  task: object-detection
+code: https://github.com/xiuqhou/Relation-DETR
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-L backbone pretrained on ImageNet-22K, 12 epochs.
+  protocol_id: null
+  metric: ap
+  value: 57.8
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet-1K, 24 epochs.
+  protocol_id: null
+  metric: ap
+  value: 52.1
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet-1K, 12 epochs.
+  protocol_id: null
+  metric: ap
+  value: 51.7
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the position relation encoder added to other DETR detectors (Tables 6 and 7), results on the defect datasets CSD and MSSD and on the class-agnostic set SA-Det-100k, AP50, AP75, AP by object size and ablations.'

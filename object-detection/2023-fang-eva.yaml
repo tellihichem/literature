@@ -1,0 +1,64 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'EVA: Exploring the Limits of Masked Visual Representation Learning at Scale'
+  authors:
+  - Yuxin Fang
+  - Wen Wang
+  - Binhui Xie
+  - Quan Sun
+  - Ledell Wu
+  - Xinggang Wang
+  - Tiejun Huang
+  - Xinlong Wang
+  - Yue Cao
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.01855
+  arxiv: '2211.07636'
+  coverage: partial
+method: EVA
+taxonomy:
+  task: object-detection
+code: https://github.com/baaivision/EVA
+weights: https://github.com/baaivision/EVA
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Cascade Mask R-CNN, EVA encoder pretrained on merged-30M, intermediate fine-tuning on Objects365, input 1280, Soft-NMS, COCO val.'
+  protocol_id: null
+  metric: ap
+  value: 64.2
+  source: Table 7
+  checked: false
+  notes: Table 8 (b) prints 64.1 for the single-scale test on the val set.
+- dataset: COCO-Detection
+  protocol_stated: 'COCO val2017. Multi-scale test. Extra data: Objects365. Cascade Mask R-CNN, EVA encoder pretrained on merged-30M, intermediate fine-tuning on Objects365, input 1280, Soft-NMS, COCO val, test-time augmentation.'
+  protocol_id: null
+  metric: ap
+  value: 64.5
+  source: Table 7
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Cascade Mask R-CNN, EVA encoder pretrained on merged-30M, intermediate fine-tuning on Objects365, input 1280, Soft-NMS, COCO val.'
+  protocol_id: null
+  metric: ap
+  value: 64.1
+  source: Table 8 (b)
+  checked: false
+  notes: Table 7 prints 64.2 for the model without test-time augmentation on the val set.
+- dataset: COCO-Detection
+  protocol_stated: 'COCO test-dev. Single scale. Extra data: Objects365. Cascade Mask R-CNN, EVA encoder pretrained on merged-30M, intermediate fine-tuning on Objects365, input 1280, Soft-NMS.'
+  protocol_id: null
+  metric: ap
+  value: 64.4
+  source: Table 7
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: 'COCO test-dev. Multi-scale test. Extra data: Objects365. Cascade Mask R-CNN, EVA encoder pretrained on merged-30M, intermediate fine-tuning on Objects365, input 1280, Soft-NMS, test-time augmentation.'
+  protocol_id: null
+  metric: ap
+  value: 64.7
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v2. The part on this task is Section 2.3.3; the paper also covers image and video classification, semantic segmentation and contrastive language-image pretraining. Also reported and not recorded: the mask AP on COCO, and the box and mask AP on LVIS. The single-scale box AP on COCO val is 64.2 in Table 7 and 64.1 in Table 8 (b).'
