@@ -1,0 +1,51 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'X3D: Expanding Architectures for Efficient Video Recognition'
+  authors:
+  - Christoph Feichtenhofer
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00028
+  arxiv: '2004.04730'
+  coverage: partial
+method: X3D
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/SlowFast
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: X3D-M
+  protocol_stated: 'Validation set. RGB only. No pretraining. 16 frames with stride 5, 10-LeftCenterRight testing: 3 crops, 10 clips (30 views), input 224 x 224.'
+  protocol_id: null
+  metric: accuracy
+  value: 76.0
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: X3D-L
+  protocol_stated: 'Validation set. RGB only. No pretraining. 10-LeftCenterRight testing: 3 crops, 10 clips (30 views).'
+  protocol_id: null
+  metric: accuracy
+  value: 77.5
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: X3D-XL
+  protocol_stated: 'Validation set. RGB only. No pretraining. 16 frames with stride 5, 10-LeftCenterRight testing: 3 crops, 10 clips (30 views), input 312 x 312.'
+  protocol_id: null
+  metric: accuracy
+  value: 79.1
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: X3D-XXL
+  protocol_stated: 'Validation set. RGB only. No pretraining. 10-LeftCenterRight testing: 3 crops, 10 clips (30 views).'
+  protocol_id: null
+  metric: accuracy
+  value: 80.4
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Only the action classification part on Kinetics-400 is recorded. Also reported and not recorded: the 10-Center results of the smaller and the same models on the validation and the test set (Tables 2 and 7), the mean of top-1 and top-5 on the test set, Kinetics-600, Charades and AVA detection.'

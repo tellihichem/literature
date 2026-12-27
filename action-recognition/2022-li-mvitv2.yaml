@@ -1,0 +1,81 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MViTv2: Improved Multiscale Vision Transformers for Classification and Detection'
+  authors:
+  - Yanghao Li
+  - Chao-Yuan Wu
+  - Haoqi Fan
+  - Karttikeya Mangalam
+  - Bo Xiong
+  - Jitendra Malik
+  - Christoph Feichtenhofer
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00476
+  arxiv: '2112.01526'
+  coverage: partial
+method: MViTv2
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/mvit
+weights: https://github.com/facebookresearch/mvit
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: MViTv2-L
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. 40 x 3 frames x stride, 3 spatial crops, 5 temporal clips, 312 x 312.
+  protocol_id: null
+  metric: accuracy
+  value: 86.1
+  source: Table 10
+  checked: false
+- dataset: Kinetics-400
+  method: MViTv2-B
+  protocol_stated: Split not stated. RGB only. No pretraining. 32 x 3 frames x stride, 1 spatial crop, 5 temporal clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 82.9
+  source: Table 10
+  checked: false
+- dataset: Kinetics-400
+  method: MViTv2-S
+  protocol_stated: Split not stated. RGB only. No pretraining. 16 x 4 frames x stride, 1 spatial crop, 5 temporal clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 81.0
+  source: Table 10
+  checked: false
+- dataset: Something-Something-V2
+  method: MViTv2-L
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K and Kinetics-400. 40 x 3, 3 spatial crops, 1 temporal clip, 312 x 312.
+  protocol_id: null
+  metric: accuracy
+  value: 73.3
+  source: Table 13
+  checked: false
+- dataset: Something-Something-V2
+  method: MViTv2-B
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K and Kinetics-400. 32 x 3, 3 spatial crops, 1 temporal clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 72.1
+  source: Table 13
+  checked: false
+- dataset: Something-Something-V2
+  method: MViTv2-B
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. 32 x 3, 3 spatial crops, 1 temporal clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 70.5
+  source: Table 13
+  checked: false
+- dataset: Something-Something-V2
+  method: MViTv2-S
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. 16 x 4, 3 spatial crops, 1 temporal clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 68.2
+  source: Table 13
+  checked: false
+notes: 'Read arXiv v2. Only Section 6 and Appendix B are about video recognition; the rest is image classification and object detection. Not recorded: Kinetics-600, Kinetics-700, AVA, and the ablation in Table 14 on Kinetics-400 with other pretraining and 1 x 10 views. The PDF has no version stamp; the version comes from the arXiv record.'

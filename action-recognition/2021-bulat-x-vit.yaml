@@ -1,0 +1,64 @@
+schema: literature/1
+paper:
+  type: method
+  title: Space-time Mixing Attention for Video Transformer
+  authors:
+  - Adrian Bulat
+  - Juan-Manuel Perez-Rua
+  - Swathikiran Sudhakaran
+  - Brais Martinez
+  - Georgios Tzimiropoulos
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2106.05968'
+method: X-ViT
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. ViT-B/16, 16 frames, 3 crops, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 80.2
+  source: Table 6
+  checked: false
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. ViT-B/16, 8 frames, 3 crops, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 78.5
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K and Kinetics-600. ViT-B/16, 16 frames, 3 crops, 1 clip.
+  protocol_id: null
+  metric: accuracy
+  value: 67.2
+  source: Table 7
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. ViT-B/16, 32 frames, 3 crops, 1 clip.
+  protocol_id: null
+  metric: accuracy
+  value: 66.4
+  source: Table 7
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. ViT-B/16, 16 frames, 3 crops, 1 clip.
+  protocol_id: null
+  metric: accuracy
+  value: 66.2
+  source: Table 7
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. ViT-B/16, 8 frames, 3 crops, 1 clip.
+  protocol_id: null
+  metric: accuracy
+  value: 64.4
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: Kinetics-600, Epic-Kitchens-100, and the ablation rows, among them a variant with a summary token at 78.7 on Kinetics-400. The authors used about 261k Kinetics-400 clips because some videos are no longer online. The paper does not name the split for the two datasets, and announces code without a link.'

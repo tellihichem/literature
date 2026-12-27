@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: Masked Autoencoders As Spatiotemporal Learners
+  authors:
+  - Christoph Feichtenhofer
+  - Haoqi Fan
+  - Yanghao Li
+  - Kaiming He
+  year: 2022
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/068431-2605
+  arxiv: '2205.09113'
+  coverage: partial
+method: MAE
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/mae_st
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: MAE ViT-H
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-600. ViT-H, 16 frames, 3 spatial views, 7 temporal views, 224 x 224, self-supervised pretraining, then supervised intermediate fine-tuning on Kinetics-600.
+  protocol_id: null
+  metric: accuracy
+  value: 86.8
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: MAE ViT-L
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-600. ViT-L, 16 frames, 3 spatial views, 7 temporal views, 224 x 224, self-supervised pretraining, then supervised intermediate fine-tuning on Kinetics-600.
+  protocol_id: null
+  metric: accuracy
+  value: 86.5
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: MAE ViT-H
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-H, 32 frames, 3 spatial views, 7 temporal views, 312 x 312, self-supervised pretraining.
+  protocol_id: null
+  metric: accuracy
+  value: 86.0
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: MAE ViT-L
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-L, 40 frames, 3 spatial views, 7 temporal views, 312 x 312, self-supervised pretraining.
+  protocol_id: null
+  metric: accuracy
+  value: 85.8
+  source: Table 7
+  checked: false
+- dataset: Something-Something-V2
+  method: MAE ViT-H
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-700. ViT-H, 16 frames, 3 spatial views, 1 temporal view, 224 x 224, self-supervised pretraining, no intermediate fine-tuning.
+  protocol_id: null
+  metric: accuracy
+  value: 75.5
+  source: Table 9 (c)
+  checked: false
+- dataset: Something-Something-V2
+  method: MAE ViT-H
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-600. ViT-H, 16 frames, 3 spatial views, 1 temporal view, 224 x 224, self-supervised pretraining, no intermediate fine-tuning.
+  protocol_id: null
+  metric: accuracy
+  value: 75.2
+  source: Table 9 (b)
+  checked: false
+- dataset: Something-Something-V2
+  method: MAE ViT-H
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. ViT-H, 16 frames, 3 spatial views, 1 temporal view, 224 x 224, self-supervised pretraining, no intermediate fine-tuning.
+  protocol_id: null
+  metric: accuracy
+  value: 74.1
+  source: Table 9 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: MAE ViT-L
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-700. ViT-L, 16 frames, 3 spatial views, 1 temporal view, 224 x 224, self-supervised pretraining, no intermediate fine-tuning.
+  protocol_id: null
+  metric: accuracy
+  value: 73.6
+  source: Table 9 (c)
+  checked: false
+notes: 'Read arXiv v2. Only the part on action classification is used; the paper also reports action detection on AVA and image classification on ImageNet-1K. Not recorded: the lower rows of the comparison tables (on Kinetics-400 ViT-B, ViT-L and ViT-H at 224 x 224 with Kinetics-400 pretraining, on Something-Something V2 ViT-L with Kinetics-400 and Kinetics-600 pretraining), the ablations, the pretraining on ImageNet-1K and on Instagram videos, and top-5 accuracy. The paper names the validation set for Kinetics-400 but no split for Something-Something V2.'

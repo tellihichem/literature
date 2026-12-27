@@ -1,0 +1,89 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'VideoMamba: State Space Model for Efficient Video Understanding'
+  authors:
+  - Kunchang Li
+  - Xinhao Li
+  - Yi Wang
+  - Yinan He
+  - Yali Wang
+  - Limin Wang
+  - Yu Qiao
+  year: 2024
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-73347-5_14
+  arxiv: '2403.06977'
+  coverage: partial
+method: VideoMamba
+taxonomy:
+  task: action-recognition
+code: https://github.com/OpenGVLab/VideoMamba
+weights: https://github.com/OpenGVLab/VideoMamba
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: VideoMamba-M800e
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. 64 frames, 3 x 4 views, 384 x 384, self-supervised masked pretraining for 800 epochs with a CLIP-ViT-B teacher, extra data CLIP-400M in the teacher.
+  protocol_id: null
+  metric: accuracy
+  value: 85.0
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: VideoMamba-M800e
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. 32 frames, 3 x 4 views, 224 x 224, self-supervised masked pretraining for 800 epochs with a CLIP-ViT-B teacher, extra data CLIP-400M in the teacher.
+  protocol_id: null
+  metric: accuracy
+  value: 83.9
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: VideoMamba-M800e
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. 16 frames, 3 x 4 views, 224 x 224, self-supervised masked pretraining for 800 epochs with a CLIP-ViT-B teacher, extra data CLIP-400M in the teacher.
+  protocol_id: null
+  metric: accuracy
+  value: 83.4
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: VideoMamba-M
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. 64 frames, 3 x 4 views, 384 x 384.
+  protocol_id: null
+  metric: accuracy
+  value: 83.3
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: VideoMamba-M800e
+  protocol_stated: Validation set. RGB only. Pretrained on Something-Something V2. 16 frames, 3 x 2 views, 288 x 288, self-supervised masked pretraining for 800 epochs with a CLIP-ViT-B teacher, extra data CLIP-400M in the teacher.
+  protocol_id: null
+  metric: accuracy
+  value: 71.4
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: VideoMamba-M800e
+  protocol_stated: Validation set. RGB only. Pretrained on Something-Something V2. 16 frames, 3 x 2 views, 224 x 224, self-supervised masked pretraining for 800 epochs with a CLIP-ViT-B teacher, extra data CLIP-400M in the teacher.
+  protocol_id: null
+  metric: accuracy
+  value: 71.0
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: VideoMamba-M800e
+  protocol_stated: Validation set. RGB only. Pretrained on Something-Something V2. 8 frames, 3 x 2 views, 224 x 224, self-supervised masked pretraining for 800 epochs with a CLIP-ViT-B teacher, extra data CLIP-400M in the teacher.
+  protocol_id: null
+  metric: accuracy
+  value: 70.2
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: VideoMamba-M
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. 16 frames, 3 x 4 views, 288 x 288.
+  protocol_id: null
+  metric: accuracy
+  value: 68.4
+  source: Table 4
+  checked: false
+notes: Read arXiv v2. Only Section 4.2 is about action recognition in short videos. Tables 3 and 4 have more sizes, frame counts and resolutions, and the appendix Table I has a further model with 64 frames at 224 x 224 (84.3); they are left out because of the limit of four variants. ImageNet, Breakfast, COIN, LVU and video-text retrieval are not recorded.

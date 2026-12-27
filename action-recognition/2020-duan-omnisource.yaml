@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: Omni-sourced Webly-supervised Learning for Video Recognition
+  authors:
+  - Haodong Duan
+  - Yue Zhao
+  - Yuanjun Xiong
+  - Wentao Liu
+  - Dahua Lin
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58555-6_40
+  arxiv: '2003.13042'
+method: OmniSource
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: irCSN-32x2 (OmniSource)
+  protocol_stated: Split not stated. RGB only. Pretrained on IG-65M. irCSN-152, 32 x 2 input, joint training with web images and videos collected for the 400 classes, views not stated.
+  protocol_id: null
+  metric: accuracy
+  value: 83.6
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: SlowOnly-8x8 (OmniSource)
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. ResNet101, 8 x 8 input, joint training with web images and videos collected for the 400 classes, views not stated.
+  protocol_id: null
+  metric: accuracy
+  value: 80.5
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: SlowOnly-8x8 (OmniSource)
+  protocol_stated: Split not stated. RGB only. No pretraining. ResNet101, 8 x 8 input, joint training with web images and videos collected for the 400 classes, views not stated.
+  protocol_id: null
+  metric: accuracy
+  value: 80.4
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: TSN-3seg (OmniSource)
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. EfficientNet-b4, 3 segments, joint training with web images and videos collected for the 400 classes, views not stated.
+  protocol_id: null
+  metric: accuracy
+  value: 75.2
+  source: Table 7
+  checked: false
+notes: Read arXiv v2. Table 7 also has TSN with ResNet50, and Table 3 has more backbones and pretrainings; they are left out because of the limit of four variants. UCF101, HMDB51, Youtube-car, the ablations and the runs with a part of the labels are not recorded. The only code link in the paper is the MMAction toolbox.

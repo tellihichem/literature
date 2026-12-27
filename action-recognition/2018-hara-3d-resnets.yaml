@@ -1,0 +1,92 @@
+schema: literature/1
+paper:
+  type: comparative
+  title: Can Spatiotemporal 3D CNNs Retrace the History of 2D CNNs and ImageNet?
+  authors:
+  - Kensho Hara
+  - Hirokatsu Kataoka
+  - Yutaka Satoh
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00685
+  arxiv: '1711.09577'
+method: null
+taxonomy:
+  task: action-recognition
+code: https://github.com/kenshohara/3D-ResNets-PyTorch
+weights: https://github.com/kenshohara/3D-ResNets-PyTorch
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: ResNeXt-101
+  protocol_stated: Validation set. RGB only. No pretraining. 3D convolutions, non-overlapping 16-frame clips with scores averaged over the video, center crop, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 65.1
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: Wide ResNet-50
+  protocol_stated: Validation set. RGB only. No pretraining. 3D convolutions, non-overlapping 16-frame clips with scores averaged over the video, center crop, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 64.1
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: ResNet-200
+  protocol_stated: Validation set. RGB only. No pretraining. 3D convolutions, non-overlapping 16-frame clips with scores averaged over the video, center crop, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 63.1
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: ResNet-152
+  protocol_stated: Validation set. RGB only. No pretraining. 3D convolutions, non-overlapping 16-frame clips with scores averaged over the video, center crop, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 63.0
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: ResNet-101
+  protocol_stated: Validation set. RGB only. No pretraining. 3D convolutions, non-overlapping 16-frame clips with scores averaged over the video, center crop, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 62.8
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: ResNet-50
+  protocol_stated: Validation set. RGB only. No pretraining. 3D convolutions, non-overlapping 16-frame clips with scores averaged over the video, center crop, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 61.3
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: ResNet-200 (pre-act)
+  protocol_stated: Validation set. RGB only. No pretraining. 3D convolutions, non-overlapping 16-frame clips with scores averaged over the video, center crop, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 63.0
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: DenseNet-201
+  protocol_stated: Validation set. RGB only. No pretraining. 3D convolutions, non-overlapping 16-frame clips with scores averaged over the video, center crop, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 61.3
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: DenseNet-121
+  protocol_stated: Validation set. RGB only. No pretraining. 3D convolutions, non-overlapping 16-frame clips with scores averaged over the video, center crop, 112 x 112, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 59.7
+  source: Table 2
+  checked: false
+notes: Read arXiv v2. The authors trained 3D versions of existing architectures under one protocol. ResNet-18 and ResNet-34 in Table 2 are left out because of the limit of four variants for each architecture. On the Kinetics test set the paper gives for its own models only the mean of top-1 and top-5, which is not recorded. UCF-101, HMDB-51 and ActivityNet are not recorded.

@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TRecViT: A Recurrent Video Transformer'
+  authors:
+  - Viorica Pătrăucean
+  - Xu Owen He
+  - Joseph Heyward
+  - Chuhan Zhang
+  - Mehdi S. M. Sajjadi
+  - George-Cristian Muraru
+  - Artem Zholus
+  - Mahdi Karami
+  - Ross Goroshin
+  - Yutian Chen
+  - Simon Osindero
+  - João Carreira
+  - Razvan Pascanu
+  year: 2025
+  venue: Transactions on Machine Learning Research
+  doi: null
+  arxiv: '2412.14294'
+  coverage: partial
+method: TRecViT
+taxonomy:
+  task: action-recognition
+code: https://github.com/google-deepmind/trecvit
+weights: https://github.com/google-deepmind/trecvit
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. Base version, 32 frames, stride 2, 3 crops, 4 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 76.5
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. Base version, 32 frames, stride 2, 3 crops, 4 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 66.8
+  source: Table 3
+  checked: false
+  notes: Best of five seeds; the paper gives a mean of 66.6 with a deviation of 0.2 over the five seeds.
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K. Base version, 64 frames, stride 2, 3 crops, 4 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 68.2
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. The paper covers several video tasks; only the supervised classification is recorded. Also reported and not recorded: classification with frozen self-supervised features (Table 5), point tracking, a long video memory task, training from scratch in a plot, the ablations, and the ViViT baselines that the authors trained. The Kinetics-400 copy of the authors has 241,512 videos, fewer than in earlier papers. The paper lists training, validation and test splits for it and does not say which one is used for the results.'

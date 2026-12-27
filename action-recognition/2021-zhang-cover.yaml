@@ -1,0 +1,73 @@
+schema: literature/1
+paper:
+  type: method
+  title: Co-training Transformer with Videos and Images Improves Action Recognition
+  authors:
+  - Bowen Zhang
+  - Jiahui Yu
+  - Christopher Fifty
+  - Wei Han
+  - Andrew M. Dai
+  - Ruoming Pang
+  - Fei Sha
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2112.07175'
+method: CoVeR
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Test set. RGB only. Pretrained on JFT-3B. TimeSFormer with 24 blocks, 16 frames, 1 temporal crop x 3 spatial crops, 448 x 448, co-trained on Kinetics-400, SSv2, Moments in Time and ImageNet.
+  protocol_id: null
+  metric: accuracy
+  value: 87.2
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  protocol_stated: Test set. RGB only. Pretrained on JFT-300M. TimeSFormer with 24 blocks, 16 frames, 1 temporal crop x 3 spatial crops, 448 x 448, co-trained on Kinetics-400, SSv2, Moments in Time and ImageNet.
+  protocol_id: null
+  metric: accuracy
+  value: 86.3
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  protocol_stated: Test set. RGB only. Pretrained on ImageNet-21K. TimeSFormer with 24 blocks, 16 frames, 1 temporal crop x 3 spatial crops, 448 x 448, co-trained on Kinetics-400, SSv2, Moments in Time and ImageNet.
+  protocol_id: null
+  metric: accuracy
+  value: 83.1
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Test set. RGB only. Pretrained on JFT-3B. TimeSFormer with 24 blocks, 16 frames, 1 temporal crop x 3 spatial crops, 448 x 448, co-trained on Kinetics-600, SSv2, Moments in Time and ImageNet.
+  protocol_id: null
+  metric: accuracy
+  value: 70.9
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Test set. RGB only. Pretrained on JFT-3B. TimeSFormer with 24 blocks, 16 frames, 1 temporal crop x 3 spatial crops, 448 x 448, co-trained on Kinetics-400, SSv2, Moments in Time and ImageNet.
+  protocol_id: null
+  metric: accuracy
+  value: 70.8
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Test set. RGB only. Pretrained on JFT-3B. TimeSFormer with 24 blocks, 16 frames, 1 temporal crop x 3 spatial crops, 448 x 448, co-trained on Kinetics-700, SSv2, Moments in Time and ImageNet.
+  protocol_id: null
+  metric: accuracy
+  value: 70.6
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Test set. RGB only. Pretrained on JFT-300M. TimeSFormer with 24 blocks, 16 frames, 1 temporal crop x 3 spatial crops, 448 x 448, co-trained on Kinetics-600, SSv2, Moments in Time and ImageNet.
+  protocol_id: null
+  metric: accuracy
+  value: 69.8
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. One model is trained at the same time on several labelled video datasets and on ImageNet, and is tested on each of them without another fine-tuning. For SSv2 the tables hold nine models; the two others with JFT-300M and the three with ImageNet-21K are left out because of the limit of four variants. Also reported and not recorded: Kinetics-600, Kinetics-700, Moments in Time, and the ablations on co-training, model size, input size and transfer.'

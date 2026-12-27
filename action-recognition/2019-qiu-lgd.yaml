@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: Learning Spatio-Temporal Representation with Local and Global Diffusion
+  authors:
+  - Zhaofan Qiu
+  - Ting Yao
+  - Chong-Wah Ngo
+  - Xinmei Tian
+  - Tao Mei
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.01233
+  arxiv: '1906.05571'
+method: LGD
+taxonomy:
+  task: action-recognition
+code: https://github.com/ZhaofanQiu/local-and-global-diffusion-networks
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: LGD-3D RGB
+  protocol_stated: Validation set. RGB only. Pretraining not stated. LGD-3D, ResNet-101, scores averaged over 15 uniformly sampled clips, fully convolutional on frames with shorter side 120, initialization not named for this table.
+  protocol_id: null
+  metric: accuracy
+  value: 79.4
+  source: Table 4
+  checked: false
+- dataset: Kinetics-400
+  method: LGD-3D Two-stream
+  protocol_stated: Validation set. RGB and optical flow. Pretraining not stated. LGD-3D, ResNet-101, scores averaged over 15 uniformly sampled clips, fully convolutional on frames with shorter side 120, initialization not named for this table.
+  protocol_id: null
+  metric: accuracy
+  value: 81.2
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. The row with optical flow as the only input (72.3) is not recorded. Also reported and not recorded: Kinetics-600, UCF101, HMDB51 and the action detection datasets J-HMDB and UCF101D. The paper describes training from scratch and from ImageNet weights, and does not say which one the Kinetics-400 models use.'

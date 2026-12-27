@@ -1,0 +1,91 @@
+schema: literature/1
+paper:
+  type: method
+  title: Frozen CLIP Models are Efficient Video Learners
+  authors:
+  - Ziyi Lin
+  - Shijie Geng
+  - Renrui Zhang
+  - Peng Gao
+  - Gerard de Melo
+  - Xiaogang Wang
+  - Jifeng Dai
+  - Yu Qiao
+  - Hongsheng Li
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-19833-5_23
+  arxiv: '2208.03550'
+method: EVL
+taxonomy:
+  task: action-recognition
+code: https://github.com/OpenGVLab/efficient-video-recognition
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: EVL ViT-L/14 (336px)
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 1 spatial crop, 3 temporal crops, 336 x 336, frozen CLIP backbone, trained Transformer decoder.
+  protocol_id: null
+  metric: accuracy
+  value: 87.7
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: EVL ViT-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 1 spatial crop, 3 temporal crops, 224 x 224, frozen CLIP backbone, trained Transformer decoder.
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: EVL ViT-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 16 frames, 1 spatial crop, 3 temporal crops, 224 x 224, frozen CLIP backbone, trained Transformer decoder.
+  protocol_id: null
+  metric: accuracy
+  value: 87.0
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: EVL ViT-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 8 frames, 1 spatial crop, 3 temporal crops, 224 x 224, frozen CLIP backbone, trained Transformer decoder.
+  protocol_id: null
+  metric: accuracy
+  value: 86.3
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: EVL ViT-B/16 Ens
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-B/16, 32 frames, 3 spatial crops, 224 x 224, ensemble with Uniformer-B (32 frames) pretrained on Kinetics-600, frozen CLIP backbone, trained Transformer decoder.
+  protocol_id: null
+  metric: accuracy
+  value: 72.1
+  source: Table 9
+  checked: false
+  notes: Ensemble of the EVL model with a Uniformer-B of another paper.
+- dataset: Something-Something-V2
+  method: EVL ViT-L/14 (336px)
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 3 spatial crops, 336 x 336, frozen CLIP backbone, trained Transformer decoder.
+  protocol_id: null
+  metric: accuracy
+  value: 68.0
+  source: Table 9
+  checked: false
+- dataset: Something-Something-V2
+  method: EVL ViT-L/14
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 3 spatial crops, 224 x 224, frozen CLIP backbone, trained Transformer decoder.
+  protocol_id: null
+  metric: accuracy
+  value: 66.7
+  source: Table 9
+  checked: false
+- dataset: Something-Something-V2
+  method: EVL ViT-L/14
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-L/14, 8 frames, 3 spatial crops, 224 x 224, frozen CLIP backbone, trained Transformer decoder.
+  protocol_id: null
+  metric: accuracy
+  value: 65.1
+  source: Table 9
+  checked: false
+notes: 'Read arXiv v1. The ViT-B/16 models without ensemble have lower values on both datasets and are left out. More ensembles with Uniformer-B stand in the appendix (Tables 13 and 14), with values up to 88.2 on Kinetics-400 and 72.9 on Something-Something V2. Also reported and not recorded: a tuned backbone (only as a plot), ablations, UCF-101 and HMDB-51.'

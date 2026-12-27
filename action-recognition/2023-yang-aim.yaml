@@ -1,0 +1,87 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'AIM: Adapting Image Models for Efficient Video Action Recognition'
+  authors:
+  - Taojiannan Yang
+  - Yi Zhu
+  - Yusheng Xie
+  - Aston Zhang
+  - Chen Chen
+  - Mu Li
+  year: 2023
+  venue: International Conference on Learning Representations (ICLR)
+  doi: null
+  arxiv: '2302.03024'
+method: AIM
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: AIM ViT-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 3 temporal clips, 1 spatial crop, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 87.5
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: AIM ViT-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 16 frames, 3 temporal clips, 1 spatial crop, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: AIM ViT-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 8 frames, 3 temporal clips, 1 spatial crop, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 86.8
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: AIM ViT-B/16
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-B/16, 32 frames, 3 temporal clips, 1 spatial crop, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 84.7
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: AIM ViT-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 1 temporal clip, 3 spatial crops, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 70.6
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: AIM ViT-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 16 frames, 1 temporal clip, 3 spatial crops, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 69.4
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: AIM ViT-B/16
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-B/16, 32 frames, 1 temporal clip, 3 spatial crops, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 69.1
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: AIM ViT-B/16
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-B/16, 16 frames, 1 temporal clip, 3 spatial crops, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 68.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: ViT-B/16 with 8 and 16 frames on Kinetics-400, ViT-B/16 and ViT-L/14 with 8 frames on Something-Something V2, the models with ImageNet-21K pretraining and with Swin-B, Kinetics-700, Diving-48, the ablations and top-5 accuracy. The split comes from the paragraph on the datasets, which gives a training and a validation set for each of the two. The paper prints a project page and no link to code.'

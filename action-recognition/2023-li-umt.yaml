@@ -1,0 +1,89 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Unmasked Teacher: Towards Training-Efficient Video Foundation Models'
+  authors:
+  - Kunchang Li
+  - Yali Wang
+  - Yizhuo Li
+  - Yi Wang
+  - Yinan He
+  - Limin Wang
+  - Yu Qiao
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.01826
+  arxiv: '2303.16058'
+  coverage: partial
+method: UMT
+taxonomy:
+  task: action-recognition
+code: https://github.com/OpenGVLab/unmasked_teacher
+weights: https://github.com/OpenGVLab/unmasked_teacher
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: UMT-L
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-710. ViT-L, 16 frames, views printed as 3 x 4, 224 x 224, self-supervised pretraining with a CLIP-ViT-L/14 teacher for 200 epochs, then supervised intermediate fine-tuning on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 90.6
+  source: Table 8
+  checked: false
+- dataset: Kinetics-400
+  method: UMT-L
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-710. ViT-L, 8 frames, views printed as 3 x 4, 224 x 224, self-supervised pretraining with a CLIP-ViT-L/14 teacher for 200 epochs, then supervised intermediate fine-tuning on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 90.3
+  source: Table 8
+  checked: false
+- dataset: Kinetics-400
+  method: UMT-L
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-710. ViT-L, 8 frames, views printed as 3 x 4, 224 x 224, self-supervised pretraining with a CLIP-ViT-L/14 teacher for 200 epochs, no intermediate fine-tuning.
+  protocol_id: null
+  metric: accuracy
+  value: 89.1
+  source: Table 8
+  checked: false
+- dataset: Kinetics-400
+  method: UMT-L
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-L, 8 frames, views printed as 3 x 4, 224 x 224, self-supervised pretraining with a CLIP-ViT-L/14 teacher for 400 epochs, no extra data.
+  protocol_id: null
+  metric: accuracy
+  value: 88.9
+  source: Table 8
+  checked: false
+- dataset: Something-Something-V2
+  method: UMT-L
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-710. ViT-L, 8 frames, 6 views, self-supervised pretraining with a CLIP-ViT-L/14 teacher for 200 epochs, labels of Kinetics-710 not used.
+  protocol_id: null
+  metric: accuracy
+  value: 74.7
+  source: Table 11
+  checked: false
+- dataset: Something-Something-V2
+  method: UMT-L
+  protocol_stated: Validation set. RGB only. Pretrained on Something-Something V2. ViT-L, 8 frames, 6 views, self-supervised pretraining with a CLIP-ViT-L/14 teacher for 400 epochs, no extra data.
+  protocol_id: null
+  metric: accuracy
+  value: 74.4
+  source: Table 11
+  checked: false
+- dataset: Something-Something-V2
+  method: UMT-B
+  protocol_stated: Validation set. RGB only. Pretrained on Something-Something V2. ViT-B, 8 frames, 6 views, self-supervised pretraining with a CLIP-ViT-B/16 teacher for 800 epochs, no extra data.
+  protocol_id: null
+  metric: accuracy
+  value: 70.8
+  source: Table 11
+  checked: false
+- dataset: Something-Something-V2
+  method: UMT-B
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-710. ViT-B, 8 frames, 6 views, self-supervised pretraining with a CLIP-ViT-B/16 teacher for 200 epochs, labels of Kinetics-710 not used.
+  protocol_id: null
+  metric: accuracy
+  value: 70.8
+  source: Table 11
+  checked: false
+notes: 'Read arXiv v2. A foundation model for several video tasks; only the action recognition part is recorded. Three UMT-B rows on Kinetics-400 (85.7, 85.7 and 87.4) are left out because of the limit of four. Also reported and not recorded: Kinetics-600, Kinetics-700, Moments in Time, action detection on AVA, text-to-video retrieval and video question answering, top-5 accuracy.'

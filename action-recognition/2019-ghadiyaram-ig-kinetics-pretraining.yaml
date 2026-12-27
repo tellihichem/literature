@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: Large-scale weakly-supervised pre-training for video action recognition
+  authors:
+  - Deepti Ghadiyaram
+  - Matt Feiszli
+  - Du Tran
+  - Xueting Yan
+  - Heng Wang
+  - Dhruv Mahajan
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.01232
+  arxiv: '1905.00561'
+method: R(2+1)D pre-trained on IG-Kinetics-65M
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: R(2+1)D-152 + SC-Sampler; IG-Kinetics; SE
+  protocol_stated: Validation set. RGB only. Pretrained on IG-Kinetics-65M. R(2+1)D-152, 32 frames, 10 salient clips chosen by SC-Sampler, full center crop, shortest edge scaled to 128, weakly supervised pretraining on hashtags, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 82.8
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: R(2+1)D-152; IG-Kinetics; SE
+  protocol_stated: Validation set. RGB only. Pretrained on IG-Kinetics-65M. R(2+1)D-152, 32 frames, 10 clips uniformly sampled, full center crop, shortest edge scaled to 128, weakly supervised pretraining on hashtags, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 81.3
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: R(2+1)D-152; IG-Kinetics
+  protocol_stated: Validation set. RGB only. Pretrained on IG-Kinetics-65M. R(2+1)D-152, 32 frames, 10 clips uniformly sampled, center crop, 128 x 128, weakly supervised pretraining on hashtags, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 80.5
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: R(2+1)D-34; IG-Kinetics; SE
+  protocol_stated: Validation set. RGB only. Pretrained on IG-Kinetics-65M. R(2+1)D-34, 32 frames, 10 clips uniformly sampled, full center crop, shortest edge scaled to 128, weakly supervised pretraining on hashtags, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 79.6
+  source: Table 5
+  checked: false
+notes: Read arXiv v1. Table 5 also has R(2+1)D-34 without the short edge scaling, which is left out because of the limit of four variants. Ablations on Kinetics (amount of data, label space, depth, frozen features) and the results on EPIC-Kitchens and Something-Something V1 are not recorded. The printed code link belongs to the R(2+1)D architecture of an earlier paper.

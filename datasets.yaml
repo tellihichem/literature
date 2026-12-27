@@ -108,6 +108,10 @@ datasets:
     note: MSRVTT-QA benchmark of open-ended questions on MSR-VTT clips (its paper is not on arXiv), accuracy in percent; the setting is in protocol_stated; no card in the catalog yet
   - name: TGIF-QA
     note: TGIF-QA benchmark, accuracy in percent; the setting is in protocol_stated; no card in the catalog yet
+  - name: Kinetics-400
+    note: Kinetics-400, action recognition in trimmed videos with 400 classes; top-1 accuracy; the split, the modalities, the pretraining and the views in protocol_stated; no card in the catalog yet
+  - name: Something-Something-V2
+    note: Something-Something V2, action recognition in trimmed videos with 174 classes; top-1 accuracy; the split, the modalities, the pretraining and the views in protocol_stated; no card in the catalog yet
   - name: MM-Vet
     note: MM-Vet benchmark of open-ended questions on integrated capabilities, total score of a GPT-4 judge (judge_score, 0 to 100); the judge model is in protocol_stated when stated; no card in the catalog yet
   - name: VCGBench

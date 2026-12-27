@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: Object-Region Video Transformers
+  authors:
+  - Roei Herzig
+  - Elad Ben-Avraham
+  - Karttikeya Mangalam
+  - Amir Bar
+  - Gal Chechik
+  - Anna Rohrbach
+  - Trevor Darrell
+  - Amir Globerson
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00315
+  arxiv: '2110.06915'
+  coverage: partial
+method: ORViT
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Something-Something-V2
+  method: ORViT MF-L
+  protocol_stated: Split not stated. Other modalities. Pretrained on ImageNet-21K and Kinetics-400. Mformer-L backbone, 32 frames, 3 crops, 1 clip, 224 x 224, RGB frames, and object boxes from a Faster R-CNN detector as extra input, fine-tuned from a model already trained on SSv2.
+  protocol_id: null
+  metric: accuracy
+  value: 69.5
+  source: Table 3 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: ORViT MF
+  protocol_stated: Split not stated. Other modalities. Pretrained on ImageNet-21K and Kinetics-400. Mformer backbone, 16 frames, sample rate 4, 3 crops, 1 clip, 224 x 224, RGB frames, and object boxes from a Faster R-CNN detector as extra input.
+  protocol_id: null
+  metric: accuracy
+  value: 67.9
+  source: Table 3 (a)
+  checked: false
+- dataset: Something-Something-V2
+  method: ORViT MF-Light
+  protocol_stated: Split not stated. Other modalities. Pretrained on ImageNet-21K and Kinetics-400. Mformer backbone, 16 frames, sample rate 4, 3 crops, 1 clip, 224 x 224, RGB frames, and object boxes from a Faster R-CNN detector as extra input, embedding dimension 256 in the Object-Dynamics Module.
+  protocol_id: null
+  metric: accuracy
+  value: 67.3
+  source: Table 7 (a)
+  checked: false
+notes: 'Read arXiv v3. The part on standard action recognition is Section 4.3 with the supplementary Sections A.2 and D.2; the other parts are on compositional and few-shot recognition (SomethingElse) and on action detection (AVA). Also reported and not recorded: top-5 accuracy, Diving48, Epic-Kitchens-100, and results with manually annotated boxes on SSv2, which are given only as gains. For Kinetics-400 the paper gives only a gain over MViT-B and no accuracy. The input sentence is Other modalities because the model takes object boxes besides the RGB frames.'

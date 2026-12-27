@@ -1,0 +1,30 @@
+schema: literature/1
+paper:
+  type: method
+  title: '$A^2$-Nets: Double Attention Networks'
+  authors:
+  - Yunpeng Chen
+  - Yannis Kalantidis
+  - Jianshu Li
+  - Shuicheng Yan
+  - Jiashi Feng
+  year: 2018
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '1810.11579'
+  coverage: partial
+method: A2-Net
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. ResNet-50 with 5 double attention blocks, 8 frames, stride 8, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 74.6
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. The paper is on image and video recognition and only its result on Kinetics is recorded; it writes Kinetics without a number, cites the first paper on the dataset and names no other version. Also reported and not recorded: ImageNet-1k classification, UCF-101, ablations on Kinetics with a ResNet-26, top-5 accuracy. The views at test time are not given, and the code is only announced.'

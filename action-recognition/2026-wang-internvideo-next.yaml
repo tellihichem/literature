@@ -1,0 +1,27 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'InternVideo-Next: Towards World Understanding Video Models'
+  authors:
+  - Chenting Wang
+  - Yuhan Zhu
+  - Yicheng Xu
+  - Jiange Yang
+  - Lang Lin
+  - Ziang Yan
+  - Yali Wang
+  - Yi Wang
+  - Limin Wang
+  year: 2026
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr54509.2026.01583
+  arxiv: '2512.01342'
+  coverage: partial
+method: InternVideo-Next
+taxonomy:
+  task: action-recognition
+code: https://github.com/OpenGVLab/InternVideo
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v2. A video foundation model for several tasks. On Kinetics-400 and Something-Something V2 the paper reports only attentive probing and linear probing of a frozen encoder, and zero-shot recognition; no value after a full fine-tuning is given, so nothing is recorded. Also reported: COIN, depth estimation, object tracking, action prediction, video retrieval and video question answering. The paper announces the code and the models at the printed link.'

@@ -1,0 +1,68 @@
+schema: literature/1
+paper:
+  type: method
+  title: Is Space-Time Attention All You Need for Video Understanding?
+  authors:
+  - Gedas Bertasius
+  - Heng Wang
+  - Lorenzo Torresani
+  year: 2021
+  venue: International Conference on Machine Learning (ICML)
+  doi: null
+  arxiv: '2102.05095'
+method: TimeSformer
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/TimeSformer
+weights: https://github.com/facebookresearch/TimeSformer
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: TimeSformer-L
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT-B, 96 frames, 3 spatial crops, 1 temporal clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 80.7
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: TimeSformer-HR
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT-B, 16 frames, 3 spatial crops, 1 temporal clip, 448 x 448.
+  protocol_id: null
+  metric: accuracy
+  value: 79.7
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: TimeSformer
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT-B, 8 frames, 3 spatial crops, 1 temporal clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 78.0
+  source: Table 5
+  checked: false
+- dataset: Something-Something-V2
+  method: TimeSformer-L
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. ViT-B, 96 frames, 3 spatial crops, 1 temporal clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 62.4
+  source: Table 7
+  checked: false
+- dataset: Something-Something-V2
+  method: TimeSformer-HR
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. ViT-B, 16 frames, 3 spatial crops, 1 temporal clip, 448 x 448.
+  protocol_id: null
+  metric: accuracy
+  value: 62.2
+  source: Table 7
+  checked: false
+- dataset: Something-Something-V2
+  method: TimeSformer
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. ViT-B, 8 frames, 3 spatial crops, 1 temporal clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 59.5
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v4. Table 3 also has both datasets with the other ImageNet pretraining (ImageNet-1K for Kinetics-400, ImageNet-21K for Something-Something V2); the values of the comparison tables are recorded. Also reported and not recorded: other attention schemes, training from scratch, Kinetics-600, Diving-48 and HowTo100M.'

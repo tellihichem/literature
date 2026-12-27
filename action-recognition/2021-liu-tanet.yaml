@@ -1,0 +1,78 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TAM: Temporal Adaptive Module for Video Recognition'
+  authors:
+  - Zhaoyang Liu
+  - Limin Wang
+  - Wayne Wu
+  - Chen Qian
+  - Tong Lu
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01345
+  arxiv: '2005.06803'
+method: TANet
+taxonomy:
+  task: action-recognition
+code: https://github.com/liu-zhy/temporal-adaptive-module
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: TANet-152
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet152, 16 frames, 4 clips, 3 crops, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 79.3
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TANet-101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet101, 16 frames, 4 clips, 3 crops, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 78.4
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TANet-101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet101, 8 frames, 10 clips, 3 crops, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 77.1
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TANet-50
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, 16 frames, 4 clips, 3 crops, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 76.9
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: TANetEn
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, ensemble of the 8-frame and the 16-frame model, 2 clips, 3 crops, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 66.0
+  source: Table 5
+  checked: false
+- dataset: Something-Something-V2
+  method: TANet
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, 16 frames, 2 clips, 3 crops, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 64.6
+  source: Table 5
+  checked: false
+- dataset: Something-Something-V2
+  method: TANet
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, 8 frames, 2 clips, 3 crops, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 62.7
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v3. TANet is ResNet with the temporal adaptive module (TAM). Not recorded: TANet-50 with 8 frames on Kinetics-400 because of the limit of four variants, the values with 1 clip and 1 crop on Something-Something V2 of the same models, the ablations with other backbones, and Something-Something V1. The PDF has no version stamp; the version comes from the arXiv record.'

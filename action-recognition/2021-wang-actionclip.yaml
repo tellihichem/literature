@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ActionCLIP: A New Paradigm for Video Action Recognition'
+  authors:
+  - Mengmeng Wang
+  - Jiazheng Xing
+  - Yong Liu
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2109.08472'
+method: ActionCLIP
+taxonomy:
+  task: action-recognition
+code: https://github.com/sallymmx/ActionCLIP.git
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: ActionCLIP (ViT-B/16)
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-B/16, 32 frames, 3 crops, 10 clips, 224 x 224, fine-tuned end to end.
+  protocol_id: null
+  metric: accuracy
+  value: 83.8
+  source: Table 8
+  checked: false
+- dataset: Kinetics-400
+  method: ActionCLIP (ViT-B/16)
+  protocol_stated: Split not stated. RGB only. Pretrained on CLIP data. ViT-B/16, 16 frames, 3 crops, 10 clips, 224 x 224, fine-tuned end to end.
+  protocol_id: null
+  metric: accuracy
+  value: 82.6
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v1. The paper does not name the split of Kinetics-400. Also reported and not recorded: single-view results of other backbones and frame numbers (Table 6), zero-shot and few-shot results, Charades, UCF101 and HMDB51.'

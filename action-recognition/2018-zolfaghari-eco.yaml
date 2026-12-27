@@ -1,0 +1,29 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ECO: Efficient Convolutional Network for Online Video Understanding'
+  authors:
+  - Mohammadreza Zolfaghari
+  - Kamaljeet Singh
+  - Thomas Brox
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01216-8_43
+  arxiv: '1804.09066'
+  coverage: partial
+method: ECO
+taxonomy:
+  task: action-recognition
+code: https://github.com/mzolfaghari/ECO-efficient-video-understanding
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: ECO_En
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. BN-Inception and 3D-ResNet-18, ensemble of networks with 16, 20, 24 and 32 frames, center crop, single pass, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 70.0
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Only the action classification part is recorded. Also reported and not recorded: the averages of top-1 and top-5 on Kinetics, single networks with different numbers of frames (Table 5), UCF101, HMDB51, online recognition and video captioning. The results on Something-Something are not recorded because the paper does not name the version of the dataset.'

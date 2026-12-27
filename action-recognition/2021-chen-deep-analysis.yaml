@@ -1,0 +1,120 @@
+schema: literature/1
+paper:
+  type: comparative
+  title: Deep Analysis of CNN-based Spatio-temporal Representations for Action Recognition
+  authors:
+  - Chun-Fu Chen
+  - Rameswar Panda
+  - Kandan Ramakrishnan
+  - Rogerio Feris
+  - John Cohn
+  - Aude Oliva
+  - Quanfu Fan
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00610
+  arxiv: '2010.11757'
+method: null
+taxonomy:
+  task: action-recognition
+code: https://github.com/IBM/action-recognition-pytorch
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: I3D-ResNet50
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 32 frames, dense sampling, 3 crops, 10 clips, 256 x 256 crops, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 76.61
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: I3D-ResNet50
+  protocol_stated: Validation set. RGB only. No pretraining. ResNet-50, 32 frames, dense sampling, 3 crops, 10 clips, 256 x 256 crops, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 76.54
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: I3D-ResNet101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-101, 32 frames, dense sampling, 3 crops, 10 clips, 256 x 256 crops, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 77.8
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: TAM-ResNet50
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 32 frames, dense sampling, 3 crops, 10 clips, 256 x 256 crops, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 76.18
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: TAM-ResNet101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-101, 32 frames, dense sampling, 3 crops, 10 clips, 256 x 256 crops, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 77.61
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: SlowFast-ResNet50-8x8
+  protocol_stated: Validation set. RGB only. No pretraining. ResNet-50, 32 frames, dense sampling, 3 crops, 10 clips, 256 x 256 crops, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 76.4
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: SlowFast-ResNet101-8x8
+  protocol_stated: Validation set. RGB only. No pretraining. ResNet-101, 32 frames, dense sampling, 3 crops, 10 clips, 256 x 256 crops, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 76.72
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: I3D-ResNet50
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 32 frames, 3 crops, 2 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 62.84
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: I3D-ResNet101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-101, 32 frames, 3 crops, 2 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 64.29
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: TAM-ResNet50
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 32 frames, 3 crops, 2 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 63.83
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: TAM-ResNet101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-101, 32 frames, 3 crops, 2 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 65.32
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: SlowFast-ResNet50-8x8
+  protocol_stated: Validation set. RGB only. No pretraining. ResNet-50, 32 frames, 3 crops, 2 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 60.1
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v4. Only the models of Table 2 that the authors trained themselves are recorded; the rows cited from other papers are left out. Also reported and not recorded: uniform sampling on Kinetics (Table 3), TAM without ImageNet weights (Table 9), a TSN with temporal pooling (Table 8), a check of I3D on InceptionV1 in Section 6, Moments in Time, the mini datasets and the transfer to UCF101, HMDB51 and Jester.'

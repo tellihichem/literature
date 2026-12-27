@@ -1,0 +1,49 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'mPLUG-2: A Modularized Multi-modal Foundation Model Across Text, Image and Video'
+  authors:
+  - Haiyang Xu
+  - Qinghao Ye
+  - Ming Yan
+  - Yaya Shi
+  - Jiabo Ye
+  - Yuanhong Xu
+  - Chenliang Li
+  - Bin Bi
+  - Qi Qian
+  - Wei Wang
+  - Guohai Xu
+  - Ji Zhang
+  - Songfang Huang
+  - Fei Huang
+  - Jingren Zhou
+  year: 2023
+  venue: International Conference on Machine Learning (ICML)
+  doi: null
+  arxiv: '2302.00402'
+  coverage: partial
+method: mPLUG-2
+taxonomy:
+  task: action-recognition
+code: https://github.com/alibaba/AliceMind
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: mPLUG-2
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data, image-text and video-text data, and Kinetics-710. ViT-L/14, visual encoder from CLIP-ViT, pretrained on 14M images with text and WebVid-2M, then supervised training on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 87.1
+  source: Table 12
+  checked: false
+- dataset: Kinetics-400
+  method: mPLUG-2Base
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data, image-text and video-text data, and Kinetics-710. ViT-B/16, visual encoder from CLIP-ViT, pretrained on 14M images with text and WebVid-2M, then supervised training on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 83.6
+  source: Table 12
+  checked: false
+notes: Read arXiv v1. The part on video action recognition is used here; the paper is a foundation model for text, image and video that is also tested on retrieval, question answering, captioning, grounding, language tasks and image tasks. Top-5 accuracy, Kinetics-600 and Kinetics-700 are also reported and not recorded. The frames and the views of the test on Kinetics-400 are not stated. The paper says that code and models will be released at the printed link.
