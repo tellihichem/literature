@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ContourFormer: Real-Time Contour-Based End-to-End Instance Segmentation Transformer'
+  authors:
+  - Weiwei Yao
+  - Chen Li
+  - Minjun Xiong
+  - Wenbo Dong
+  - Hao Chen
+  - Xiong Xiao
+  year: 2025
+  venue: International Joint Conference on Neural Networks (IJCNN)
+  doi: 10.1109/ijcnn64981.2025.11227191
+  arxiv: '2501.17688'
+method: Contourformer
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/talebolano/Contourformer
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: Contourformer+ (HGNetv2-B3)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. HGNetv2-B3 backbone, 6 decoder layers, 64 contour vertices, 72 epochs, trained and tested at 512 x 512.
+  protocol_id: null
+  metric: ap
+  value: 37.3
+  source: Table II
+  checked: false
+- dataset: COCO-Instance
+  method: Contourformer (HGNetv2-B2)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. HGNetv2-B2 backbone, 4 decoder layers, 64 contour vertices, 72 epochs, trained and tested at 512 x 512.
+  protocol_id: null
+  metric: ap
+  value: 36.4
+  source: Table II
+  checked: false
+- dataset: COCO-Instance
+  method: Contourformer+ (HGNetv2-B3)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. HGNetv2-B3 backbone, 6 decoder layers, 64 contour vertices, 72 epochs, trained and tested at 512 x 512.
+  protocol_id: null
+  metric: ap
+  value: 37.6
+  source: Table II
+  checked: false
+- dataset: COCO-Instance
+  method: Contourformer (HGNetv2-B2)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. HGNetv2-B2 backbone, 4 decoder layers, 64 contour vertices, 72 epochs, trained and tested at 512 x 512.
+  protocol_id: null
+  metric: ap
+  value: 36.5
+  source: Table II
+  checked: false
+notes: 'Read arXiv v3. The model predicts object contours, and Table II prints one AP for each split in a comparison of contour-based instance segmentation methods, without the word mask; no box AP is reported for COCO. Also reported and not recorded: the results on SBD and KINS, the ablations on SBD, and speed. The paper gives both 118,000 and 115,000 as the number of COCO training images, and it does not state a pretraining.'

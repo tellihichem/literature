@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'CenterMask : Real-Time Anchor-Free Instance Segmentation'
+  authors:
+  - Youngwan Lee
+  - Jongyoul Park
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.01392
+  arxiv: '1911.06667'
+method: CenterMask
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/youngwanLEE/CenterMask
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: CenterMask* V-99-FPN
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. test-dev2017, V-99-FPN (VoVNetV2) backbone pretrained on ImageNet, 36 epochs, shorter side 800, Detectron2.
+  protocol_id: null
+  metric: ap
+  value: 41.8
+  source: Table 5
+  checked: false
+  notes: Implemented with Detectron2. The same table has 40.6 with the first code base.
+- dataset: COCO-Instance
+  method: CenterMask V-99-FPN
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. test-dev2017, V-99-FPN (VoVNetV2) backbone pretrained on ImageNet, 36 epochs, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 40.6
+  source: Table 5
+  checked: false
+  notes: First code base. The same table has 41.8 with Detectron2.
+- dataset: COCO-Instance
+  method: CenterMask* R-101-FPN
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. test-dev2017, R-101-FPN backbone pretrained on ImageNet, 36 epochs, shorter side 800, Detectron2.
+  protocol_id: null
+  metric: ap
+  value: 39.8
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  method: CenterMask X-101-FPN
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. test-dev2017, X-101-FPN (ResNeXt-32x8d) backbone pretrained on ImageNet, 36 epochs, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 39.6
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  method: CenterMask VoVNetV2-99
+  protocol_stated: COCO val2017. Single scale. No extra data stated. VoVNetV2-99 backbone pretrained on ImageNet, 12 epochs without train augmentation, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 38.3
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: CenterMask ResNeXt-101
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101 backbone pretrained on ImageNet, 12 epochs without train augmentation, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 38.3
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: CenterMask HRNetV2-W48
+  protocol_stated: COCO val2017. Single scale. No extra data stated. HRNetV2-W48 backbone pretrained on ImageNet, 12 epochs without train augmentation, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 38.1
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: CenterMask VoVNetV2-57
+  protocol_stated: COCO val2017. Single scale. No extra data stated. VoVNetV2-57 backbone pretrained on ImageNet, 12 epochs without train augmentation, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 36.6
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v6. On test-dev the R-101 model of the first code base and the four CenterMask-Lite models are not recorded, because of the limit of four; on val2017 ten more backbones are not recorded. The val2017 models are trained for 12 epochs, the test-dev models for 24 or 36 epochs with scale jitter. Also reported and not recorded: the box AP, the AP by object size, the speed, and the Mask R-CNN models that the authors trained. Another paper of 2020 has the same method name (arXiv 2004.04446).'

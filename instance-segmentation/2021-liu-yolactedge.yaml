@@ -1,0 +1,45 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'YolactEdge: Real-time Instance Segmentation on the Edge'
+  authors:
+  - Haotian Liu
+  - Rafael A. Rivera Soto
+  - Fanyi Xiao
+  - Yong Jae Lee
+  year: 2021
+  venue: IEEE International Conference on Robotics and Automation (ICRA)
+  doi: 10.1109/icra48506.2021.9561858
+  arxiv: '2012.12259'
+method: YolactEdge
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/haotian-liu/yolact_edge
+weights: https://github.com/haotian-liu/yolact_edge
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: YolactEdge (w/o video)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN backbone, input 550 x 550, TensorRT conversion to INT8 and FP16, no video optimization, pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 29.5
+  source: Table IV
+  checked: false
+- dataset: COCO-Instance
+  method: YolactEdge (w/o video)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-50-FPN backbone, TensorRT conversion to INT8 and FP16, no video optimization, pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 27.0
+  source: Table IV
+  checked: false
+- dataset: COCO-Instance
+  method: YolactEdge (w/o video)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. MobileNet-V2 backbone, TensorRT conversion to INT8 and FP16, no video optimization, pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 20.8
+  source: Table IV
+  checked: false
+notes: 'Read arXiv v2. On COCO the model runs without its video part, because COCO has only images. Also reported and not recorded: the mask AP on YouTube VIS with the split of the authors, the box AP, the speed, and the ablations on COCO val2017 of the number formats and of the calibration images, which are made with YOLACT.'

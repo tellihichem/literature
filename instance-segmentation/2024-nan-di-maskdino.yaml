@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DI-MaskDINO: A Joint Object Detection and Instance Segmentation Model'
+  authors:
+  - Zhixiong Nan
+  - Xianghong Li
+  - Tao Xiang
+  - Jifeng Dai
+  year: 2024
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/079017-1930
+  arxiv: '2410.16707'
+  coverage: partial
+method: DI-MaskDINO
+taxonomy:
+  task: instance-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-L backbone pretrained on ImageNet-22K, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 51.8
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-L backbone pretrained on ImageNet-22K, 12 epochs.
+  protocol_id: null
+  metric: ap
+  value: 47.9
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet-1K, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 46.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet-1K, 24 epochs.
+  protocol_id: null
+  metric: ap
+  value: 44.8
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. A model for joint object detection and instance segmentation; only the mask AP on COCO is used here. The ResNet-50 model with 12 epochs is left out because of the limit of four values. Also reported and not recorded: box AP, AP by object size, speed, and all results on BDD100K. The authors trained the Swin-L models with a batch size of 4 and say that their own MaskDINO values are therefore lower than in the MaskDINO paper.'

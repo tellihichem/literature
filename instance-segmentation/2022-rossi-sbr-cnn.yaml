@@ -1,0 +1,44 @@
+schema: literature/1
+paper:
+  type: method
+  title: Self-Balanced R-CNN for Instance Segmentation
+  authors:
+  - Leonardo Rossi
+  - Akbar Karimi
+  - Andrea Prati
+  year: 2022
+  venue: Journal of Visual Communication and Image Representation
+  doi: 10.1016/j.jvcir.2022.103595
+  arxiv: '2404.16633'
+method: SBR-CNN
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/IMPLabUniPr/mmdetection/tree/sbr_cnn
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: SBR-CNN+DCN
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone, 12 epochs, images 1333 x 800, with deformable convolutions (DCN).
+  protocol_id: null
+  metric: ap
+  value: 41.5
+  source: Table 11
+  checked: false
+- dataset: COCO-Instance
+  method: SBR-CNN+GC-Net
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone, 12 epochs, images 1333 x 800, with GC-Net.
+  protocol_id: null
+  metric: ap
+  value: 41.3
+  source: Table 11
+  checked: false
+- dataset: COCO-Instance
+  method: SBR-CNN
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone, 12 epochs, images 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.2
+  source: Table 11
+  checked: false
+notes: 'Read arXiv v1. The validation split is called COCO minival 2017 (5000 images). Also reported and not recorded: the box AP, the values of the single components (R3-CNN in Table 2, the convolutional heads in Tables 6 and 7, the RoI extractor in Table 10), AP50, AP75, AP by size and speed. The paper does not state the pretraining of the backbone.'

@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'CBNet: A Novel Composite Backbone Network Architecture for Object Detection'
+  authors:
+  - Yudong Liu
+  - Yongtao Wang
+  - Siwei Wang
+  - TingTing Liang
+  - Qijie Zhao
+  - Zhi Tang
+  - Haibin Ling
+  year: 2020
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v34i07.6834
+  arxiv: '1909.03625'
+  coverage: partial
+method: CBNet
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/PKUbahuangliuhe/CBNet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: Cascade Mask R-CNN + Triple-ResNeXt152
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Added to Cascade Mask R-CNN, three ResNeXt152 backbones, trained on trainval35k.
+  protocol_id: null
+  metric: ap
+  value: 43.3
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  method: Cascade Mask R-CNN + Dual-ResNeXt152
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Added to Cascade Mask R-CNN, two ResNeXt152 backbones, trained on trainval35k.
+  protocol_id: null
+  metric: ap
+  value: 42.0
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  method: Mask R-CNN + ResNet101 (Triple-Backbone)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Added to Mask R-CNN, three ResNet101 backbones, trained on trainval35k, short side 800.
+  protocol_id: null
+  metric: ap
+  value: 38.1
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  method: Mask R-CNN + ResNet101 (Dual-Backbone)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Added to Mask R-CNN, two ResNet101 backbones, trained on trainval35k, short side 800.
+  protocol_id: null
+  metric: ap
+  value: 37.0
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The paper is about object detection; the part on this task is the mask AP in Table 2. Also reported and not recorded: the box AP of all detectors, including the multi-scale values of Table 3, and the speed. The multi-scale test is reported for the box AP only. The paper announces the code at the printed link and says that it will be made available.'

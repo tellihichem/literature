@@ -1,0 +1,171 @@
+schema: literature/1
+paper:
+  type: comparative
+  title: 'MMDetection: Open MMLab Detection Toolbox and Benchmark'
+  authors:
+  - Kai Chen
+  - Jiaqi Wang
+  - Jiangmiao Pang
+  - Yuhang Cao
+  - Yu Xiong
+  - Xiaoxiao Li
+  - Shuyang Sun
+  - Wansen Feng
+  - Ziwei Liu
+  - Jiarui Xu
+  - Zheng Zhang
+  - Dazhi Cheng
+  - Chenchen Zhu
+  - Tianheng Cheng
+  - Qijie Zhao
+  - Buyu Li
+  - Xin Lu
+  - Rui Zhu
+  - Yue Wu
+  - Jifeng Dai
+  - Jingdong Wang
+  - Jianping Shi
+  - Wanli Ouyang
+  - Chen Change Loy
+  - Dahua Lin
+  year: 2019
+  venue: null
+  doi: null
+  arxiv: '1906.07155'
+  coverage: partial
+method: null
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/open-mmlab/mmdetection
+weights: https://github.com/open-mmlab/mmdetection
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d backbone, 1x schedule (12 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 38.0
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d backbone, 2x schedule (24 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 37.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d backbone, 1x schedule (12 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 37.1
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d backbone, 2x schedule (24 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 37.1
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Mask Scoring R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d backbone, 1x schedule (12 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.2
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Mask Scoring R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d backbone, 2x schedule (24 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 38.9
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Mask Scoring R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d backbone, 2x schedule (24 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 38.4
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Mask Scoring R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 (caffe style) backbone, 1x schedule (12 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 37.3
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d backbone, 20e schedule (20 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.4
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d backbone, 1x schedule (12 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.1
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d backbone, 20e schedule (20 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 38.6
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d backbone, 1x schedule (12 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 38.2
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Hybrid Task Cascade
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d backbone, 20e schedule (20 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.8
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Hybrid Task Cascade
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d backbone, 20e schedule (20 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.3
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Hybrid Task Cascade
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 backbone, 20e schedule (20 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.4
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Hybrid Task Cascade
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50 backbone, 20e schedule (20 epochs), images resized to a maximum of 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 38.1
+  source: Table 10
+  checked: false
+notes: 'Read arXiv v1. A toolbox and a benchmark of existing detectors; only the mask AP columns of Table 10 belong to this task, with the four best settings of each method. Also reported and not recorded: the other backbones and schedules of these four methods, the box AP of all detectors, the comparison with other codebases, and the studies of mixed precision, normalization layers and training scales, which use Mask R-CNN with ResNet-50. One training scale in the last study gives Mask R-CNN a mask AP of 36.3.'
