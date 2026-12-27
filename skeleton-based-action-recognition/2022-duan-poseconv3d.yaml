@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: Revisiting Skeleton-based Action Recognition
+  authors:
+  - Haodong Duan
+  - Yue Zhao
+  - Kai Chen
+  - Dahua Lin
+  - Bo Dai
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00298
+  arxiv: '2104.13586'
+method: PoseConv3D
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/kennymckormick/pyskl
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: PoseConv3D (J)
+  protocol_stated: 'Cross-subject. Streams: joint. Estimated 2D poses. Poses from HRNet, pseudo heatmap volumes of 48 x 56 x 56, SlowOnly backbone, 10-clip testing.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.7
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: PoseConv3D (J)
+  protocol_stated: 'Cross-view. Streams: joint. Estimated 2D poses. Poses from HRNet, pseudo heatmap volumes of 48 x 56 x 56, SlowOnly backbone, 10-clip testing.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.6
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: PoseConv3D (J + L)
+  protocol_stated: 'Cross-subject. Streams: joint and limb. Estimated 2D poses. Poses from HRNet, pseudo heatmap volumes of 48 x 56 x 56, SlowOnly backbone, 10-clip testing.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.1
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: PoseConv3D (J + L)
+  protocol_stated: 'Cross-view. Streams: joint and limb. Estimated 2D poses. Poses from HRNet, pseudo heatmap volumes of 48 x 56 x 56, SlowOnly backbone, 10-clip testing.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.1
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: PoseConv3D (J)
+  protocol_stated: 'Cross-subject. Streams: joint. Estimated 2D poses. Poses from HRNet, pseudo heatmap volumes of 48 x 56 x 56, SlowOnly backbone, 10-clip testing.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.0
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: PoseConv3D (J)
+  protocol_stated: 'Cross-setup. Streams: joint. Estimated 2D poses. Poses from HRNet, pseudo heatmap volumes of 48 x 56 x 56, SlowOnly backbone, 10-clip testing.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.6
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: PoseConv3D (J + L)
+  protocol_stated: 'Cross-subject. Streams: joint and limb. Estimated 2D poses. Poses from HRNet, pseudo heatmap volumes of 48 x 56 x 56, SlowOnly backbone, 10-clip testing.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.9
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: PoseConv3D (J + L)
+  protocol_stated: 'Cross-setup. Streams: joint and limb. Estimated 2D poses. Poses from HRNet, pseudo heatmap volumes of 48 x 56 x 56, SlowOnly backbone, 10-clip testing.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.3
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: RGBPose-Conv3D and the late fusion models, which read RGB frames at test time, the row MS-G3D++ (an existing network that the authors ran on their poses), and ablations with other backbones, pose estimators and projected Kinect skeletons. Results on Kinetics400, FineGYM, UCF101, HMDB51 and Volleyball are outside the recorded datasets.'

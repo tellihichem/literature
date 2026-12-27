@@ -1,0 +1,84 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton Image Representation for 3D Action Recognition based on Tree Structure and Reference Joints
+  authors:
+  - Carlos Caetano
+  - François Brémond
+  - William Robson Schwartz
+  year: 2019
+  venue: 32nd SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI)
+  doi: 10.1109/sibgrapi.2019.00011
+  arxiv: '1909.05704'
+method: TSRJI
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/carloscaetano/skeleton-images
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: TSRJI (Stacked)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Joint positions relative to four reference joints, four skeleton images stacked as the input of one CNN.'
+  protocol_id: null
+  metric: accuracy
+  value: 69.3
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TSRJI (Stacked)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Joint positions relative to four reference joints, four skeleton images stacked as the input of one CNN.'
+  protocol_id: null
+  metric: accuracy
+  value: 76.7
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TSRJI (Late Fusion)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Joint positions relative to four reference joints, scores of four CNNs fused.'
+  protocol_id: null
+  metric: accuracy
+  value: 73.3
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TSRJI (Late Fusion)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Joint positions relative to four reference joints, scores of four CNNs fused.'
+  protocol_id: null
+  metric: accuracy
+  value: 80.3
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSRJI (Late Fusion)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Joint positions relative to four reference joints, scores of four CNNs fused.'
+  protocol_id: null
+  metric: accuracy
+  value: 65.5
+  source: Table II
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSRJI (Late Fusion)
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. Joint positions relative to four reference joints, scores of four CNNs fused.'
+  protocol_id: null
+  metric: accuracy
+  value: 59.7
+  source: Table II
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSRJI (Late Fusion) + Li et al.
+  protocol_stated: 'Cross-subject. Streams: joint and joint motion. Kinect 3D skeletons. Joint positions relative to four reference joints, late fusion with the skeleton motion image of Li et al.'
+  protocol_id: null
+  metric: accuracy
+  value: 67.9
+  source: Table II
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSRJI (Late Fusion) + Li et al.
+  protocol_stated: 'Cross-setup. Streams: joint and joint motion. Kinect 3D skeletons. Joint positions relative to four reference joints, late fusion with the skeleton motion image of Li et al.'
+  protocol_id: null
+  metric: accuracy
+  value: 62.8
+  source: Table II
+  checked: false
+notes: Read arXiv v1. Table I also has earlier skeleton images that the authors ran with their own network, and a baseline with a random order of the joints; these are not recorded. On NTU RGB+D 120 the values for cross-setup are lower than those for cross-subject in both own rows of Table II. The dataset section says that the performance is the average recognition across all classes, while the tables say accuracy.

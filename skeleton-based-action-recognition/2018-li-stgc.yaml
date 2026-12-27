@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: Spatio-Temporal Graph Convolution for Skeleton Based Action Recognition
+  authors:
+  - Chaolong Li
+  - Zhen Cui
+  - Wenming Zheng
+  - Chunyan Xu
+  - Jian Yang
+  year: 2018
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v32i1.11776
+  arxiv: '1802.09834'
+method: STGC
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: STGCK
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 12 segments with one frame each.'
+  protocol_id: null
+  metric: accuracy
+  value: 72.09
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: STGCK
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 12 segments with one frame each.'
+  protocol_id: null
+  metric: accuracy
+  value: 81.84
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Deep STGCK
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 12 segments with one frame each, two layers.'
+  protocol_id: null
+  metric: accuracy
+  value: 74.85
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Deep STGCK
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 12 segments with one frame each, two layers.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.28
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. The K in STGCK and Deep STGCK is a subscript in the paper. Table 5 prints cross-view before cross-subject. Also reported and not recorded: Florence 3D, HDM05 and the Large Scale Combined dataset, and the other configurations of the model in Table 1.'

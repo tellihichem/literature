@@ -1,0 +1,47 @@
+schema: literature/1
+paper:
+  type: method
+  title: '3Mformer: Multi-order Multi-mode Transformer for Skeletal Action Recognition'
+  authors:
+  - Lei Wang
+  - Piotr Koniusz
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.00544
+  arxiv: '2303.14474'
+method: 3Mformer
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 3D body joints as input, hyper-edges of orders 1 to 3, temporal blocks of 10 frames, rank pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.8
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 3D body joints as input, hyper-edges of orders 1 to 3, temporal blocks of 10 frames, rank pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 98.7
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 3D body joints as input, hyper-edges of orders 1 to 3, temporal blocks of 10 frames, rank pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.0
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. 3D body joints as input, hyper-edges of orders 1 to 3, temporal blocks of 10 frames, rank pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.8
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. Only the final model with rank pooling is recorded. Also reported and not recorded: the rows of Table 3 with average, maximum, second-order and third-order pooling, which the paper discusses in its ablation study, the ablations of Tables 1, 2 and 5, Kinetics-Skeleton, Northwestern-UCLA and MSRAction3D. The paper names no fusion of joint, bone or motion streams; the branches of the network are orders of hyper-edges.'

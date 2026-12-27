@@ -1,0 +1,150 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SkeleMotion: A New Representation of Skeleton Joint Sequences Based on Motion Information for 3D Action Recognition'
+  authors:
+  - Carlos Caetano
+  - Jessica Sena
+  - François Brémond
+  - Jefersson A. dos Santos
+  - William Robson Schwartz
+  year: 2019
+  venue: 16th IEEE International Conference on Advanced Video and Signal Based Surveillance (AVSS)
+  doi: 10.1109/avss.2019.8909840
+  arxiv: '1907.13025'
+method: SkeleMotion
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/carloscaetano/skeleton-images
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: SkeleMotion Orientation (TSA)
+  protocol_stated: 'Cross-subject. Streams: motion orientation. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN.'
+  protocol_id: null
+  metric: accuracy
+  value: 65.3
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: SkeleMotion Orientation (TSA)
+  protocol_stated: 'Cross-view. Streams: motion orientation. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN.'
+  protocol_id: null
+  metric: accuracy
+  value: 73.2
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: SkeleMotion Orientation (TSA)
+  protocol_stated: 'Cross-subject. Streams: motion orientation. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN.'
+  protocol_id: null
+  metric: accuracy
+  value: 52.2
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: SkeleMotion Orientation (TSA)
+  protocol_stated: 'Cross-setup. Streams: motion orientation. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN.'
+  protocol_id: null
+  metric: accuracy
+  value: 54.1
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: SkeleMotion Magnitude (TSA)
+  protocol_stated: 'Cross-subject. Streams: motion magnitude. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN.'
+  protocol_id: null
+  metric: accuracy
+  value: 69.6
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: SkeleMotion Magnitude (TSA)
+  protocol_stated: 'Cross-view. Streams: motion magnitude. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN.'
+  protocol_id: null
+  metric: accuracy
+  value: 80.1
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: SkeleMotion Magnitude (TSA)
+  protocol_stated: 'Cross-subject. Streams: motion magnitude. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN.'
+  protocol_id: null
+  metric: accuracy
+  value: 57.6
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: SkeleMotion Magnitude (TSA)
+  protocol_stated: 'Cross-setup. Streams: motion magnitude. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN.'
+  protocol_id: null
+  metric: accuracy
+  value: 60.4
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: SkeleMotion Magnitude-Orientation (TSA)
+  protocol_stated: 'Cross-subject. Streams: motion magnitude and motion orientation. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN, late fusion.'
+  protocol_id: null
+  metric: accuracy
+  value: 72.2
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: SkeleMotion Magnitude-Orientation (TSA)
+  protocol_stated: 'Cross-view. Streams: motion magnitude and motion orientation. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN, late fusion.'
+  protocol_id: null
+  metric: accuracy
+  value: 81.7
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: SkeleMotion Magnitude-Orientation (TSA)
+  protocol_stated: 'Cross-subject. Streams: motion magnitude and motion orientation. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN, late fusion.'
+  protocol_id: null
+  metric: accuracy
+  value: 62.9
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: SkeleMotion Magnitude-Orientation (TSA)
+  protocol_stated: 'Cross-setup. Streams: motion magnitude and motion orientation. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN, late fusion.'
+  protocol_id: null
+  metric: accuracy
+  value: 63.0
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: SkeleMotion Magnitude-Orientation (TSA) + Yang et al.
+  protocol_stated: 'Cross-subject. Streams: motion magnitude, motion orientation and TSSI skeleton image. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN, late fusion with the TSSI representation of Yang et al.'
+  protocol_id: null
+  metric: accuracy
+  value: 76.5
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: SkeleMotion Magnitude-Orientation (TSA) + Yang et al.
+  protocol_stated: 'Cross-view. Streams: motion magnitude, motion orientation and TSSI skeleton image. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN, late fusion with the TSSI representation of Yang et al.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.7
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: SkeleMotion Magnitude-Orientation (TSA) + Yang et al.
+  protocol_stated: 'Cross-subject. Streams: motion magnitude, motion orientation and TSSI skeleton image. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN, late fusion with the TSSI representation of Yang et al.'
+  protocol_id: null
+  metric: accuracy
+  value: 67.7
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: SkeleMotion Magnitude-Orientation (TSA) + Yang et al.
+  protocol_stated: 'Cross-setup. Streams: motion magnitude, motion orientation and TSSI skeleton image. Kinect 3D skeletons. Temporal scale aggregation, skeleton images of joint motion as input of a CNN, late fusion with the TSSI representation of Yang et al.'
+  protocol_id: null
+  metric: accuracy
+  value: 66.9
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. The four models of the NTU RGB+D 120 table are recorded, and the same four on NTU RGB+D 60. Also reported and not recorded: the versions without temporal scale aggregation, early fusion, the late fusions of one motion image with the representation of Yang et al. (75.4 and 73.6 cross-subject on NTU RGB+D 60), and the parameter search on a subset. The paper says that the performance is the average recognition across all classes.'

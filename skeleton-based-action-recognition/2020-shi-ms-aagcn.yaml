@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton-Based Action Recognition with Multi-Stream Adaptive Graph Convolutional Networks
+  authors:
+  - Lei Shi
+  - Yifan Zhang
+  - Jian Cheng
+  - Hanqing Lu
+  year: 2020
+  venue: IEEE Transactions on Image Processing
+  doi: 10.1109/tip.2020.3028207
+  arxiv: '1912.06971'
+method: MS-AAGCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/lshiwjx/2s-AGCN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.0
+  source: Table V
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.2
+  source: Table V
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: Kinetics-Skeleton, the single streams and the joint and bone fusion on NTU RGB+D in an ablation table, and the fusion with an RGB network.'

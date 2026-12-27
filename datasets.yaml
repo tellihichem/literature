@@ -216,6 +216,10 @@ datasets:
     note: ChokePoint surveillance videos of people walking through portals, used here for multi-face tracking; the sequence in protocol_stated; no card in the catalog yet
   - name: MobiFace
     note: MobiFace, single-face tracking on mobile videos, area under the success plot in percent; no card in the catalog yet
+  - name: NTU-RGB-D-60
+    note: NTU RGB+D (60 classes), action recognition from skeletons; top-1 accuracy; the protocol (cross-subject or cross-view), the streams and the source of the skeletons in protocol_stated; no card in the catalog yet
+  - name: NTU-RGB-D-120
+    note: NTU RGB+D 120 (120 classes), action recognition from skeletons; top-1 accuracy; the protocol (cross-subject or cross-setup), the streams and the source of the skeletons in protocol_stated; no card in the catalog yet
   - name: nuScenes
     note: nuScenes detection task, 10 classes, nuScenes detection score and mean average precision; the split and the sensors in protocol_stated; no card in the catalog yet
   - name: KITTI

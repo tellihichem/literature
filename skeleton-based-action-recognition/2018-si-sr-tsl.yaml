@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton-Based Action Recognition with Spatial Reasoning and Temporal Stack Learning
+  authors:
+  - Chenyang Si
+  - Ya Jing
+  - Wei Wang
+  - Liang Wang
+  - Tieniu Tan
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01246-5_7
+  arxiv: '1805.02335'
+method: SR-TSL
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: position and velocity. Kinect 3D skeletons. Position network and velocity network summed inside one model. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: position and velocity. Kinect 3D skeletons. Position network and velocity network summed inside one model. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.4
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the variants of Table 3 (position only, velocity only, and versions without the spatial reasoning network or the temporal stack learning network), the ablations of Tables 4 and 5, and the SYSU dataset. In Tables 4 and 5 no single setting has both 84.8 for cross-subject and 92.4 for cross-view.'

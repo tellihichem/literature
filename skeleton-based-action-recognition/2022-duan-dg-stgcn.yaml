@@ -1,0 +1,149 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DG-STGCN: Dynamic Spatial-Temporal Modeling for Skeleton-based Action Recognition'
+  authors:
+  - Haodong Duan
+  - Jiaqi Wang
+  - Kai Chen
+  - Dahua Lin
+  year: 2022
+  venue: null
+  doi: null
+  arxiv: '2210.05895'
+method: DG-STGCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: 2s DG-STGCN
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.9
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2s DG-STGCN
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.3
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 2s DG-STGCN
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.2
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 2s DG-STGCN
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.2
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: DG-STGCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.2
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: DG-STGCN
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.5
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: DG-STGCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.6
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: DG-STGCN
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.4
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2s DG-STGCN
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Estimated 2D poses. Poses from HRNet. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.9
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2s DG-STGCN
+  protocol_stated: 'Cross-view. Streams: joint and bone. Estimated 2D poses. Poses from HRNet. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 98.5
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 2s DG-STGCN
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Estimated 2D poses. Poses from HRNet. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 2s DG-STGCN
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Estimated 2D poses. Poses from HRNet. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.1
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: DG-STGCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Estimated 2D poses. Poses from HRNet. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.1
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: DG-STGCN
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Estimated 2D poses. Poses from HRNet. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 98.6
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: DG-STGCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Estimated 2D poses. Poses from HRNet. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.5
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: DG-STGCN
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Estimated 2D poses. Poses from HRNet. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.3
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: Kinetics-400, BABEL, Toyota SmartHome, and ablations with the joint stream on the 120-class dataset. The upper part of Table 5 uses the 3D skeletons and the lower part, marked with a star, the 2D poses.'

@@ -1,0 +1,33 @@
+schema: literature/1
+paper:
+  type: method
+  title: Modeling Temporal Dynamics and Spatial Configurations of Actions Using Two-Stream Recurrent Neural Networks
+  authors:
+  - Hongsong Wang
+  - Liang Wang
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.387
+  arxiv: '1704.02581'
+method: Two-stream RNN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: temporal and spatial. Kinect 3D skeletons. Both streams take the joint coordinates, softmax scores fused. Stacked RNN and chain sequence. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 71.3
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: temporal and spatial. Kinect 3D skeletons. Both streams take the joint coordinates, softmax scores fused. Stacked RNN and chain sequence. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 79.5
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: SBU Interaction, ChaLearn Gesture, and in Tables 1 and 2 the single temporal and spatial networks and the two-stream network without the 3D transformation of the training data. The values of Table 3 are those of the row with the 3D transformation in Table 1.'

@@ -1,0 +1,48 @@
+schema: literature/1
+paper:
+  type: method
+  title: Autoregressive Adaptive Hypergraph Transformer for Skeleton-based Activity Recognition
+  authors:
+  - Abhisek Ray
+  - Ayush Raj
+  - Maheshkumar H. Kolekar
+  year: 2025
+  venue: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+  doi: 10.1109/wacv61041.2025.00938
+  arxiv: '2411.05692'
+method: AutoregAd-HGformer
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/rayabhisek123/AutoregAd-HGformer
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. 64 frames, attention between joints and bones inside the network.
+  protocol_id: null
+  metric: accuracy
+  value: 94.15
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons. 64 frames, attention between joints and bones inside the network.
+  protocol_id: null
+  metric: accuracy
+  value: 97.83
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. 64 frames, attention between joints and bones inside the network.
+  protocol_id: null
+  metric: accuracy
+  value: 91.02
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. 64 frames, attention between joints and bones inside the network.
+  protocol_id: null
+  metric: accuracy
+  value: 92.42
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. The paper does not say whether scores of several streams are fused. Also reported and not recorded: Table 7, where the adaptive hypergraph decoder is added to DST-HCN, Selective-HCN, Hyperformer and 3Mformer, the ablations on NTU RGB+D 60, and NW-UCLA. The head of Table 7 prints X-View for NTU RGB+D 120, while the dataset section and Table 6 name cross-setup.'

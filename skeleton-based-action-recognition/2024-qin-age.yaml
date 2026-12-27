@@ -1,0 +1,153 @@
+schema: literature/1
+paper:
+  type: method
+  title: Fusing Higher-order Features in Graph Neural Networks for Skeleton-based Action Recognition
+  authors:
+  - Zhenyue Qin
+  - Yang Liu
+  - Pan Ji
+  - Dongwoo Kim
+  - Lei Wang
+  - Bob McKay
+  - Saeed Anwar
+  - Tom Gedeon
+  year: 2024
+  venue: IEEE Transactions on Neural Networks and Learning Systems
+  doi: 10.1109/tnnls.2022.3201518
+  arxiv: '2105.01563'
+method: AGE
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/ZhenyueQin/Angular-Skeleton-Encoding
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: 'AGE-Ens: S(J)&S(B)&S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-subject. Streams: static joint, static bone, static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 4 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.6
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 'AGE-Ens: S(J)&S(B)&S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-view. Streams: static joint, static bone, static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 4 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.3
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 'AGE-Ens: S(J)&S(B)&S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-subject. Streams: static joint, static bone, static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 4 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.2
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 'AGE-Ens: S(J)&S(B)&S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-setup. Streams: static joint, static bone, static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 4 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.2
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 'AGE-Ens: S(B)&S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-subject. Streams: static bone, static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 3 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.4
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 'AGE-Ens: S(B)&S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-view. Streams: static bone, static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 3 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.3
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 'AGE-Ens: S(B)&S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-subject. Streams: static bone, static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 3 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.4
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 'AGE-Ens: S(B)&S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-setup. Streams: static bone, static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 3 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.1
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 'AGE-Ens: S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-subject. Streams: static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 2 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.0
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 'AGE-Ens: S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-view. Streams: static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 2 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.1
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 'AGE-Ens: S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-subject. Streams: static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 2 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.6
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 'AGE-Ens: S(J+B)&V(J+B)'
+  protocol_stated: 'Cross-setup. Streams: static joint+bone and velocity joint+bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 2 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.8
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 'AGE-Ens: S(B)&V(B)'
+  protocol_stated: 'Cross-subject. Streams: static bone and velocity bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 2 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.8
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 'AGE-Ens: S(B)&V(B)'
+  protocol_stated: 'Cross-view. Streams: static bone and velocity bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 2 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.5
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 'AGE-Ens: S(B)&V(B)'
+  protocol_stated: 'Cross-subject. Streams: static bone and velocity bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 2 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 'AGE-Ens: S(B)&V(B)'
+  protocol_stated: 'Cross-setup. Streams: static bone and velocity bone. Kinect 3D skeletons. Angular encoding concatenated to each input, ensemble of 2 models, MSGCN backbone, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.8
+  source: Table I
+  checked: false
+notes: 'Read arXiv v5. Table I has eleven rows with the angular encoding; the four with the best cross-subject accuracy on NTU60 are recorded. Left out are the joint ensemble S(J)&V(J), the six single models (joint, bone, joint+bone, each static and velocity) and all BSL rows without the angular encoding. Also not recorded: the ensembles with a model trained only on angles (Table II), the test with MSG3D as backbone (Table V, no dataset named in the table) and the plots with DecoupleGCN and ShiftGCN. Table V prints 84.6 and 83.2 for the static and velocity joint+bone+angle models, while Table I has 85.9 and 83.0 for them on NTU120 cross-subject.'

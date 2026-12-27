@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: Richly Activated Graph Convolutional Network for Robust Skeleton-based Action Recognition
+  authors:
+  - Yi-Fan Song
+  - Zhang Zhang
+  - Caifeng Shan
+  - Liang Wang
+  year: 2021
+  venue: IEEE Transactions on Circuits and Systems for Video Technology
+  doi: 10.1109/tcsvt.2020.3015051
+  arxiv: '2008.03791'
+method: RA-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/yfsong0709/RA-GCNv2
+weights: https://github.com/yfsong0709/RA-GCNv2
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: 3s RA-GCN
+  protocol_stated: 'Cross-subject. Streams: raw coordinates, relative coordinates and temporal displacements. Kinect 3D skeletons. Fused inside one network, three GCN streams over differently activated joints, up to 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table III
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 3s RA-GCN
+  protocol_stated: 'Cross-view. Streams: raw coordinates, relative coordinates and temporal displacements. Kinect 3D skeletons. Fused inside one network, three GCN streams over differently activated joints, up to 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.6
+  source: Table III
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 3s RA-GCN
+  protocol_stated: 'Cross-subject. Streams: raw coordinates, relative coordinates and temporal displacements. Kinect 3D skeletons. Fused inside one network, three GCN streams over differently activated joints, up to 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 81.1
+  source: Table IV
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 3s RA-GCN
+  protocol_stated: 'Cross-setup. Streams: raw coordinates, relative coordinates and temporal displacements. Kinect 3D skeletons. Fused inside one network, three GCN streams over differently activated joints, up to 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 82.7
+  source: Table IV
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2s RA-GCN
+  protocol_stated: 'Cross-subject. Streams: raw coordinates, relative coordinates and temporal displacements. Kinect 3D skeletons. Fused inside one network, two GCN streams over differently activated joints, up to 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.7
+  source: Table III
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2s RA-GCN
+  protocol_stated: 'Cross-view. Streams: raw coordinates, relative coordinates and temporal displacements. Kinect 3D skeletons. Fused inside one network, two GCN streams over differently activated joints, up to 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.4
+  source: Table III
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 2s RA-GCN
+  protocol_stated: 'Cross-subject. Streams: raw coordinates, relative coordinates and temporal displacements. Kinect 3D skeletons. Fused inside one network, two GCN streams over differently activated joints, up to 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 81.0
+  source: Table IV
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 2s RA-GCN
+  protocol_stated: 'Cross-setup. Streams: raw coordinates, relative coordinates and temporal displacements. Kinect 3D skeletons. Fused inside one network, two GCN streams over differently activated joints, up to 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 82.5
+  source: Table IV
+  checked: false
+notes: 'Read arXiv v2. The streams of this model are GCN branches that get the same input with different joint masks, not separate modalities. Not recorded: the one-stream baseline, the preliminary version of the method, the four-stream model that stands only in the ablation of Table II, and the tests with occluded and jittering skeletons (Tables V to X). The dataset paragraph prints 630226 training samples for the cross-subject protocol of NTU RGB+D 120, which is more than the 114480 samples of the whole dataset.'

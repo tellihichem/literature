@@ -1,0 +1,183 @@
+schema: literature/1
+paper:
+  type: dataset
+  title: 'NTU RGB+D 120: A Large-Scale Benchmark for 3D Human Activity Understanding'
+  authors:
+  - Jun Liu
+  - Amir Shahroudy
+  - Mauricio Perez
+  - Gang Wang
+  - Ling-Yu Duan
+  - Alex C. Kot
+  year: 2020
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2019.2916873
+  arxiv: '1905.04757'
+method: null
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-120
+  method: Part-Aware LSTM
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 25.5
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Part-Aware LSTM
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 26.3
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Dynamic Skeleton
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Fourier temporal pyramid and hand-crafted features.
+  protocol_id: null
+  metric: accuracy
+  value: 50.8
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Dynamic Skeleton
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. Fourier temporal pyramid and hand-crafted features.
+  protocol_id: null
+  metric: accuracy
+  value: 54.7
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Spatio-Temporal LSTM
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 55.7
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Spatio-Temporal LSTM
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 57.9
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: GCA-LSTM
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 58.3
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: GCA-LSTM
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 59.2
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Multi-Task Learning Network
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 58.4
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Multi-Task Learning Network
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 57.9
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: FSNet
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 59.9
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: FSNet
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 62.4
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Skeleton Visualization (Single Stream)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Skeleton data as input, MobileNet as the base model.
+  protocol_id: null
+  metric: accuracy
+  value: 60.3
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Skeleton Visualization (Single Stream)
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. Skeleton data as input, MobileNet as the base model.
+  protocol_id: null
+  metric: accuracy
+  value: 63.2
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Two-Stream Attention LSTM
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 61.2
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Two-Stream Attention LSTM
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 63.3
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Multi-Task CNN with RotClips
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 62.2
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Multi-Task CNN with RotClips
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 61.8
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Body Pose Evolution Map
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Skeleton data as input, MobileNet as the base model.
+  protocol_id: null
+  metric: accuracy
+  value: 64.6
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Body Pose Evolution Map
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. Skeleton data as input, MobileNet as the base model.
+  protocol_id: null
+  metric: accuracy
+  value: 66.9
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. The authors ran twelve existing methods on the new dataset with the code of the original authors. Not recorded: Internal Feature Fusion, which also reads RGB, and Soft RNN, whose input the paper does not state. Also reported and not recorded: the RGB, depth and fused rows of Table 5, whose skeleton row repeats Spatio-Temporal LSTM, the 60-class values of two methods in Table 2, smaller training sets, and one-shot recognition.'

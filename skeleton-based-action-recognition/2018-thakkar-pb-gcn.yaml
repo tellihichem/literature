@@ -1,0 +1,33 @@
+schema: literature/1
+paper:
+  type: method
+  title: Part-based Graph Convolutional Network for Action Recognition
+  authors:
+  - Kalpit Thakkar
+  - P J Narayanan
+  year: 2018
+  venue: British Machine Vision Conference (BMVC)
+  doi: null
+  arxiv: '1809.04983'
+method: PB-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/dracarys983/pb-gcn
+weights: https://github.com/dracarys983/pb-gcn
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: relative coordinates and temporal displacements. Kinect 3D skeletons. Both signals of the joints concatenated as one input, four body parts.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.5
+  source: Table 2 (a)
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: relative coordinates and temporal displacements. Kinect 3D skeletons. Both signals of the joints concatenated as one input, four body parts.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.2
+  source: Table 2 (a)
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the ablations of Table 1 with other numbers of parts and other input signals, the network of another paper with the two signals added in the supplement, and HDM05.'

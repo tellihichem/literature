@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: method
+  title: Graph Edge Convolutional Neural Networks for Skeleton Based Action Recognition
+  authors:
+  - Xikun Zhang
+  - Chang Xu
+  - Xinmei Tian
+  - Dacheng Tao
+  year: 2020
+  venue: IEEE Transactions on Neural Networks and Learning Systems
+  doi: 10.1109/tnnls.2019.2935173
+  arxiv: '1805.06184'
+method: GECNN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: GECNN
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons. Graph edge convolution on bone centers and orientations.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.0
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: GECNN
+  protocol_stated: 'Cross-view. Streams: bone. Kinect 3D skeletons. Graph edge convolution on bone centers and orientations.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.4
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: SLHM
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Fused inside one network. Sequence level hybrid model.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.7
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: SLHM
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Fused inside one network. Sequence level hybrid model.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.7
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: BPLHM
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Fused inside one network. Body-part level hybrid model.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.4
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: BPLHM
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Fused inside one network. Body-part level hybrid model.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. The three own rows of the comparison table are recorded: the edge convolution network and two hybrid models that join edge and node convolution. Also reported and not recorded: the results and the ablation of the temporal kernel size on Kinetics with OpenPose skeletons, and the accuracy of single classes. The paper prints no link to its own code.'

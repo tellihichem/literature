@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: Two-Stream Adaptive Graph Convolutional Networks for Skeleton-Based Action Recognition
+  authors:
+  - Lei Shi
+  - Yifan Zhang
+  - Jian Cheng
+  - Hanqing Lu
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.01230
+  arxiv: '1805.07694'
+method: 2s-AGCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/lshiwjx/2s-AGCN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.5
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v3. The paper calls the test part of NTU-RGBD the validation set. Also reported and not recorded: the single-stream models Js-AGCN and Bs-AGCN, which have NTU-RGBD values only in the ablation (Table 2, cross-view), the other ablations on the graphs, and the results on Kinetics-Skeleton.'

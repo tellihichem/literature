@@ -1,0 +1,134 @@
+schema: literature/1
+paper:
+  type: method
+  title: Generative Action Description Prompts for Skeleton-based Action Recognition
+  authors:
+  - Wangmeng Xiang
+  - Chao Li
+  - Yuxuan Zhou
+  - Biao Wang
+  - Lei Zhang
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.00943
+  arxiv: '2208.05318'
+method: GAP
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/MartinXM/GAP
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Ensemble of 4 models. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.9
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Ensemble of 4 models. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.0
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.2
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: bone. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.5
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.2
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.6
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint motion. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.0
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint motion. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.7
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Ensemble of 4 models. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.9
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Ensemble of 4 models. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.1
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.5
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: bone. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.7
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.5
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.0
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint motion. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 82.3
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint motion. Kinect 3D skeletons. CTR-GCN with multi-scale temporal convolution, 64 frames. Text descriptions from GPT-3 and a text encoder in training only. Mean of 5 runs.'
+  protocol_id: null
+  metric: accuracy
+  value: 83.9
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. The values are means of five runs with a standard deviation of about 0.1, as the text says. Tables 3 and 4 also have a row for bone motion alone, which is left out because of the limit of four variants. Also reported and not recorded: the ablations on NTU RGB+D 120 with the joint stream, GAP on other skeleton encoders, and NW-UCLA.'

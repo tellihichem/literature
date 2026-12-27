@@ -1,0 +1,100 @@
+schema: literature/1
+paper:
+  type: method
+  title: SpatioTemporal Focus for Skeleton-based Action Recognition
+  authors:
+  - Liyu Wu
+  - Can Zhang
+  - Yuexian Zou
+  year: 2023
+  venue: Pattern Recognition
+  doi: 10.1016/j.patcog.2022.109231
+  arxiv: '2203.16767'
+method: STF-Net
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: Js STF-Net
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.8
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Js STF-Net
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.0
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Bs STF-Net
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.1
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Bs STF-Net
+  protocol_stated: 'Cross-view. Streams: bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.1
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2s STF-Net
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.8
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2s STF-Net
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.2
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 4s STF-Net
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.1
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 4s STF-Net
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.5
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 4s STF-Net
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.5
+  source: Table II
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 4s STF-Net
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.2
+  source: Table II
+  checked: false
+notes: 'Read arXiv v1. Not recorded: the ablation study (Table IV) and the results on Kinetics Skeleton 400 (Table III). The dataset paragraph gives 1650 test clips for the cross-subject protocol of NTU RGB+D. For NTU RGB+D 120 only the four-stream result is reported.'

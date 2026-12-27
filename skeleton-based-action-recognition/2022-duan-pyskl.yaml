@@ -1,0 +1,213 @@
+schema: literature/1
+paper:
+  type: comparative
+  title: 'PYSKL: Towards Good Practices for Skeleton Action Recognition'
+  authors:
+  - Haodong Duan
+  - Jiaqi Wang
+  - Kai Chen
+  - Dahua Lin
+  year: 2022
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3503161.3548546
+  arxiv: '2205.09443'
+method: null
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/kennymckormick/pyskl
+weights: https://github.com/kennymckormick/pyskl
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: ST-GCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-GCN
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-GCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.2
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-GCN
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.4
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: AAGCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: AAGCN
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: AAGCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.9
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: AAGCN
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.8
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MS-G3D
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MS-G3D
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.9
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: MS-G3D
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.8
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: MS-G3D
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.6
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: CTR-GCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: CTR-GCN
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.1
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.9
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-GCN++
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-GCN++
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-GCN++
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.5
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-GCN++
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.8
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-GCN++
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Trained for 120 epochs with random rotation and scaling.
+  protocol_id: null
+  metric: accuracy
+  value: 92.6
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-GCN++
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons. Trained for 120 epochs with random rotation and scaling.
+  protocol_id: null
+  metric: accuracy
+  value: 97.4
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-GCN++
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Trained for 120 epochs with random rotation and scaling.
+  protocol_id: null
+  metric: accuracy
+  value: 88.6
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-GCN++
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. Trained for 120 epochs with random rotation and scaling.
+  protocol_id: null
+  metric: accuracy
+  value: 90.8
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. A toolbox report that trains four existing graph networks and its own ST-GCN++ under one setting; for each network the four-stream result is recorded, and for ST-GCN++ also the result with spatial augmentations. Also reported and not recorded: single streams and the fusion of two, ST-GCN++ on 2D poses in the table on augmentations, and Kinetics-400, UCF101, HMDB51, FineGYM and Diving48. The table with spatial augmentations does not name the streams, and the official values of CTR-GCN in it are not recorded.'

@@ -1,0 +1,117 @@
+schema: literature/1
+paper:
+  type: method
+  title: Hierarchically Decomposed Graph Convolutional Networks for Skeleton-Based Action Recognition
+  authors:
+  - Jungho Lee
+  - Minhyeok Lee
+  - Dogyoon Lee
+  - Sangyoun Lee
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.00958
+  arxiv: '2208.10741'
+method: HD-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/Jho-Yonsei/HD-GCN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: HD-GCN (2-ensemble)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 2 models, no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: HD-GCN (2-ensemble)
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 2 models, no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: HD-GCN (2-ensemble)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 2 models, no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: HD-GCN (2-ensemble)
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 2 models, no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: HD-GCN (4-ensemble)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 4 models, no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: HD-GCN (4-ensemble)
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 4 models, no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: HD-GCN (4-ensemble)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 4 models, no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: HD-GCN (4-ensemble)
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 4 models, no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: HD-GCN (6-ensemble)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 6 models, joint and bone with three graphs (center of mass at chest, belly and hip), no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: HD-GCN (6-ensemble)
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 6 models, joint and bone with three graphs (center of mass at chest, belly and hip), no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: HD-GCN (6-ensemble)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 6 models, joint and bone with three graphs (center of mass at chest, belly and hip), no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: HD-GCN (6-ensemble)
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 6 models, joint and bone with three graphs (center of mass at chest, belly and hip), no motion streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.6
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the single streams for each graph (Table 6), the ablations on the joint stream, and results on Kinetics-Skeleton and Northwestern-UCLA. The paper describes the six models of the 6-ensemble, but not which graphs form the 2-ensemble and the 4-ensemble. A window of 64 is stated for the comparison of complexity.'

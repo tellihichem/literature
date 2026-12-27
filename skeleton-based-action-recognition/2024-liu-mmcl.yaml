@@ -1,0 +1,48 @@
+schema: literature/1
+paper:
+  type: method
+  title: Multi-Modality Co-Learning for Efficient Skeleton-based Action Recognition
+  authors:
+  - Jinfu Liu
+  - Chen Chen
+  - Mengyuan Liu
+  year: 2024
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3664647.3681015
+  arxiv: '2407.15706'
+method: MMCL
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/liujf69/MMCL-Action
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. The paper names the four usual streams and the six-way ensemble of HD-GCN, not how they are combined. CTR-GCN backbone with the HD-Graph, RGB images and text features from BLIP in training only.
+  protocol_id: null
+  metric: accuracy
+  value: 93.5
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons. The paper names the four usual streams and the six-way ensemble of HD-GCN, not how they are combined. CTR-GCN backbone with the HD-Graph, RGB images and text features from BLIP in training only.
+  protocol_id: null
+  metric: accuracy
+  value: 97.4
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. The paper names the four usual streams and the six-way ensemble of HD-GCN, not how they are combined. CTR-GCN backbone with the HD-Graph, RGB images and text features from BLIP in training only.
+  protocol_id: null
+  metric: accuracy
+  value: 90.3
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. The paper names the four usual streams and the six-way ensemble of HD-GCN, not how they are combined. CTR-GCN backbone with the HD-Graph, RGB images and text features from BLIP in training only.
+  protocol_id: null
+  metric: accuracy
+  value: 91.7
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v6. Also reported and not recorded: NW-UCLA, the accuracy of single action classes, the single streams of CTRS-GCN and CTR-GCN with MMCL on NTU RGB+D 120 cross-subject (Table 3), the ablations, and the zero-shot tests on UTD-MHAD and SYSU-Action. The paper names four skeleton modalities and a six-way ensemble for the fusion and does not say how the two are combined in Table 2. The row of MMCL in Table 2 has no mark for a multi-stream ensemble, while the text says that an ensemble is used.'

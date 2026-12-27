@@ -1,0 +1,51 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Dynamic GCN: Context-enriched Topology Learning for Skeleton-based Action Recognition'
+  authors:
+  - Fanfan Ye
+  - Shiliang Pu
+  - Qiaoyong Zhong
+  - Chao Li
+  - Di Xie
+  - Huiming Tang
+  year: 2020
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3394171.3413941
+  arxiv: '2007.14690'
+method: Dynamic GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.5
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.0
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.6
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: Skeleton-Kinetics, and ablations on cross-subject of the 60-class dataset with the single model, the joint and bone ensemble and the motion ensemble. One model is trained for each of the four modalities and the logits are summed.'

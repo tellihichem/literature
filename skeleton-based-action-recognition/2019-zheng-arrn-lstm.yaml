@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Relational Network for Skeleton-Based Action Recognition
+  authors:
+  - Wu Zheng
+  - Lin Li
+  - Zhaoxiang Zhang
+  - Yan Huang
+  - Liang Wang
+  year: 2019
+  venue: IEEE International Conference on Multimedia and Expo (ICME)
+  doi: 10.1109/icme.2019.00147
+  arxiv: '1805.02556'
+method: ARRN-LSTM
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint and line. Kinect 3D skeletons. Two-stream ARRN-LSTM, weighted average of the two predictions, 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 81.8
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint and line. Kinect 3D skeletons. Two-stream ARRN-LSTM, weighted average of the two predictions, 100 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.6
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v4. Also reported and not recorded: the single streams and the versions without attention (Tables 1 and 2), and results on Florence 3D and MSRAction3D. A line connects a pair of joints and is computed from the normalized joints.'

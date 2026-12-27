@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: Spatio-Temporal LSTM with Trust Gates for 3D Human Action Recognition
+  authors:
+  - Jun Liu
+  - Amir Shahroudy
+  - Dong Xu
+  - Gang Wang
+  year: 2016
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-319-46487-9_50
+  arxiv: '1607.07043'
+method: ST-LSTM
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: ST-LSTM (Tree Traversal) + Trust Gate
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Two ST-LSTM layers, 20 frames sampled from each sequence.'
+  protocol_id: null
+  metric: accuracy
+  value: 69.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-LSTM (Tree Traversal) + Trust Gate
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Two ST-LSTM layers, 20 frames sampled from each sequence.'
+  protocol_id: null
+  metric: accuracy
+  value: 77.7
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Table 1 also has two reduced configurations of the method, the simple joint chain and the tree traversal without the trust gate, which are not recorded. Also not recorded: the model with one layer, the tests on samples in side view and on the first part of each sequence, and the datasets SBU Interaction, UT-Kinect and Berkeley MHAD.'

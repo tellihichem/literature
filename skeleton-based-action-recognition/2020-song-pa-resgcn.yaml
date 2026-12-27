@@ -1,0 +1,149 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Stronger, Faster and More Explainable: A Graph Convolutional Baseline for Skeleton-based Action Recognition'
+  authors:
+  - Yi-Fan Song
+  - Zhang Zhang
+  - Caifeng Shan
+  - Liang Wang
+  year: 2020
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3394171.3413802
+  arxiv: '2010.09978'
+method: PA-ResGCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/yfsong0709/ResGCNv1
+weights: https://github.com/yfsong0709/ResGCNv1
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: ResGCN-N51 (Bottleneck)
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ResGCN-N51 (Bottleneck)
+  protocol_stated: 'Cross-view. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: PA-ResGCN-N51
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: PA-ResGCN-N51
+  protocol_stated: 'Cross-view. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ResGCN-B19 (Basic)
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ResGCN-B19 (Basic)
+  protocol_stated: 'Cross-view. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: PA-ResGCN-B19
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.9
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: PA-ResGCN-B19
+  protocol_stated: 'Cross-view. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ResGCN-N51 (Bottleneck)
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ResGCN-N51 (Bottleneck)
+  protocol_stated: 'Cross-setup. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: PA-ResGCN-N51
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: PA-ResGCN-N51
+  protocol_stated: 'Cross-setup. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ResGCN-B19 (Basic)
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ResGCN-B19 (Basic)
+  protocol_stated: 'Cross-setup. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: PA-ResGCN-B19
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: PA-ResGCN-B19
+  protocol_stated: 'Cross-setup. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network from joint positions, motion velocities and bone features.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. All four own rows of the comparison table are recorded; PA marks the models with the part-wise attention block. Also reported and not recorded: the ablations on blocks, residual links, input branches, depth and attention types, and the results of four existing networks that the authors ran on NTU RGB+D 120. The parameter number of ResGCN-B19 is 3.26 million in Table 1 and 3.35 million in Table 2.'

@@ -1,0 +1,48 @@
+schema: literature/1
+paper:
+  type: method
+  title: LLMs are Good Action Recognizers
+  authors:
+  - Haoxuan Qu
+  - Yujun Cai
+  - Jun Liu
+  year: 2024
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52733.2024.01741
+  arxiv: '2404.00532'
+method: LLM-AR
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. LLaMA-13B language model tuned with LoRA predicts the action from tokens of a VQ-VAE.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. LLaMA-13B language model tuned with LoRA predicts the action from tokens of a VQ-VAE.'
+  protocol_id: null
+  metric: accuracy
+  value: 98.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. LLaMA-13B language model tuned with LoRA predicts the action from tokens of a VQ-VAE.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. LLaMA-13B language model tuned with LoRA predicts the action from tokens of a VQ-VAE.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.5
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Table 1 calls the method Ours; the name LLM-AR stands in the ablation tables and the conclusion. Not recorded: Toyota Smarthome (Table 2), UAV-Human (Table 3), the ablations on the cross-setup protocol of NTU RGB+D 120 (Tables 4 to 7) and the test on unseen classes (Table 8). The paper prints no link to its own code.'

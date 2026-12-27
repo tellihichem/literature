@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton based action recognition using translation-scale invariant image mapping and multi-scale deep cnn
+  authors:
+  - Bo Li
+  - Mingyi He
+  - Xuelian Cheng
+  - Yucheng Chen
+  - Yuchao Dai
+  year: 2017
+  venue: IEEE International Conference on Multimedia & Expo Workshops (ICMEW)
+  doi: 10.1109/icmew.2017.8026282
+  arxiv: '1704.05645'
+method: Translation-Scale Invariant Image Mapping and Multi-Scale Deep CNN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Joint coordinates mapped to a colour image, pretrained ResNet152 with 3 scales, data augmentation.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.02
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Joint coordinates mapped to a colour image, pretrained ResNet152 with 3 scales, data augmentation.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.3
+  source: Table I
+  checked: false
+notes: 'Read arXiv v2. The paper gives no short name to its method; the tables call it Proposed Method. The row of Table I equals the row ResNet152 + 3scale of Table VI. Not recorded: other backbones and scales (Table VI), the comparison of the image mappings (Table V), 2D and 1D projections of the skeletons (Table VII), and the results on UTD-MHAD, MSRC-12 and G3D.'

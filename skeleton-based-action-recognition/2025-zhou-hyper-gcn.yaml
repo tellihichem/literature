@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: Adaptive Hyper-Graph Convolution Network for Skeleton-based Human Action Recognition with Virtual Connections
+  authors:
+  - Youwei Zhou
+  - Tianyang Xu
+  - Cong Wu
+  - Xiaojun Wu
+  - Josef Kittler
+  year: 2025
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51701.2025.01175
+  arxiv: '2411.14796'
+method: Hyper-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/6UOOON9/Hyper-GCN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: Hyper-GCN (B)
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Base version, ensemble of 4 streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Hyper-GCN (B)
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Base version, ensemble of 4 streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Hyper-GCN (B)
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Base version, ensemble of 4 streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Hyper-GCN (B)
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Base version, ensemble of 4 streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Hyper-GCN (L)
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Large version, ensemble of 4 streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Hyper-GCN (L)
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Large version, ensemble of 4 streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Hyper-GCN (L)
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Large version, ensemble of 4 streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.9
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Hyper-GCN (L)
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Large version, ensemble of 4 streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the ablations with the joint stream of the base version, and NW-UCLA. The caption of Table 1 writes the labels of the motion streams as JB and JM, the table itself prints JM and BM.'

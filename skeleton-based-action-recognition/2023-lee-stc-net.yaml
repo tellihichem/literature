@@ -1,0 +1,119 @@
+schema: literature/1
+paper:
+  type: method
+  title: Leveraging Spatio-Temporal Dependency for Skeleton-Based Action Recognition
+  authors:
+  - Jungho Lee
+  - Minhyeok Lee
+  - Suhwan Cho
+  - Sungmin Woo
+  - Sungjun Jang
+  - Sangyoun Lee
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.00941
+  arxiv: '2212.04761'
+method: STC-Net
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/Jho-Yonsei/STC-Net
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: STC-Net (6-ensemble)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 6 models (joint and bone with three dilation scaling factors), joint motion and bone motion fused inside the networks.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: STC-Net (6-ensemble)
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 6 models (joint and bone with three dilation scaling factors), joint motion and bone motion fused inside the networks.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: STC-Net (6-ensemble)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 6 models (joint and bone with three dilation scaling factors), joint motion and bone motion fused inside the networks.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: STC-Net (6-ensemble)
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 6 models (joint and bone with three dilation scaling factors), joint motion and bone motion fused inside the networks.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: STC-Net (4-ensemble)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Ensemble of 4 models, the paper does not say which of its joint and bone models are fused.
+  protocol_id: null
+  metric: accuracy
+  value: 93.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: STC-Net (4-ensemble)
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons. Ensemble of 4 models, the paper does not say which of its joint and bone models are fused.
+  protocol_id: null
+  metric: accuracy
+  value: 97.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: STC-Net (4-ensemble)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Ensemble of 4 models, the paper does not say which of its joint and bone models are fused.
+  protocol_id: null
+  metric: accuracy
+  value: 89.9
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: STC-Net (4-ensemble)
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. Ensemble of 4 models, the paper does not say which of its joint and bone models are fused.
+  protocol_id: null
+  metric: accuracy
+  value: 91.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: STC-Net (2-ensemble)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Ensemble of 2 models, the paper does not say which of its joint and bone models are fused.
+  protocol_id: null
+  metric: accuracy
+  value: 92.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: STC-Net (2-ensemble)
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons. Ensemble of 2 models, the paper does not say which of its joint and bone models are fused.
+  protocol_id: null
+  metric: accuracy
+  value: 96.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: STC-Net (2-ensemble)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Ensemble of 2 models, the paper does not say which of its joint and bone models are fused.
+  protocol_id: null
+  metric: accuracy
+  value: 89.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: STC-Net (2-ensemble)
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. Ensemble of 2 models, the paper does not say which of its joint and bone models are fused.
+  protocol_id: null
+  metric: accuracy
+  value: 90.7
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the single models in Table 5, the ablations of Tables 2, 3 and 7, Kinetics-Skeleton and Northwestern-UCLA. The text gives the dilation scaling factors as 0, 1 and 2, and Table 5 labels them 1, 2 and 3.'

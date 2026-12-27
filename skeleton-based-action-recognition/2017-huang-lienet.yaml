@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: Deep Learning on Lie Groups for Skeleton-based Action Recognition
+  authors:
+  - Zhiwu Huang
+  - Chengde Wan
+  - Thomas Probst
+  - Luc Van Gool
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.137
+  arxiv: '1612.05877'
+method: LieNet
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: Lie group features (rotation matrices between pairs of body parts). Kinect 3D skeletons. LieNet-3Blocks. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 61.37
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: Lie group features (rotation matrices between pairs of body parts). Kinect 3D skeletons. LieNet-3Blocks. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 66.95
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Recorded is the network with three blocks, which the paper names as its network for this dataset. Also reported and not recorded: the rows with zero, one and two blocks in Table 3, and the datasets G3D-Gaming and HDM05.'

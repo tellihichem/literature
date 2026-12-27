@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: Feedback Graph Convolutional Network for Skeleton-based Action Recognition
+  authors:
+  - Hao Yang
+  - Dan Yan
+  - Li Zhang
+  - Dong Li
+  - YunDa Sun
+  - ShaoDi You
+  - Stephen J. Maybank
+  year: 2022
+  venue: IEEE Transactions on Image Processing
+  doi: 10.1109/tip.2021.3129117
+  arxiv: '2003.07564'
+method: FGCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: spatial (joints and bones) and motion (movement of joints and bones). Kinect 3D skeletons. Weighted fusion of the scores of two models. Five temporal stages of 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.2
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: spatial (joints and bones) and motion (movement of joints and bones). Kinect 3D skeletons. Weighted fusion of the scores of two models. Five temporal stages of 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.3
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: spatial (joints and bones) and motion (movement of joints and bones). Kinect 3D skeletons. Weighted fusion of the scores of two models. Five temporal stages of 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.4
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: spatial (joints and bones) and motion (movement of joints and bones). Kinect 3D skeletons. Weighted fusion of the scores of two models. Five temporal stages of 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.4
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Table 2 gives the fused model on NTU-RGB+D with two decimals, 90.22 and 96.25. Also reported and not recorded: the single models (joint, bone, spatial, motion) and the fusion of joint and bone in the ablation of Table 2, the temporal fusion strategies in Table 1, and Northwestern-UCLA.'

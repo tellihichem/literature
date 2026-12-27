@@ -107,6 +107,10 @@
     "query": "cat:cs.CV AND (ti:\"face tracking\" OR abs:\"multi-face tracking\" OR abs:\"face tracker\" OR abs:MobiFace)",
     "words": ["face track", "multi-face", "mobiface"]
   },
+  "skeleton-based-action-recognition": {
+    "query": "cat:cs.CV AND (ti:skeleton OR abs:\"skeleton-based action recognition\") AND (abs:\"action recognition\") AND (abs:NTU OR abs:\"NTU RGB\")",
+    "words": ["skeleton"]
+  },
   "face-anti-spoofing": {
     "query": "cat:cs.CV AND (abs:\"face anti-spoofing\" OR abs:\"face presentation attack\" OR abs:\"face liveness\" OR abs:\"face spoofing\")",
     "words": ["spoof", "presentation attack", "liveness"]

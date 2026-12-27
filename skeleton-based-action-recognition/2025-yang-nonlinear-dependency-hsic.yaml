@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton-based Action Recognition with Non-linear Dependency Modeling and Hilbert-Schmidt Independence Criterion
+  authors:
+  - Yuheng Yang
+  year: 2025
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v39i2.32201
+  arxiv: '2412.18780'
+method: Non-linear Dependency Modeling with HSIC
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 4 models, joint and bone each with a small and a large Gaussian kernel width.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.7
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 4 models, joint and bone each with a small and a large Gaussian kernel width.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.3
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 4 models, joint and bone each with a small and a large Gaussian kernel width.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 4 models, joint and bone each with a small and a large Gaussian kernel width.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Kernel width not stated.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. Kernel width not stated.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons. Kernel width not stated.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: bone. Kinect 3D skeletons. Kernel width not stated.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.9
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Kernel width not stated.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. Kernel width not stated.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.4
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. The paper gives its method no short name and writes Ours in the tables. The single streams and the fusion of two are printed only for NTU RGB+D 120. Also reported and not recorded: Northwestern-UCLA and the ablation tables. The paper prints no code link.'

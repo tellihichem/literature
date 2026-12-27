@@ -1,0 +1,51 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Overcoming Topology Agnosticism: Enhancing Skeleton-Based Action Recognition through Redefined Skeletal Topology Awareness'
+  authors:
+  - Yuxuan Zhou
+  - Zhi-Qi Cheng
+  - Jun-Yan He
+  - Bin Luo
+  - Yifeng Geng
+  - Xuansong Xie
+  year: 2023
+  venue: null
+  doi: null
+  arxiv: '2305.11468'
+method: BlockGCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.9
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: Northwestern-UCLA, and the single streams on both NTU datasets in tables of the supplementary material. The value on Northwestern-UCLA differs between Table 1 and Table 8. The paper prints no code link. The CVPR 2024 paper on BlockGCN has another title and was not read.'

@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: Disentangling and Unifying Graph Convolutions for Skeleton-Based Action Recognition
+  authors:
+  - Ziyu Liu
+  - Hongwen Zhang
+  - Zhenghao Chen
+  - Zhiyong Wang
+  - Wanli Ouyang
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00022
+  arxiv: '2003.14111'
+method: MS-G3D
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/kenziyuliu/ms-g3d
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: MS-G3D Net
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.5
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MS-G3D Net
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.2
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MS-G3D Net (Joint Only)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.4
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MS-G3D Net (Joint Only)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.0
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MS-G3D Net (Bone Only)
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.1
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MS-G3D Net (Bone Only)
+  protocol_stated: 'Cross-view. Streams: bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.3
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: MS-G3D Net
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.9
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: MS-G3D Net
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.4
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the component studies of Tables 1 to 3, which use the joint data on the cross-subject protocol, and Kinetics Skeleton 400. Joint-only and bone-only values are given for NTU RGB+D 60 only.'

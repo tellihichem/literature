@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Optimized Skeleton-based Action Recognition via Sparsified Graph Regression
+  authors:
+  - Xiang Gao
+  - Wei Hu
+  - Jiaxiang Tang
+  - Jiaying Liu
+  - Zongming Guo
+  year: 2019
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3343031.3351170
+  arxiv: '1811.12013'
+method: GR-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 32 segments with one frame each, three consecutive frames concatenated, cleaned version of the skeleton data.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.5
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 32 segments with one frame each, three consecutive frames concatenated, cleaned version of the skeleton data.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.3
+  source: Table I
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the two incomplete models of the ablation in Table I (bone edges only, and bone edges with intra-frame connections), Florence 3D, UT-Kinect and SYSU 3D. Because of missing skeletons the paper uses a cleaned version of NTU RGB+D and points to the repository of TS-LSTM for it.'

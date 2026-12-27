@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: An End-to-End Spatio-Temporal Attention Model for Human Action Recognition from Skeleton Data
+  authors:
+  - Sijie Song
+  - Cuiling Lan
+  - Junliang Xing
+  - Wenjun Zeng
+  - Jiaying Liu
+  year: 2017
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v31i1.11212
+  arxiv: '1611.06067'
+method: STA-LSTM
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. No temporal down-sampling.'
+  protocol_id: null
+  metric: accuracy
+  value: 73.4
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. No temporal down-sampling.'
+  protocol_id: null
+  metric: accuracy
+  value: 81.2
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the results on the SBU Kinect Interaction dataset, and a comparison of the network with and without each attention module, whose values stand only in a bar chart (Figure 7). The paper prints no code link.'

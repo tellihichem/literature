@@ -1,0 +1,105 @@
+schema: literature/1
+paper:
+  type: method
+  title: Action Recognition with Multi-stream Motion Modeling and Mutual Information Maximization
+  authors:
+  - Yuheng Yang
+  - Haipeng Chen
+  - Zhenguang Liu
+  - Yingda Lyu
+  - Beibei Zhang
+  - Shuang Wu
+  - Zhibo Wang
+  - Kui Ren
+  year: 2023
+  venue: International Joint Conference on Artificial Intelligence (IJCAI)
+  doi: 10.24963/ijcai.2023/184
+  arxiv: '2306.07576'
+method: Stream-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/ActionR-Group/Stream-GCN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: Stream-GCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint velocity, bone velocity, joint angular acceleration and bone angular acceleration. Kinect 3D skeletons. 6 streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.9
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Stream-GCN
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint velocity, bone velocity, joint angular acceleration and bone angular acceleration. Kinect 3D skeletons. 6 streams.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.9
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Stream-GCN (Joint stream)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Stream-GCN (Joint stream)
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Stream-GCN (Bone stream)
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Stream-GCN (Bone stream)
+  protocol_stated: 'Cross-setup. Streams: bone. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Stream-GCN (4 streams)
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. The paper writes velocity for motion.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Stream-GCN (4 streams)
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. The paper writes velocity for motion.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Stream-GCN (6 streams)
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint velocity, bone velocity, joint angular acceleration and bone angular acceleration. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Stream-GCN (6 streams)
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint velocity, bone velocity, joint angular acceleration and bone angular acceleration. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: Northwestern-UCLA and the ablations on the cross-subject protocol of the 120-class dataset, with two ensembles of 5 streams. The table for the 60-class dataset does not print the number of streams; the method section says that the network takes six.'

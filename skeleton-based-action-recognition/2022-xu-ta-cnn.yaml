@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: Topology-aware Convolutional Neural Network for Efficient Skeleton-based Action Recognition
+  authors:
+  - Kailin Xu
+  - Fanfan Ye
+  - Qiaoyong Zhong
+  - Di Xie
+  year: 2022
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v36i3.20191
+  arxiv: '2112.04178'
+method: Ta-CNN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: Ta-CNN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Skeleton sequence and skeleton motion as two inputs of each network.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.4
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Ta-CNN
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Skeleton sequence and skeleton motion as two inputs of each network.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.8
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Ta-CNN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Skeleton sequence and skeleton motion as two inputs of each network.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.4
+  source: Table 9
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Ta-CNN
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Skeleton sequence and skeleton motion as two inputs of each network.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.8
+  source: Table 9
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Ta-CNN+
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Skeleton sequence and skeleton motion as two inputs of each network, ensemble of two Ta-CNNs with different numbers of groups.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.7
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Ta-CNN+
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Skeleton sequence and skeleton motion as two inputs of each network, ensemble of two Ta-CNNs with different numbers of groups.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.1
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Ta-CNN+
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Skeleton sequence and skeleton motion as two inputs of each network, ensemble of two Ta-CNNs with different numbers of groups.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.7
+  source: Table 9
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Ta-CNN+
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Skeleton sequence and skeleton motion as two inputs of each network, ensemble of two Ta-CNNs with different numbers of groups.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table 9
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: N-UCLA and SBU, the joint-only accuracy of both models in the comparison of parameters and GFLOPs (Table 6), the single streams with and without SkeletonMix (Tables 4 and 12), HCN and 2s-AGCN with SkeletonMix (Table 3), and the ablations. The supplement says that the four modalities are used only for the final results in Tables 7, 8 and 9.'

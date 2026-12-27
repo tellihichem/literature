@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton-based Action Recognition with Convolutional Neural Networks
+  authors:
+  - Chao Li
+  - Qiaoyong Zhong
+  - Di Xie
+  - Shiliang Pu
+  year: 2017
+  venue: IEEE International Conference on Multimedia & Expo Workshops (ICMEW)
+  doi: 10.1109/icmew.2017.8026285
+  arxiv: '1704.07595'
+method: Two-stream CNN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint and joint motion. Kinect 3D skeletons. Fused inside one network. The paper writes validation set. Printed as 0.832.'
+  protocol_id: null
+  metric: accuracy
+  value: 83.2
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint and joint motion. Kinect 3D skeletons. Fused inside one network. The paper writes validation set. Printed as 0.893.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.3
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The table calls the method only Proposed; the name here is the heading of its section, and the network includes the skeleton transformer. Also reported and not recorded: the ablation without motion or without the transformer in Table 1, and action detection on PKU-MMD. The abstract gives only the cross-view value.'

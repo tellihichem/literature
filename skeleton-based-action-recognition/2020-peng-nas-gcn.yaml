@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: Learning Graph Convolutional Network for Skeleton-based Human Action Recognition by Neural Searching
+  authors:
+  - Wei Peng
+  - Xiaopeng Hong
+  - Haoyu Chen
+  - Guoying Zhao
+  year: 2020
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v34i03.5652
+  arxiv: '1911.04131'
+method: NAS-based GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Fusion of the scores of two models. 300 frames, architecture found by neural architecture search on the joint data.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.4
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Fusion of the scores of two models. 300 frames, architecture found by neural architecture search on the joint data.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.7
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. The paper gives no fixed name: the tables write Ours, and the text writes NAS-based GCN and once SGCN. Also reported and not recorded: the joint and bone streams alone and the baselines with hand-chosen graph modules in the ablation of Table 2 (cross-view only), and Kinetics-Skeleton.'

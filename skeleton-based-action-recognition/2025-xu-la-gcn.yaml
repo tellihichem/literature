@@ -1,0 +1,92 @@
+schema: literature/1
+paper:
+  type: method
+  title: Language Knowledge-Assisted Representation Learning for Skeleton-Based Action Recognition
+  authors:
+  - Haojun Xu
+  - Yan Gao
+  - Zheng Hui
+  - Jie Li
+  - Xinbo Gao
+  year: 2025
+  venue: IEEE Transactions on Multimedia
+  doi: 10.1109/tmm.2025.3543034
+  arxiv: '2305.12398'
+method: LA-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/damNull/LAGCN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion, bone motion and two new bone representations. Kinect 3D skeletons. Ensemble of 6 models, the new bones are selected with BERT features of the prompts p2 and p5. Class features from BERT supervise an auxiliary branch in training only.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion, bone motion and two new bone representations. Kinect 3D skeletons. Ensemble of 6 models, the new bones are selected with BERT features of the prompts p2 and p5. Class features from BERT supervise an auxiliary branch in training only.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Class features from BERT supervise an auxiliary branch in training only.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.5
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. Class features from BERT supervise an auxiliary branch in training only.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.0
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 2 models. Class features from BERT supervise an auxiliary branch in training only.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.7
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. Ensemble of 2 models. Class features from BERT supervise an auxiliary branch in training only.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.9
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Ensemble of 4 models. Class features from BERT supervise an auxiliary branch in training only.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.9
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Ensemble of 4 models. Class features from BERT supervise an auxiliary branch in training only.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.3
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion, bone motion and two new bone representations. Kinect 3D skeletons. Ensemble of 6 models, the new bones are selected with BERT features of the prompts p2 and p5. Class features from BERT supervise an auxiliary branch in training only.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.7
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion, bone motion and two new bone representations. Kinect 3D skeletons. Ensemble of 6 models, the new bones are selected with BERT features of the prompts p2 and p5. Class features from BERT supervise an auxiliary branch in training only.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.8
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Table 1 has one own row for NTU RGB+D and does not name its streams; Table 10 of the appendix gives the same two values for the ensemble of six streams. Also reported and not recorded: the single streams and the smaller ensembles on NTU RGB+D in Table 10, the ensembles of five streams in Table 9, the ablations on prompts and hops, and NW-UCLA.'

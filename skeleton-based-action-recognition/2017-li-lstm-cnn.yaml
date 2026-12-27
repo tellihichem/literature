@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton-based Action Recognition Using LSTM and CNN
+  authors:
+  - Chuankun Li
+  - Pichao Wang
+  - Shuang Wang
+  - Yonghong Hou
+  - Wanqing Li
+  year: 2017
+  venue: IEEE International Conference on Multimedia & Expo Workshops (ICMEW)
+  doi: 10.1109/icmew.2017.8026287
+  arxiv: '1707.02356'
+method: LSTM+CNN score fusion
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: relative position, joint distances and joint-line distances for three LSTMs, and joint trajectory maps and joint distance maps for seven CNNs. Kinect 3D skeletons. Multiply-score fusion of ten networks, 20 time steps in the LSTMs, trajectory map CNNs pretrained on ILSVRC-2012.'
+  protocol_id: null
+  metric: accuracy
+  value: 82.89
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: relative position, joint distances and joint-line distances for three LSTMs, and joint trajectory maps and joint distance maps for seven CNNs. Kinect 3D skeletons. Multiply-score fusion of ten networks, 20 time steps in the LSTMs, trajectory map CNNs pretrained on ILSVRC-2012.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.1
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The paper gives no name to its method; Table 1 lists the same values as All-Mul-Score fusion (LSTM+CNN). Also reported and not recorded: the single networks and the other fusions of Table 1, and 87.40% in the Large Scale 3D Human Activity Analysis Challenge in Depth Videos.'
