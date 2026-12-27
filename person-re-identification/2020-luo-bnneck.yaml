@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: A Strong Baseline and Batch Normalization Neck for Deep Person Re-identification
+  authors:
+  - Hao Luo
+  - Wei Jiang
+  - Youzhi Gu
+  - Fuxu Liu
+  - Xingyu Liao
+  - Shenqi Lai
+  - Jianyang Gu
+  year: 2020
+  venue: IEEE Transactions on Multimedia
+  doi: 10.1109/tmm.2019.2958756
+  arxiv: '1906.08332'
+method: BNNeck
+taxonomy:
+  task: person-re-identification
+code: https://github.com/michuanhaohao/reid-strong-baseline
+weights: https://github.com/michuanhaohao/reid-strong-baseline
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: Strong baseline with BNNeck, ResNet50
+  protocol_stated: Single query. No re-ranking. Pretraining not stated. ResNet50 backbone, last stride 1, one global feature, center loss.
+  protocol_id: null
+  metric: map
+  value: 85.9
+  source: Table VII
+  checked: false
+- dataset: Market-1501
+  method: Strong baseline with BNNeck, ResNet50
+  protocol_stated: Single query. No re-ranking. Pretraining not stated. ResNet50 backbone, last stride 1, one global feature, center loss.
+  protocol_id: null
+  metric: accuracy
+  value: 94.5
+  source: Table VII
+  checked: false
+- dataset: Market-1501
+  method: Strong baseline with BNNeck, ResNet50
+  protocol_stated: Single query. Re-ranking. Pretraining not stated. ResNet50 backbone, last stride 1, one global feature, center loss, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: map
+  value: 94.2
+  source: Table VIII
+  checked: false
+- dataset: Market-1501
+  method: Strong baseline with BNNeck, ResNet50
+  protocol_stated: Single query. Re-ranking. Pretraining not stated. ResNet50 backbone, last stride 1, one global feature, center loss, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: accuracy
+  value: 95.4
+  source: Table VIII
+  checked: false
+- dataset: Market-1501
+  method: Strong baseline with BNNeck, IBN-Net50-a
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. IBN-Net50-a backbone, one global feature.
+  protocol_id: null
+  metric: map
+  value: 88.2
+  source: Table IX
+  checked: false
+- dataset: Market-1501
+  method: Strong baseline with BNNeck, IBN-Net50-a
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. IBN-Net50-a backbone, one global feature.
+  protocol_id: null
+  metric: accuracy
+  value: 95.0
+  source: Table IX
+  checked: false
+- dataset: Market-1501
+  method: Strong baseline with BNNeck, SeResNeXt101
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. SeResNeXt101 backbone, one global feature.
+  protocol_id: null
+  metric: map
+  value: 88.0
+  source: Table IX
+  checked: false
+- dataset: Market-1501
+  method: Strong baseline with BNNeck, SeResNeXt101
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. SeResNeXt101 backbone, one global feature.
+  protocol_id: null
+  metric: accuracy
+  value: 95.0
+  source: Table IX
+  checked: false
+notes: 'Read arXiv v2. The ResNet50 model of the comparison with other methods, the same model with k-reciprocal re-ranking and the two best other backbones are recorded; the seven other backbones, the ablations and the reproductions of PCB, AlignedReID++, CamStyle and MGN on this baseline are not. The paper names ImageNet only for the IDE baseline of another work and refers to its earlier paper and its code for the details of the standard baseline. Also reported and not recorded: DukeMTMC-reID and cross-domain results.'

@@ -1,0 +1,94 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Instruct-ReID: A Multi-purpose Person Re-identification Task with Instructions'
+  authors:
+  - Weizhen He
+  - Yiheng Deng
+  - Shixiang Tang
+  - Qihao Chen
+  - Qingsong Xie
+  - Yizhou Wang
+  - Lei Bai
+  - Feng Zhu
+  - Rui Zhao
+  - Wanli Ouyang
+  - Donglian Qi
+  - Yunfeng Yan
+  year: 2024
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52733.2024.01659
+  arxiv: '2306.07520'
+  coverage: partial
+method: IRM
+taxonomy:
+  task: person-re-identification
+code: https://github.com/hwz-zju/Instruct-ReID
+weights: https://github.com/hwz-zju/Instruct-ReID
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: IRM (STL)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ViT-Base, input 256 x 128, ReID-specific PASS weights, pretrained backbone, data not named, single-task learning on the tested dataset.
+  protocol_id: null
+  metric: map
+  value: 92.3
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  method: IRM (STL)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ViT-Base, input 256 x 128, ReID-specific PASS weights, pretrained backbone, data not named, single-task learning on the tested dataset.
+  protocol_id: null
+  metric: accuracy
+  value: 96.2
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  method: IRM (MTL)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ViT-Base, input 256 x 128, ReID-specific PASS weights, pretrained backbone, data not named, multi-task learning, trained at the same time on all the training sets of OmniReID, the tested one included.
+  protocol_id: null
+  metric: map
+  value: 93.5
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  method: IRM (MTL)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ViT-Base, input 256 x 128, ReID-specific PASS weights, pretrained backbone, data not named, multi-task learning, trained at the same time on all the training sets of OmniReID, the tested one included.
+  protocol_id: null
+  metric: accuracy
+  value: 96.5
+  source: Table 4
+  checked: false
+- dataset: MSMT17
+  method: IRM (STL)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ViT-Base, input 256 x 128, ReID-specific PASS weights, pretrained backbone, data not named, single-task learning on the tested dataset.
+  protocol_id: null
+  metric: map
+  value: 71.9
+  source: Table 4
+  checked: false
+- dataset: MSMT17
+  method: IRM (STL)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ViT-Base, input 256 x 128, ReID-specific PASS weights, pretrained backbone, data not named, single-task learning on the tested dataset.
+  protocol_id: null
+  metric: accuracy
+  value: 86.2
+  source: Table 4
+  checked: false
+- dataset: MSMT17
+  method: IRM (MTL)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ViT-Base, input 256 x 128, ReID-specific PASS weights, pretrained backbone, data not named, multi-task learning, trained at the same time on all the training sets of OmniReID, the tested one included.
+  protocol_id: null
+  metric: map
+  value: 72.4
+  source: Table 4
+  checked: false
+- dataset: MSMT17
+  method: IRM (MTL)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ViT-Base, input 256 x 128, ReID-specific PASS weights, pretrained backbone, data not named, multi-task learning, trained at the same time on all the training sets of OmniReID, the tested one included.
+  protocol_id: null
+  metric: accuracy
+  value: 86.9
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v5. The paper proposes a benchmark (OmniReID) and a model for several re-identification tasks; only the part on traditional re-identification (Table 4) is recorded. Also reported and not recorded: CUHK03, clothes-changing, visible-infrared, text-to-image and language-instructed re-identification, ablations, and an appendix table with other pretrained weights and the input 384 x 192, which has one value for each dataset and does not name the metric.'

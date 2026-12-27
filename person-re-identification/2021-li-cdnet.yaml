@@ -1,0 +1,116 @@
+schema: literature/1
+paper:
+  type: method
+  title: Combined Depth Space based Architecture Search For Person Re-identification
+  authors:
+  - Hanjun Li
+  - Gaojie Wu
+  - Wei-Shi Zheng
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00666
+  arxiv: '2104.04163'
+method: CDNet
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: CNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. Trained from scratch, input 256 x 128, 1.44M parameters.
+  protocol_id: null
+  metric: map
+  value: 83.5
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: CNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. Trained from scratch, input 256 x 128, 1.44M parameters.
+  protocol_id: null
+  metric: accuracy
+  value: 93.6
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: CDNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. Trained from scratch, input 256 x 128, 1.8M parameters.
+  protocol_id: null
+  metric: map
+  value: 83.7
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: CDNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. Trained from scratch, input 256 x 128, 1.8M parameters.
+  protocol_id: null
+  metric: accuracy
+  value: 93.7
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: CDNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Input 256 x 128, 1.8M parameters.
+  protocol_id: null
+  metric: map
+  value: 86.0
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: CDNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Input 256 x 128, 1.8M parameters.
+  protocol_id: null
+  metric: accuracy
+  value: 95.1
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: CNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. Trained from scratch, input 256 x 128, 1.44M parameters.
+  protocol_id: null
+  metric: map
+  value: 47.7
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: CNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. Trained from scratch, input 256 x 128, 1.44M parameters.
+  protocol_id: null
+  metric: accuracy
+  value: 73.3
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: CDNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. Trained from scratch, input 256 x 128, 1.8M parameters.
+  protocol_id: null
+  metric: map
+  value: 48.5
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: CDNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. Trained from scratch, input 256 x 128, 1.8M parameters.
+  protocol_id: null
+  metric: accuracy
+  value: 73.7
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: CDNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Input 256 x 128, 1.8M parameters.
+  protocol_id: null
+  metric: map
+  value: 54.7
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: CDNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Input 256 x 128, 1.8M parameters.
+  protocol_id: null
+  metric: accuracy
+  value: 78.9
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. CNet and CDNet are two networks found by the architecture search of the paper, which is run on the training set of Market-1501. Also reported and not recorded: DukeMTMC-reID, ablations and other width and resolution multipliers of CDNet on Market-1501, OSNet with the proposed neck on Market-1501, and classification on CIFAR-100 and ImageNet.'

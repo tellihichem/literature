@@ -1,0 +1,154 @@
+schema: literature/1
+paper:
+  type: method
+  title: Large-Scale Pre-training for Person Re-identification with Noisy Labels
+  authors:
+  - Dengpan Fu
+  - Dongdong Chen
+  - Hao Yang
+  - Jianmin Bao
+  - Lu Yuan
+  - Lei Zhang
+  - Houqiang Li
+  - Fang Wen
+  - Dong Chen
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00251
+  arxiv: '2203.16533'
+method: PNL
+taxonomy:
+  task: person-re-identification
+code: https://github.com/DengpanFu/LUPerson-NL
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: PNL+MGN (R152)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet152 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 92.7
+  source: Table 12
+  checked: false
+- dataset: Market-1501
+  method: PNL+MGN (R152)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet152 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 96.8
+  source: Table 12
+  checked: false
+- dataset: Market-1501
+  method: PNL+MGN (R101)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet101 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 92.5
+  source: Table 12
+  checked: false
+- dataset: Market-1501
+  method: PNL+MGN (R101)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet101 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 96.9
+  source: Table 12
+  checked: false
+- dataset: Market-1501
+  method: PNL+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet50 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 91.9
+  source: Table 8
+  checked: false
+- dataset: Market-1501
+  method: PNL+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet50 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 96.6
+  source: Table 8
+  checked: false
+- dataset: Market-1501
+  method: PNL+BDB
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet50 backbone, BDB as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 88.4
+  source: Table 8
+  checked: false
+- dataset: Market-1501
+  method: PNL+BDB
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet50 backbone, BDB as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 95.4
+  source: Table 8
+  checked: false
+- dataset: MSMT17
+  method: PNL+MGN (R152)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet152 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 71.6
+  source: Table 12
+  checked: false
+- dataset: MSMT17
+  method: PNL+MGN (R152)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet152 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 87.5
+  source: Table 12
+  checked: false
+- dataset: MSMT17
+  method: PNL+MGN (R101)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet101 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 70.8
+  source: Table 12
+  checked: false
+- dataset: MSMT17
+  method: PNL+MGN (R101)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet101 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 87.1
+  source: Table 12
+  checked: false
+- dataset: MSMT17
+  method: PNL+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet50 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 68.0
+  source: Table 8
+  checked: false
+- dataset: MSMT17
+  method: PNL+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet50 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 86.0
+  source: Table 8
+  checked: false
+- dataset: MSMT17
+  method: PNL+BDB
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet50 backbone, BDB as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 53.4
+  source: Table 8
+  checked: false
+- dataset: MSMT17
+  method: PNL+BDB
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson-NL. ResNet50 backbone, BDB as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 79.0
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v2. PNL is a pretraining on the noisy labels of LUPerson-NL, and the rows are existing supervised methods that start from it. The rows with the simpler methods Trip and IDE (Table 2) are left out because of the limit of four variants. Also reported and not recorded: DukeMTMC-reID, CUHK03, training with a part of the identities or images (Tables 3 and 14), unsupervised and domain-adaptive training (Table 4), and the ablations.'

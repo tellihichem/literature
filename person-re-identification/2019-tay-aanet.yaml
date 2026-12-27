@@ -1,0 +1,68 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'AANet: Attribute Attention Network for Person Re-Identifications'
+  authors:
+  - Chiat-Pin Tay
+  - Sharmili Roy
+  - Kim-Hui Yap
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00730
+  arxiv: '1912.09021'
+method: AANet
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: AANet-152
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNet-152 backbone, input 384 x 128, trained with person attribute labels, 40 epochs.
+  protocol_id: null
+  metric: map
+  value: 92.38
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: AANet-152
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNet-152 backbone, input 384 x 128, trained with person attribute labels, 40 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 95.1
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: AANet-152
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet-152 backbone, input 384 x 128, trained with person attribute labels, 40 epochs.
+  protocol_id: null
+  metric: map
+  value: 83.41
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: AANet-152
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet-152 backbone, input 384 x 128, trained with person attribute labels, 40 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 93.93
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: AANet-50
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, trained with person attribute labels, 40 epochs.
+  protocol_id: null
+  metric: map
+  value: 82.45
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: AANet-50
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, trained with person attribute labels, 40 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 93.89
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The training uses person attribute labels in addition to the identity labels. Also reported and not recorded: rank-10, DukeMTMC-reID, the accuracy of the attribute classification and the ablation study of the losses. The paper has no results on MSMT17.'

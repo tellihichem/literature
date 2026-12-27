@@ -1,0 +1,89 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Circle Loss: A Unified Perspective of Pair Similarity Optimization'
+  authors:
+  - Yifan Sun
+  - Changmao Cheng
+  - Yuhan Zhang
+  - Chi Zhang
+  - Liang Zheng
+  - Zhongdao Wang
+  - Yichen Wei
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00643
+  arxiv: '2002.10857'
+  coverage: partial
+method: Circle Loss
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: MGN + CircleLoss
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, part features of MGN joined into one vector.
+  protocol_id: null
+  metric: map
+  value: 87.4
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  method: MGN + CircleLoss
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, part features of MGN joined into one vector.
+  protocol_id: null
+  metric: accuracy
+  value: 96.1
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  method: ResNet50 + CircleLoss
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, global feature.
+  protocol_id: null
+  metric: map
+  value: 84.9
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  method: ResNet50 + CircleLoss
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, global feature.
+  protocol_id: null
+  metric: accuracy
+  value: 94.2
+  source: Table 4
+  checked: false
+- dataset: MSMT17
+  method: MGN + CircleLoss
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, part features of MGN joined into one vector.
+  protocol_id: null
+  metric: map
+  value: 52.1
+  source: Table 4
+  checked: false
+- dataset: MSMT17
+  method: MGN + CircleLoss
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, part features of MGN joined into one vector.
+  protocol_id: null
+  metric: accuracy
+  value: 76.9
+  source: Table 4
+  checked: false
+- dataset: MSMT17
+  method: ResNet50 + CircleLoss
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, global feature.
+  protocol_id: null
+  metric: map
+  value: 50.2
+  source: Table 4
+  checked: false
+- dataset: MSMT17
+  method: ResNet50 + CircleLoss
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, global feature.
+  protocol_id: null
+  metric: accuracy
+  value: 76.3
+  source: Table 4
+  checked: false
+notes: Read arXiv v2. The paper proposes a loss, and only Section 4.3 is about person re-identification; the other parts are about face recognition and fine-grained image retrieval. The rows with AM-Softmax in Table 4 are baselines and are not recorded. The paper does not state the input size, the pretraining or the query setting of these experiments.

@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: Batch DropBlock Network for Person Re-identification and Beyond
+  authors:
+  - Zuozhuo Dai
+  - Mingqiang Chen
+  - Xiaodong Gu
+  - Siyu Zhu
+  - Ping Tan
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00379
+  arxiv: '1811.07130'
+  coverage: partial
+method: BDB
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: BDB
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, 400 epochs.
+  protocol_id: null
+  metric: map
+  value: 84.3
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: BDB
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, 400 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 94.2
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: BDB+Cut
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, 400 epochs, Cutout augmentation.
+  protocol_id: null
+  metric: map
+  value: 86.7
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: BDB+Cut
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, 400 epochs, Cutout augmentation.
+  protocol_id: null
+  metric: accuracy
+  value: 95.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. The part on person re-identification is Section 4.1; Section 4.2 is about image retrieval on CUB200-2011, CARS196, In-Shop Clothes and Stanford online products. Also reported and not recorded: CUHK03 and DukeMTMC-reID, the ablations, and a variant with random erasing on Market-1501 that is only in an ablation table (Table 5). MSMT17 is not used.'

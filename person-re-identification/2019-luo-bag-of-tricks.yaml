@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: Bag of Tricks and A Strong Baseline for Deep Person Re-identification
+  authors:
+  - Hao Luo
+  - Youzhi Gu
+  - Xingyu Liao
+  - Shenqi Lai
+  - Wei Jiang
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+  doi: 10.1109/cvprw.2019.00190
+  arxiv: '1903.07071'
+method: Bag of Tricks
+taxonomy:
+  task: person-re-identification
+code: https://github.com/michuanhaohao/reid-strong-baseline
+weights: https://github.com/michuanhaohao/reid-strong-baseline
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet50 backbone, input 256 x 128, one global feature, 120 epochs.
+  protocol_id: null
+  metric: map
+  value: 85.9
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet50 backbone, input 256 x 128, one global feature, 120 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 94.5
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNet50 backbone, input 256 x 128, one global feature, 120 epochs, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: map
+  value: 94.2
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNet50 backbone, input 256 x 128, one global feature, 120 epochs, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: accuracy
+  value: 95.4
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v3. The paper calls its model a strong baseline; the name used here comes from its title. Also reported and not recorded: DukeMTMC-reID, cross-domain results, and the ablations of the tricks, the batch size and the input size (Tables 1, 2, 5 and 6). For the model with re-ranking the running text gives 94.1 mAP on Market-1501, while Table 4 gives 94.2.'

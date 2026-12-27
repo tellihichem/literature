@@ -1,0 +1,102 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'From Poses to Identity: Training-Free Person Re-Identification via Feature Centralization'
+  authors:
+  - Chao Yuan
+  - Guiwei Zhang
+  - Changxiao Ma
+  - Tianyi Zhang
+  - Guanglin Niu
+  year: 2025
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52734.2025.02273
+  arxiv: '2503.00938'
+method: Pose2ID
+taxonomy:
+  task: person-re-identification
+code: https://github.com/yuanc3/Pose2ID
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: CLIP-ReID (CNN) + Pose2ID
+  protocol_stated: Query setting not stated. No re-ranking. Pretraining not stated. Official CLIP-ReID weights, CNN backbone, features centralized with generated pedestrian images and neighbor features, generator trained on the training sets of Market-1501, MARS, MSMT17 and SYSU-MM01.
+  protocol_id: null
+  metric: map
+  value: 94.9
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: CLIP-ReID (CNN) + Pose2ID
+  protocol_stated: Query setting not stated. No re-ranking. Pretraining not stated. Official CLIP-ReID weights, CNN backbone, features centralized with generated pedestrian images and neighbor features, generator trained on the training sets of Market-1501, MARS, MSMT17 and SYSU-MM01.
+  protocol_id: null
+  metric: accuracy
+  value: 97.3
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: CLIP-ReID (ViT) + Pose2ID
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Official CLIP-ReID weights, ViT backbone, features centralized with generated pedestrian images and neighbor features, generator trained on the training sets of Market-1501, MARS, MSMT17 and SYSU-MM01.
+  protocol_id: null
+  metric: map
+  value: 94.0
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: CLIP-ReID (ViT) + Pose2ID
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Official CLIP-ReID weights, ViT backbone, features centralized with generated pedestrian images and neighbor features, generator trained on the training sets of Market-1501, MARS, MSMT17 and SYSU-MM01.
+  protocol_id: null
+  metric: accuracy
+  value: 96.4
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: TransReID (w/ camid) + Pose2ID
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Official TransReID weights, ViT backbone, with camera IDs, features centralized with generated pedestrian images and neighbor features, generator trained on the training sets of Market-1501, MARS, MSMT17 and SYSU-MM01.
+  protocol_id: null
+  metric: map
+  value: 93.01
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: TransReID (w/ camid) + Pose2ID
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Official TransReID weights, ViT backbone, with camera IDs, features centralized with generated pedestrian images and neighbor features, generator trained on the training sets of Market-1501, MARS, MSMT17 and SYSU-MM01.
+  protocol_id: null
+  metric: accuracy
+  value: 95.52
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: TransReID (w/o camid) + Pose2ID
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. Official TransReID weights, ViT backbone, without camera IDs, features centralized with generated pedestrian images and neighbor features, generator trained on the training sets of Market-1501, MARS, MSMT17 and SYSU-MM01.
+  protocol_id: null
+  metric: map
+  value: 90.39
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: TransReID (w/o camid) + Pose2ID
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. Official TransReID weights, ViT backbone, without camera IDs, features centralized with generated pedestrian images and neighbor features, generator trained on the training sets of Market-1501, MARS, MSMT17 and SYSU-MM01.
+  protocol_id: null
+  metric: accuracy
+  value: 94.74
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: TransReID + Pose2ID
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Official TransReID weights, ViT backbone, features centralized with generated pedestrian images and neighbor features, generator trained on the training sets of Market-1501, MARS, MSMT17 and SYSU-MM01.
+  protocol_id: null
+  metric: map
+  value: 74.06
+  source: Table 8
+  checked: false
+- dataset: MSMT17
+  method: TransReID + Pose2ID
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Official TransReID weights, ViT backbone, features centralized with generated pedestrian images and neighbor features, generator trained on the training sets of Market-1501, MARS, MSMT17 and SYSU-MM01.
+  protocol_id: null
+  metric: accuracy
+  value: 86.55
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v2. The method is applied at test time to the features of released re-identification models, without more training of these models; the values are the rows with the method. Also reported and not recorded: a row of TransReID without camera IDs with the method and k-reciprocal re-ranking on Market-1501 (Table 7), ablations and a ViT without re-identification training on Market-1501, and the datasets Occluded-ReID and SYSU-MM01. Section 4.1 says that the tests use no camera IDs, while Table 1 also has a TransReID row with camera IDs.'

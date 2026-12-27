@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: Dual Attention Matching Network for Context-Aware Feature Sequence based Person Re-Identification
+  authors:
+  - Jianlou Si
+  - Honggang Zhang
+  - Chun-Guang Li
+  - Jason Kuen
+  - Xiangfei Kong
+  - Alex C. Kot
+  - Gang Wang
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00562
+  arxiv: '1803.09937'
+method: DuATM
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. DenseNet-121 backbone, input 256 x 128, data augmentation also used at evaluation.
+  protocol_id: null
+  metric: map
+  value: 76.62
+  source: Table 5
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. DenseNet-121 backbone, input 256 x 128, data augmentation also used at evaluation.
+  protocol_id: null
+  metric: accuracy
+  value: 91.42
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: DukeMTMC-reID, the video dataset MARS, the rank-5 and rank-20 accuracies, and the ablation rows, among them the model without data augmentation at evaluation. The running text gives a rank-1 accuracy of 91.24 on Market-1501, while Tables 1, 3, 4 and 5 print 91.42; the value of the tables is recorded.'

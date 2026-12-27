@@ -1,0 +1,151 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PASS: Part-Aware Self-Supervised Pre-Training for Person Re-Identification'
+  authors:
+  - Kuan Zhu
+  - Haiyun Guo
+  - Tianyi Yan
+  - Yousong Zhu
+  - Jinqiao Wang
+  - Ming Tang
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-19781-9_12
+  arxiv: '2203.03931'
+method: PASS
+taxonomy:
+  task: person-re-identification
+code: https://github.com/CASIA-IVA-Lab/PASS-reID
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: PASS (ViT-B↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-B backbone, input printed as ↑384, without overlapping patches or side information.
+  protocol_id: null
+  metric: map
+  value: 93.3
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: PASS (ViT-B↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-B backbone, input printed as ↑384, without overlapping patches or side information.
+  protocol_id: null
+  metric: accuracy
+  value: 96.9
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PASS (ViT-B↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-B backbone, input printed as ↑384, without overlapping patches or side information.
+  protocol_id: null
+  metric: map
+  value: 74.3
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PASS (ViT-B↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-B backbone, input printed as ↑384, without overlapping patches or side information.
+  protocol_id: null
+  metric: accuracy
+  value: 89.7
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: PASS (ViT-B)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-B backbone, input 256 x 128, without overlapping patches or side information.
+  protocol_id: null
+  metric: map
+  value: 93.0
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: PASS (ViT-B)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-B backbone, input 256 x 128, without overlapping patches or side information.
+  protocol_id: null
+  metric: accuracy
+  value: 96.8
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PASS (ViT-B)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-B backbone, input 256 x 128, without overlapping patches or side information.
+  protocol_id: null
+  metric: map
+  value: 71.8
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PASS (ViT-B)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-B backbone, input 256 x 128, without overlapping patches or side information.
+  protocol_id: null
+  metric: accuracy
+  value: 88.2
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: PASS (ViT-S↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-S backbone, input printed as ↑384, without overlapping patches or side information.
+  protocol_id: null
+  metric: map
+  value: 92.6
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: PASS (ViT-S↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-S backbone, input printed as ↑384, without overlapping patches or side information.
+  protocol_id: null
+  metric: accuracy
+  value: 96.8
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PASS (ViT-S↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-S backbone, input printed as ↑384, without overlapping patches or side information.
+  protocol_id: null
+  metric: map
+  value: 71.7
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PASS (ViT-S↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-S backbone, input printed as ↑384, without overlapping patches or side information.
+  protocol_id: null
+  metric: accuracy
+  value: 87.9
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: PASS (ViT-S)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-S backbone, input 256 x 128, without overlapping patches or side information.
+  protocol_id: null
+  metric: map
+  value: 92.2
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: PASS (ViT-S)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-S backbone, input 256 x 128, without overlapping patches or side information.
+  protocol_id: null
+  metric: accuracy
+  value: 96.3
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PASS (ViT-S)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-S backbone, input 256 x 128, without overlapping patches or side information.
+  protocol_id: null
+  metric: map
+  value: 69.1
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PASS (ViT-S)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT-S backbone, input 256 x 128, without overlapping patches or side information.
+  protocol_id: null
+  metric: accuracy
+  value: 86.5
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. The pretraining is self-supervised on LUPerson, and the values are for supervised fine-tuning. Also reported and not recorded: the results with unsupervised domain adaptation and with unsupervised learning, and the ablation studies on the number of local areas and on the fusion of the features. The introduction calls the Market-1501 values of ViT-S rank-1, while Table 1 and the abstract give them as mAP.'

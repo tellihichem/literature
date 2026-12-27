@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: Attention-Aware Compositional Network for Person Re-identification
+  authors:
+  - Jing Xu
+  - Rui Zhao
+  - Feng Zhu
+  - Huaming Wang
+  - Wanli Ouyang
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00226
+  arxiv: '1805.03344'
+method: AACN
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: AACN+R.E.
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. GoogleNet backbone, input 448 x 192, human pose used for part attention.
+  protocol_id: null
+  metric: map
+  value: 82.96
+  source: Table 5
+  checked: false
+- dataset: Market-1501
+  method: AACN+R.E.
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. GoogleNet backbone, input 448 x 192, human pose used for part attention.
+  protocol_id: null
+  metric: accuracy
+  value: 88.69
+  source: Table 5
+  checked: false
+- dataset: Market-1501
+  method: AACN
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. GoogleNet backbone, input 448 x 192, human pose used for part attention.
+  protocol_id: null
+  metric: map
+  value: 66.87
+  source: Table 5
+  checked: false
+- dataset: Market-1501
+  method: AACN
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. GoogleNet backbone, input 448 x 192, human pose used for part attention.
+  protocol_id: null
+  metric: accuracy
+  value: 85.9
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: multi-query results on Market-1501, rank-1 values with the base network of Spindle, and results on CUHK03, CUHK03-NP, CUHK01, DukeMTMC-reID and SenseReID. Table 13 gives a rank-1 accuracy of 88.69 for the full model without naming re-ranking, while Table 5 gives this value for the row with re-ranking and Tables 5 and 9 give 85.90 for the model without it.'

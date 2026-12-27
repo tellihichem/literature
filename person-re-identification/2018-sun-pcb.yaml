@@ -1,0 +1,70 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Beyond Part Models: Person Retrieval with Refined Part Pooling (and a Strong Convolutional Baseline)'
+  authors:
+  - Yifan Sun
+  - Liang Zheng
+  - Yi Yang
+  - Qi Tian
+  - Shengjin Wang
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01225-0_30
+  arxiv: '1711.09349'
+method: PCB
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: PCB+RPP
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet50 backbone, input 384 x 128, 6 part features with refined part pooling.
+  protocol_id: null
+  metric: map
+  value: 81.6
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PCB+RPP
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet50 backbone, input 384 x 128, 6 part features with refined part pooling.
+  protocol_id: null
+  metric: accuracy
+  value: 93.8
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PCB
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet50 backbone, input 384 x 128, 6 part features, uniform partition.
+  protocol_id: null
+  metric: map
+  value: 77.4
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PCB
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet50 backbone, input 384 x 128, 6 part features, uniform partition.
+  protocol_id: null
+  metric: accuracy
+  value: 92.3
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PCB+RPP
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. ResNet50 backbone, input 384 x 128, 6 part features with refined part pooling, k-reciprocal encoding.
+  protocol_id: null
+  metric: map
+  value: 91.9
+  source: Section 5.3
+  checked: false
+- dataset: Market-1501
+  method: PCB+RPP
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. ResNet50 backbone, input 384 x 128, 6 part features with refined part pooling, k-reciprocal encoding.
+  protocol_id: null
+  metric: accuracy
+  value: 95.1
+  source: Section 5.3
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: rank-5 and rank-10, DukeMTMC-reID and CUHK03, the 1536-dimensional features of both models (Table 1), and the IDE baseline and variants. The values with re-ranking are printed only in the running text of Section 5.3.'

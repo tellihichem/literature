@@ -1,0 +1,49 @@
+schema: literature/1
+paper:
+  type: method
+  title: Learning Disentangled Representation Implicitly via Transformer for Occluded Person Re-Identification
+  authors:
+  - Mengxi Jia
+  - Xinhua Cheng
+  - Shijian Lu
+  - Jian Zhang
+  year: 2023
+  venue: IEEE Transactions on Multimedia
+  doi: 10.1109/tmm.2022.3141267
+  arxiv: '2107.02380'
+method: DRL-Net
+taxonomy:
+  task: person-re-identification
+code: https://github.com/Anonymous-release-code/DRL-Net
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone with transformer layers, input 256 x 128.
+  protocol_id: null
+  metric: map
+  value: 86.9
+  source: Table III
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone with transformer layers, input 256 x 128.
+  protocol_id: null
+  metric: accuracy
+  value: 94.7
+  source: Table III
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone with transformer layers, input 256 x 128.
+  protocol_id: null
+  metric: map
+  value: 55.3
+  source: Table IV
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone with transformer layers, input 256 x 128.
+  protocol_id: null
+  metric: accuracy
+  value: 78.4
+  source: Table IV
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: Occluded-DukeMTMC, which is the main dataset of the paper, DukeMTMC-reID, the ablations, and rank-5 and rank-10. The version of MSMT17 is not named.'

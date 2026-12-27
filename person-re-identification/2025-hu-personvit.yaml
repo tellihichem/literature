@@ -1,0 +1,116 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PersonViT: Large-scale Self-supervised Vision Transformer for Person Re-Identification'
+  authors:
+  - Bin Hu
+  - Xinggang Wang
+  - Wenyu Liu
+  year: 2025
+  venue: Machine Vision and Applications
+  doi: 10.1007/s00138-025-01659-y
+  arxiv: '2408.05398'
+method: PersonViT
+taxonomy:
+  task: person-re-identification
+code: https://github.com/hustvl/PersonViT
+weights: https://github.com/hustvl/PersonViT
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: PersonViT (ViT-B/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with large batches, ViT-B/16 backbone.
+  protocol_id: null
+  metric: map
+  value: 95.0
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PersonViT (ViT-B/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with large batches, ViT-B/16 backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 97.6
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PersonViT (ViT-S/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with large batches, ViT-S/16 backbone.
+  protocol_id: null
+  metric: map
+  value: 92.9
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PersonViT (ViT-S/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with large batches, ViT-S/16 backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 96.8
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PersonViT* (ViT-S/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with small batches, ViT-S/16 backbone.
+  protocol_id: null
+  metric: map
+  value: 92.1
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PersonViT* (ViT-S/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with small batches, ViT-S/16 backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 96.4
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: PersonViT (ViT-B/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with large batches, ViT-B/16 backbone.
+  protocol_id: null
+  metric: map
+  value: 80.8
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: PersonViT (ViT-B/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with large batches, ViT-B/16 backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 92.0
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: PersonViT (ViT-S/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with large batches, ViT-S/16 backbone.
+  protocol_id: null
+  metric: map
+  value: 74.3
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: PersonViT (ViT-S/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with large batches, ViT-S/16 backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 89.2
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: PersonViT* (ViT-S/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with small batches, ViT-S/16 backbone.
+  protocol_id: null
+  metric: map
+  value: 70.9
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: PersonViT* (ViT-S/16)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. Self-supervised pretraining with small batches, ViT-S/16 backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The star marks the model that was pretrained with a small batch size on four GPUs; the other two rows use large-batch pretraining. The input size of 256 x 128 is given for the pretraining only. Also reported and not recorded: DukeMTMC-reID, Occluded-Duke, and the ablations on the crops, the loss and the amount of pretraining data (Tables 3 to 5).'

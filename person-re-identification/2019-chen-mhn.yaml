@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: Mixed High-Order Attention Network for Person Re-Identification
+  authors:
+  - Binghui Chen
+  - Weihong Deng
+  - Jiani Hu
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00046
+  arxiv: '1908.05819'
+method: MHN
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: MHN-6 (IDE)
+  protocol_stated: Single query. No re-ranking. Pretraining not stated. ResNet50-based IDE architecture, input 288 x 144, 70 epochs, random erasing.
+  protocol_id: null
+  metric: map
+  value: 83.6
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: MHN-6 (IDE)
+  protocol_stated: Single query. No re-ranking. Pretraining not stated. ResNet50-based IDE architecture, input 288 x 144, 70 epochs, random erasing.
+  protocol_id: null
+  metric: accuracy
+  value: 93.6
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: MHN-6 (PCB)
+  protocol_stated: Single query. No re-ranking. Pretraining not stated. PCB architecture, input 336 x 168, 70 epochs, random erasing.
+  protocol_id: null
+  metric: map
+  value: 85.0
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: MHN-6 (PCB)
+  protocol_stated: Single query. No re-ranking. Pretraining not stated. PCB architecture, input 336 x 168, 70 epochs, random erasing.
+  protocol_id: null
+  metric: accuracy
+  value: 95.1
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: rank-5 and rank-10, DukeMTMC-reID and CUHK03-NP, the ablations with two and four attention modules, and the baselines IDE and PCB that the authors ran again. MSMT17 is not used. The paper names a personal web page for the code, not a repository.'

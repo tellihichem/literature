@@ -1,0 +1,71 @@
+schema: literature/1
+paper:
+  type: method
+  title: Spatial-Temporal Person Re-identification
+  authors:
+  - Guangcong Wang
+  - Jianhuang Lai
+  - Peigen Huang
+  - Xiaohua Xie
+  year: 2019
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v33i01.33018933
+  arxiv: '1812.03282'
+method: st-ReID
+taxonomy:
+  task: person-re-identification
+code: https://github.com/Wanggcong/Spatial-Temporal-Re-identification
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: st-ReID
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. PCB visual stream without refined part pooling, input 384 x 192, with camera labels and time stamps (spatial-temporal stream).
+  protocol_id: null
+  metric: map
+  value: 86.7
+  source: Table 1
+  checked: false
+  notes: The running text gives an mAP of 87.6 for this row; the table is recorded.
+- dataset: Market-1501
+  method: st-ReID
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. PCB visual stream without refined part pooling, input 384 x 192, with camera labels and time stamps (spatial-temporal stream).
+  protocol_id: null
+  metric: accuracy
+  value: 97.2
+  source: Table 1
+  checked: false
+  notes: The running text gives an mAP of 87.6 for this row; the table is recorded.
+- dataset: Market-1501
+  method: st-ReID+RE
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. PCB visual stream without refined part pooling, input 384 x 192, with camera labels and time stamps (spatial-temporal stream), random erasing.
+  protocol_id: null
+  metric: map
+  value: 87.6
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: st-ReID+RE
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. PCB visual stream without refined part pooling, input 384 x 192, with camera labels and time stamps (spatial-temporal stream), random erasing.
+  protocol_id: null
+  metric: accuracy
+  value: 98.1
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: st-ReID+RE+re-rank
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. PCB visual stream without refined part pooling, input 384 x 192, with camera labels and time stamps (spatial-temporal stream), random erasing.
+  protocol_id: null
+  metric: map
+  value: 95.5
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: st-ReID+RE+re-rank
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. PCB visual stream without refined part pooling, input 384 x 192, with camera labels and time stamps (spatial-temporal stream), random erasing.
+  protocol_id: null
+  metric: accuracy
+  value: 98.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: rank-5 and rank-10, and DukeMTMC-reID with its ablations and other visual backbones. MSMT17 is not used. The running text gives an mAP of 87.6 on Market-1501 for st-ReID without random erasing, while Table 1 prints 86.7 for it and 87.6 for the row with random erasing.'

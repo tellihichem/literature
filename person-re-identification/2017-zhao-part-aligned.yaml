@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: Deeply-Learned Part-Aligned Representations for Person Re-Identification
+  authors:
+  - Liming Zhao
+  - Xi Li
+  - Jingdong Wang
+  - Yueting Zhuang
+  year: 2017
+  venue: IEEE International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2017.349
+  arxiv: '1707.07256'
+method: Part-Aligned Representation
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. GoogLeNet backbone, input 160 x 80, 8 learnt parts, triplet loss.
+  protocol_id: null
+  metric: map
+  value: 63.4
+  source: Table 7
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. GoogLeNet backbone, input 160 x 80, 8 learnt parts, triplet loss.
+  protocol_id: null
+  metric: accuracy
+  value: 81.0
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v1. The paper gives its method no short name, the tables say Our Method; the name here is the title of Section 3.1. Also reported and not recorded: CUHK03, CUHK01 and VIPeR, a version with 6 parts, a version on AlexNet in the comparison of attention models (Table 6), and the baselines without parts.'

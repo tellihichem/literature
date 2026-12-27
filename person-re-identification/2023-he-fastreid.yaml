@@ -1,0 +1,152 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'FastReID: A Pytorch Toolbox for General Instance Re-identification'
+  authors:
+  - Lingxiao He
+  - Xingyu Liao
+  - Wu Liu
+  - Xinchen Liu
+  - Peng Cheng
+  - Tao Mei
+  year: 2023
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3581783.3613460
+  arxiv: '2006.02631'
+  coverage: partial
+method: FastReID
+taxonomy:
+  task: person-re-identification
+code: https://github.com/JDAI-CV/fast-reid
+weights: https://github.com/JDAI-CV/fast-reid
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: FastReID (ResNet101-ibn) + Rerank
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNet101-ibn backbone with a non-local module.
+  protocol_id: null
+  metric: map
+  value: 95.3
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FastReID (ResNet101-ibn) + Rerank
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNet101-ibn backbone with a non-local module.
+  protocol_id: null
+  metric: accuracy
+  value: 96.8
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FastReID (ResNet101-ibn) + QE
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNet101-ibn backbone with a non-local module, query expansion, which the paper names as a re-rank method.
+  protocol_id: null
+  metric: map
+  value: 94.4
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FastReID (ResNet101-ibn) + QE
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNet101-ibn backbone with a non-local module, query expansion, which the paper names as a re-rank method.
+  protocol_id: null
+  metric: accuracy
+  value: 96.5
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FastReID (ResNet101-ibn)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet101-ibn backbone with a non-local module.
+  protocol_id: null
+  metric: map
+  value: 90.3
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FastReID (ResNet101-ibn)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet101-ibn backbone with a non-local module.
+  protocol_id: null
+  metric: accuracy
+  value: 96.3
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FastReID-MGN (ResNet50-ibn)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet50-ibn backbone, MGN.
+  protocol_id: null
+  metric: map
+  value: 89.7
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FastReID-MGN (ResNet50-ibn)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet50-ibn backbone, MGN.
+  protocol_id: null
+  metric: accuracy
+  value: 95.7
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FastReID (ResNet101-ibn) + QE
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNet101-ibn backbone with a non-local module, query expansion, which the paper names as a re-rank method.
+  protocol_id: null
+  metric: map
+  value: 76.9
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FastReID (ResNet101-ibn) + QE
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNet101-ibn backbone with a non-local module, query expansion, which the paper names as a re-rank method.
+  protocol_id: null
+  metric: accuracy
+  value: 87.9
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FastReID-MGN (ResNet50-ibn)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet50-ibn backbone, MGN.
+  protocol_id: null
+  metric: map
+  value: 65.4
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FastReID-MGN (ResNet50-ibn)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet50-ibn backbone, MGN.
+  protocol_id: null
+  metric: accuracy
+  value: 85.1
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FastReID (ResNet101-ibn)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet101-ibn backbone with a non-local module.
+  protocol_id: null
+  metric: map
+  value: 63.3
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FastReID (ResNet101-ibn)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet101-ibn backbone with a non-local module.
+  protocol_id: null
+  metric: accuracy
+  value: 85.1
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FastReID (ResNet50-ibn)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet50-ibn backbone.
+  protocol_id: null
+  metric: map
+  value: 61.2
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FastReID (ResNet50-ibn)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet50-ibn backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 84.0
+  source: Table 1
+  checked: false
+notes: Read arXiv v4. The paper describes a toolbox, and only Section 7.1 is about supervised person re-identification; the other parts are about cross-domain, partial and vehicle re-identification. Further backbones in Table 1 (ResNet50, ResNeSt, and ResNet50-ibn on Market1501) are left out because of the limit of four variants. The table does not say if the row with re-ranking also uses query expansion, and it has no value with re-ranking for MSMT17. DukeMTMC-reID and the cross-domain results (Table 3) are also reported and not recorded.

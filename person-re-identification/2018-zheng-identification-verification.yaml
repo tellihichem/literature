@@ -1,0 +1,68 @@
+schema: literature/1
+paper:
+  type: method
+  title: A Discriminatively Learned CNN Embedding for Person Re-identification
+  authors:
+  - Zhedong Zheng
+  - Liang Zheng
+  - Yi Yang
+  year: 2018
+  venue: ACM Transactions on Multimedia Computing, Communications, and Applications
+  doi: 10.1145/3159171
+  arxiv: '1611.05666'
+method: Identification-verification model
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: ResNet-50 (I+V)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, training crop 224 x 224, 75 epochs.
+  protocol_id: null
+  metric: map
+  value: 59.87
+  source: Table III
+  checked: false
+- dataset: Market-1501
+  method: ResNet-50 (I+V)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, training crop 224 x 224, 75 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 79.51
+  source: Table III
+  checked: false
+- dataset: Market-1501
+  method: VGG16 (I+V)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. VGG16 backbone, training crop 224 x 224, 65 epochs.
+  protocol_id: null
+  metric: map
+  value: 47.45
+  source: Table III
+  checked: false
+- dataset: Market-1501
+  method: VGG16 (I+V)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. VGG16 backbone, training crop 224 x 224, 65 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 70.16
+  source: Table III
+  checked: false
+- dataset: Market-1501
+  method: CaffeNet (I+V)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. CaffeNet backbone, input 227 x 227, 155 epochs.
+  protocol_id: null
+  metric: map
+  value: 39.61
+  source: Table III
+  checked: false
+- dataset: Market-1501
+  method: CaffeNet (I+V)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. CaffeNet backbone, input 227 x 227, 155 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 62.14
+  source: Table III
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: multi-query results on Market-1501, results with up to 500k distractor images in the gallery, the model with a contrastive loss, and results on CUHK03 and on Oxford5k image retrieval. The paper gives its model no short name: the comparison table writes Ours with the backbone, and Table II writes the backbone with (I+V) for the same values.'

@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: Improving Person Re-identification by Attribute and Identity Learning
+  authors:
+  - Yutian Lin
+  - Liang Zheng
+  - Zhedong Zheng
+  - Yu Wu
+  - Zhilan Hu
+  - Chenggang Yan
+  - Yi Yang
+  year: 2019
+  venue: Pattern Recognition
+  doi: 10.1016/j.patcog.2019.06.006
+  arxiv: '1703.07220'
+method: APR
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: APR (ResNet-50)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, trained with identity labels and 27 attribute labels.
+  protocol_id: null
+  metric: map
+  value: 66.89
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: APR (ResNet-50)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, trained with identity labels and 27 attribute labels.
+  protocol_id: null
+  metric: accuracy
+  value: 87.04
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: APR (CaffeNet)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. CaffeNet backbone, trained with identity labels and 27 attribute labels.
+  protocol_id: null
+  metric: map
+  value: 32.85
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: APR (CaffeNet)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. CaffeNet backbone, trained with identity labels and 27 attribute labels.
+  protocol_id: null
+  metric: accuracy
+  value: 59.32
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: DukeMTMC-reID, PETA, attribute recognition, the baselines, the rows without the attribute loss or without the re-weighting module, a plot with 500k distractors, and a faster search that filters the gallery by attributes. For the faster search the abstract gives a drop of 2.92 points at ten times the speed, the conclusion a drop of 1.26 points at more than three times the speed.'

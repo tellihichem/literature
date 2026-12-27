@@ -1,0 +1,34 @@
+schema: literature/1
+paper:
+  type: method
+  title: When Large Vision-Language Models Meet Person Re-Identification
+  authors:
+  - Qizao Wang
+  - Bin Li
+  - Xiangyang Xue
+  year: 2026
+  venue: ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  doi: 10.1109/icassp55912.2026.11460593
+  arxiv: '2411.18111'
+method: LVLM-ReID
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Qwen2-VL-2B with a frozen LLM, input 280 x 140, camera embeddings, 60 epochs, pretrained backbone, data not named.
+  protocol_id: null
+  metric: map
+  value: 89.2
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Qwen2-VL-2B with a frozen LLM, input 280 x 140, camera embeddings, 60 epochs, pretrained backbone, data not named.
+  protocol_id: null
+  metric: accuracy
+  value: 95.6
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. The method uses the vision-language model Qwen2-VL-2B, and the paper does not name its pretraining data. Also reported and not recorded: DukeMTMC-reID, CUHK03, Occluded-Duke, the baseline and the ablation studies. The paper has no results on MSMT17.'

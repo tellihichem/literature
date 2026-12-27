@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: Counterfactual Attention Learning for Fine-Grained Visual Categorization and Re-identification
+  authors:
+  - Yongming Rao
+  - Guangyi Chen
+  - Jiwen Lu
+  - Jie Zhou
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.00106
+  arxiv: '2108.08728'
+  coverage: partial
+method: CAL
+taxonomy:
+  task: person-re-identification
+code: https://github.com/raoyongming/CAL
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: Baseline† + CAL
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. Modified backbone with 4 channel attention blocks as in SCAL, input 384 x 192.
+  protocol_id: null
+  metric: map
+  value: 89.5
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: Baseline† + CAL
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. Modified backbone with 4 channel attention blocks as in SCAL, input 384 x 192.
+  protocol_id: null
+  metric: accuracy
+  value: 95.5
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: Baseline + CAL
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, input 384 x 192.
+  protocol_id: null
+  metric: map
+  value: 87.0
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: Baseline + CAL
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, input 384 x 192.
+  protocol_id: null
+  metric: accuracy
+  value: 94.5
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: Baseline† + CAL
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Modified backbone with 4 channel attention blocks as in SCAL, input 384 x 192.
+  protocol_id: null
+  metric: map
+  value: 64.0
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: Baseline† + CAL
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Modified backbone with 4 channel attention blocks as in SCAL, input 384 x 192.
+  protocol_id: null
+  metric: accuracy
+  value: 84.2
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: Baseline + CAL
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, input 384 x 192.
+  protocol_id: null
+  metric: map
+  value: 56.2
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: Baseline + CAL
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, input 384 x 192.
+  protocol_id: null
+  metric: accuracy
+  value: 79.5
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Only Section 4.2 is about person re-identification; the other parts are about fine-grained image categorization and vehicle re-identification. The paper names the single-query setting for Market1501 and DukeMTMC-reID, and refers to other papers for the test setting of MSMT17. Also reported and not recorded: rank-5, DukeMTMC-reID, the vehicle datasets VeRi-776 and VehicleID, and the baselines without CAL.'

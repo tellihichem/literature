@@ -1,0 +1,70 @@
+schema: literature/1
+paper:
+  type: method
+  title: Human Semantic Parsing for Person Re-identification
+  authors:
+  - Mahdi M. Kalayeh
+  - Emrah Basaran
+  - Muhittin Gokmen
+  - Mustafa E. Kamasak
+  - Mubarak Shah
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00117
+  arxiv: '1804.00216'
+method: SPReID
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: SPReID combined-ft*
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. Inception-V3 backbone, first trained on 10 re-identification datasets together (Market-1501 included) with input 512 x 170, then fine-tuned at a higher resolution, features combined with a fine-tuned ResNet-152 baseline.
+  protocol_id: null
+  metric: map
+  value: 90.96
+  source: Table 6
+  checked: false
+- dataset: Market-1501
+  method: SPReID combined-ft*
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. Inception-V3 backbone, first trained on 10 re-identification datasets together (Market-1501 included) with input 512 x 170, then fine-tuned at a higher resolution, features combined with a fine-tuned ResNet-152 baseline.
+  protocol_id: null
+  metric: accuracy
+  value: 94.63
+  source: Table 6
+  checked: false
+- dataset: Market-1501
+  method: SPReID combined-ft*
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. Inception-V3 backbone, first trained on 10 re-identification datasets together (Market-1501 included) with input 512 x 170, then fine-tuned at a higher resolution, features combined with a fine-tuned ResNet-152 baseline.
+  protocol_id: null
+  metric: map
+  value: 83.36
+  source: Table 6
+  checked: false
+- dataset: Market-1501
+  method: SPReID combined-ft*
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. Inception-V3 backbone, first trained on 10 re-identification datasets together (Market-1501 included) with input 512 x 170, then fine-tuned at a higher resolution, features combined with a fine-tuned ResNet-152 baseline.
+  protocol_id: null
+  metric: accuracy
+  value: 93.68
+  source: Table 6
+  checked: false
+- dataset: Market-1501
+  method: SPReID combined-ft
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. Inception-V3 backbone, first trained on 10 re-identification datasets together (Market-1501 included) with input 512 x 170, then fine-tuned at a higher resolution.
+  protocol_id: null
+  metric: map
+  value: 81.34
+  source: Table 6
+  checked: false
+- dataset: Market-1501
+  method: SPReID combined-ft
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. Inception-V3 backbone, first trained on 10 re-identification datasets together (Market-1501 included) with input 512 x 170, then fine-tuned at a higher resolution.
+  protocol_id: null
+  metric: accuracy
+  value: 92.54
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the baselines without semantic parsing (Inception-V3, ResNet-50, ResNet-152), the SPReID versions of the ablation tables on Market-1501, and results on CUHK03 and DukeMTMC-reID. The star marks a combination of the features with those of the fine-tuned ResNet-152 baseline, and the re-ranking row belongs to this combination.'

@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PartFormer: Awakening Latent Diverse Representation from Vision Transformer for Object Re-Identification'
+  authors:
+  - Lei Tan
+  - Pingyang Dai
+  - Jie Chen
+  - Liujuan Cao
+  - Yongjian Wu
+  - Rongrong Ji
+  year: 2024
+  venue: null
+  doi: null
+  arxiv: '2408.16684'
+  coverage: partial
+method: PartFormer
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: PartFormer*
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, input 256 x 128, with sliding window, side information embedding.
+  protocol_id: null
+  metric: map
+  value: 90.7
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: PartFormer*
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, input 256 x 128, with sliding window, side information embedding.
+  protocol_id: null
+  metric: accuracy
+  value: 96.1
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: PartFormer
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, input 256 x 128, without sliding window, side information embedding.
+  protocol_id: null
+  metric: map
+  value: 89.7
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: PartFormer
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, input 256 x 128, without sliding window, side information embedding.
+  protocol_id: null
+  metric: accuracy
+  value: 95.6
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PartFormer*
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, input 256 x 128, with sliding window, side information embedding.
+  protocol_id: null
+  metric: map
+  value: 71.3
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PartFormer*
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, input 256 x 128, with sliding window, side information embedding.
+  protocol_id: null
+  metric: accuracy
+  value: 87.1
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PartFormer
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, input 256 x 128, without sliding window, side information embedding.
+  protocol_id: null
+  metric: map
+  value: 68.3
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: PartFormer
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, input 256 x 128, without sliding window, side information embedding.
+  protocol_id: null
+  metric: accuracy
+  value: 85.2
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. The paper is on person and vehicle re-identification, and only the person part is recorded. The star marks the backbone with a sliding window. The text gives the margins over TransReID and PFD on MSMT17 with rank-1 and mAP exchanged against Table 1; the table is recorded. Also reported and not recorded: DukeMTMC-reID, Occluded-Duke, the vehicle datasets VeRi-776 and VehicleID, and ablations on MSMT17.'

@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Perceive Where to Focus: Learning Visibility-aware Part-level Features for Partial Person Re-identification'
+  authors:
+  - Yifan Sun
+  - Qin Xu
+  - Yali Li
+  - Chi Zhang
+  - Yikang Li
+  - Shengjin Wang
+  - Jian Sun
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00048
+  arxiv: '1904.00537'
+method: VPM
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet-50 layers, 6 x 1 regions, whole query images (crop ratio 1.0), trained with random crops of the training images.
+  protocol_id: null
+  metric: map
+  value: 80.8
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. ResNet-50 layers, 6 x 1 regions, whole query images (crop ratio 1.0), trained with random crops of the training images.
+  protocol_id: null
+  metric: accuracy
+  value: 93.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. The paper is about partial re-identification; only the row with crop ratio 1.0, which the paper calls the holistic scenario, is recorded. Also reported and not recorded: Market-1501 with cropped queries (ratio 0.5 to 0.9), DukeMTMC-reID, Partial-REID and Partial-iLIDS, the baseline, PCB with an added triplet loss as run by the authors, and the ablation rows of Table 3. The words on pre-training in the paper mean a first stage with only the cross-entropy loss, and no outside data are named.'

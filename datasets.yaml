@@ -326,6 +326,10 @@ datasets:
     note: LAMP-HQ, near-infrared against visible faces; rank-1 accuracy and verification rate; the split in protocol_stated; no card in the catalog yet
   - name: CUFSF
     note: CUHK Face Sketch FERET, sketches against photos; rank-1 accuracy; the split in protocol_stated; no card in the catalog yet
+  - name: Market-1501
+    note: Market-1501, person re-identification; mean average precision and rank-1 accuracy; the query setting and re-ranking in protocol_stated; no card in the catalog yet
+  - name: MSMT17
+    note: MSMT17, person re-identification; mean average precision and rank-1 accuracy; the version, when the paper names it, and re-ranking in protocol_stated; no card in the catalog yet
   - name: SCUT-FBP5500
     note: SCUT-FBP5500, 5,500 face images with beauty scores from 1 to 5; Pearson correlation, mean absolute error and root mean squared error of the score; the split in protocol_stated; no card in the catalog yet
   - name: SCUT-FBP

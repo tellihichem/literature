@@ -71,6 +71,10 @@
     "query": "cat:cs.CV AND (ti:\"face recognition\" OR ti:\"face verification\" OR abs:\"IJB-C\")",
     "words": ["face recogni", "face verif", "ijb-c"]
   },
+  "person-re-identification": {
+    "query": "cat:cs.CV AND (ti:\"person re-identification\" OR ti:\"person ReID\" OR ti:\"re-identification\") AND (abs:\"Market-1501\" OR abs:Market1501 OR abs:MSMT17)",
+    "words": ["re-identification", "reid", "re-id"]
+  },
   "facial-expression-recognition": {
     "query": "cat:cs.CV AND (ti:\"facial expression recognition\" OR ti:\"facial emotion recognition\" OR abs:\"RAF-DB\" OR abs:AffectNet)",
     "words": ["expression recogni", "emotion recogni", "raf-db", "affectnet"]

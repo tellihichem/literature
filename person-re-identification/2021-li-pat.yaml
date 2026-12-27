@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Diverse Part Discovery: Occluded Person Re-identification with Part-Aware Transformer'
+  authors:
+  - Yulin Li
+  - Jianfeng He
+  - Tianzhu Zhang
+  - Xiang Liu
+  - Yongdong Zhang
+  - Feng Wu
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00292
+  arxiv: '2106.04095'
+method: PAT
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, input 256 x 128, 6 part prototypes, 120 epochs.
+  protocol_id: null
+  metric: map
+  value: 88.0
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, input 256 x 128, 6 part prototypes, 120 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 95.4
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. The paper is about occluded re-identification and reports Market-1501 as a holistic dataset. Also reported and not recorded: Occluded-Duke, Occluded-REID, Partial-REID, Partial-iLIDS and DukeMTMC-reID, and a plot on the number of part prototypes on Market-1501. MSMT17 is not used.'

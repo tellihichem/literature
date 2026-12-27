@@ -1,0 +1,87 @@
+schema: literature/1
+paper:
+  type: method
+  title: Random Erasing Data Augmentation
+  authors:
+  - Zhun Zhong
+  - Liang Zheng
+  - Guoliang Kang
+  - Shaozi Li
+  - Yi Yang
+  year: 2020
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v34i07.7000
+  arxiv: '1708.04896'
+  coverage: partial
+method: Random Erasing
+taxonomy:
+  task: person-re-identification
+code: https://github.com/zhunzhong07/Random-Erasing
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: SVDNet + Random Erasing
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. SVDNet base method, ResNet-50 backbone, input 256 x 128.
+  protocol_id: null
+  metric: map
+  value: 71.31
+  source: Table 7
+  checked: false
+- dataset: Market-1501
+  method: SVDNet + Random Erasing
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. SVDNet base method, ResNet-50 backbone, input 256 x 128.
+  protocol_id: null
+  metric: accuracy
+  value: 87.08
+  source: Table 7
+  checked: false
+- dataset: Market-1501
+  method: SVDNet + Random Erasing
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. SVDNet base method, ResNet-50 backbone, input 256 x 128.
+  protocol_id: null
+  metric: map
+  value: 83.93
+  source: Table 7
+  checked: false
+- dataset: Market-1501
+  method: SVDNet + Random Erasing
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. SVDNet base method, ResNet-50 backbone, input 256 x 128.
+  protocol_id: null
+  metric: accuracy
+  value: 89.13
+  source: Table 7
+  checked: false
+- dataset: Market-1501
+  method: TriNet + Random Erasing
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. TriNet base method, ResNet-50 backbone, input 256 x 128.
+  protocol_id: null
+  metric: map
+  value: 68.67
+  source: Table 6
+  checked: false
+- dataset: Market-1501
+  method: TriNet + Random Erasing
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. TriNet base method, ResNet-50 backbone, input 256 x 128.
+  protocol_id: null
+  metric: accuracy
+  value: 83.94
+  source: Table 6
+  checked: false
+- dataset: Market-1501
+  method: IDE + Random Erasing
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. IDE base method, ResNet-50 backbone, input 256 x 128, 100 epochs.
+  protocol_id: null
+  metric: map
+  value: 68.28
+  source: Table 6
+  checked: false
+- dataset: Market-1501
+  method: IDE + Random Erasing
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. IDE base method, ResNet-50 backbone, input 256 x 128, 100 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 85.24
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. Only the part on person re-identification is recorded (Section 5.3); the rest is about image classification and object detection. The values are the rows of existing methods with the augmentation; the rows of IDE and TriNet with ResNet-18 and ResNet-34 are left out, because their mAP is lower. Also reported and not recorded: the same methods without the augmentation, DukeMTMC-reID and CUHK03. MSMT17 is not used.'
