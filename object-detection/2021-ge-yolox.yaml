@@ -1,0 +1,78 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'YOLOX: Exceeding YOLO Series in 2021'
+  authors:
+  - Zheng Ge
+  - Songtao Liu
+  - Feng Wang
+  - Zeming Li
+  - Jian Sun
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2107.08430'
+method: YOLOX
+taxonomy:
+  task: object-detection
+code: https://github.com/Megvii-BaseDetection/YOLOX
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: YOLOX-X
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. 2017 test-dev, Modified CSP v5 backbone, input size 640, 300 epochs, trained from scratch.
+  protocol_id: null
+  metric: ap
+  value: 51.2
+  source: Table 6
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOX-L
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. 2017 test-dev, Modified CSP v5 backbone, input size 640, 300 epochs, trained from scratch.
+  protocol_id: null
+  metric: ap
+  value: 50.0
+  source: Table 6
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOX-DarkNet53
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. 2017 test-dev, Darknet-53 backbone, input size 640, 300 epochs, trained from scratch.
+  protocol_id: null
+  metric: ap
+  value: 47.4
+  source: Table 6
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOX-M
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. 2017 test-dev, Modified CSP v5 backbone, input size 640, 300 epochs, trained from scratch.
+  protocol_id: null
+  metric: ap
+  value: 46.4
+  source: Table 6
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOX-DarkNet53
+  protocol_stated: COCO val2017. Single scale. No extra data stated. DarkNet53 backbone, 640 x 640, 300 epochs, trained from scratch, without the optional NMS-free module.
+  protocol_id: null
+  metric: ap
+  value: 47.3
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOX-Tiny
+  protocol_stated: COCO val2017. Single scale. No extra data stated. 416 x 416, trained from scratch.
+  protocol_id: null
+  metric: ap
+  value: 32.8
+  source: Table 4
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOX-Nano
+  protocol_stated: COCO val2017. Single scale. No extra data stated. 416 x 416, trained from scratch.
+  protocol_id: null
+  metric: ap
+  value: 25.3
+  source: Table 4
+  checked: false
+notes: Read arXiv v2. Table 3 (YOLOX-S, M, L and X against YOLOv5) does not name its split, so YOLOX-S is not recorded; its values for M, L and X are those of the test-dev table. The NMS-free version (46.5 on COCO val) is an optional module outside the final models and is left out. AP50, AP75, AP by object size, speed and the streaming perception challenge are also reported and not recorded.

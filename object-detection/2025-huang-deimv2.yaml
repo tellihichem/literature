@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: Real-Time Object Detection Meets DINOv3
+  authors:
+  - Shihua Huang
+  - Yongjie Hou
+  - Longfei Liu
+  - Xuanlong Yu
+  - Xi Shen
+  year: 2025
+  venue: null
+  doi: null
+  arxiv: '2509.20787'
+method: DEIMv2
+taxonomy:
+  task: object-detection
+code: https://github.com/Intellindust-AI-Lab/DEIMv2
+weights: https://github.com/Intellindust-AI-Lab/DEIMv2
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: DEIMv2-X
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ViT-S+ backbone pretrained with DINOv3, input resolution 640 in the training table, 300 queries, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 57.8
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: DEIMv2-L
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ViT-S backbone pretrained with DINOv3, input resolution 640 in the training table, 300 queries, 60 epochs.
+  protocol_id: null
+  metric: ap
+  value: 56.0
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: DEIMv2-M
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ViT-T+ backbone distilled from DINOv3, input resolution 640 in the training table, 300 queries, 90 epochs.
+  protocol_id: null
+  metric: ap
+  value: 53.0
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: DEIMv2-S
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ViT-T backbone distilled from DINOv3, input resolution 640 in the training table, 300 queries, 120 epochs.
+  protocol_id: null
+  metric: ap
+  value: 50.9
+  source: Table 3
+  checked: false
+notes: Read arXiv v5. The models Nano, Pico, Femto and Atto (23.8 to 43.0, Table 4) are not recorded because of the limit of four values. One sentence of the introduction gives 57.6 for DEIMv2-X, while Tables 1 and 3, the abstract and the conclusion give 57.8.

@@ -1,0 +1,59 @@
+schema: literature/1
+paper:
+  type: method
+  title: DETRs with Hybrid Matching
+  authors:
+  - Ding Jia
+  - Yuhui Yuan
+  - Haodi He
+  - Xiaopei Wu
+  - Haojun Yu
+  - Weihong Lin
+  - Lei Sun
+  - Chao Zhang
+  - Han Hu
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.01887
+  arxiv: '2207.13080'
+  coverage: partial
+method: H-DETR
+taxonomy:
+  task: object-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: H-Deformable-DETR
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Swin-L, input size 1333 x 800, 36 epochs, with additional enhancement techniques of DINO-DETR.
+  protocol_id: null
+  metric: ap
+  value: 59.4
+  source: Table 11
+  checked: false
+- dataset: COCO-Detection
+  method: H-Deformable-DETR
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-L, 36 epochs, 300 queries in the one-to-one branch.
+  protocol_id: null
+  metric: ap
+  value: 57.1
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: H-Deformable-DETR
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-L, 12 epochs, 300 queries in the one-to-one branch.
+  protocol_id: null
+  metric: ap
+  value: 55.9
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: H-Deformable-DETR
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-T, 36 epochs, 300 queries in the one-to-one branch.
+  protocol_id: null
+  metric: ap
+  value: 53.2
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. Only the 2D detection on COCO is recorded (Tables 1 and 11); the paper also applies hybrid matching to LVIS detection, 3D detection on nuScenes, pose estimation, tracking and panoptic segmentation. Not recorded because of the limit of four: Swin-T with 12 epochs (50.6) and ResNet-50 with 12 and 36 epochs (48.7 and 50.0). The pretraining of the backbones is not named, and the Swin-L model with 36 epochs has 57.1 in Table 1 and 59.4 in Table 11, where further techniques are added. For the code the paper names a GitHub organization (HDETR).'

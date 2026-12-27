@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Ultralytics YOLO26: Unified Real-Time End-to-End Vision Models'
+  authors:
+  - Glenn Jocher
+  - Jing Qiu
+  - Mengyu Liu
+  - Shuai Lyu
+  - Fatih Cagatay Akyon
+  - Muhammet Esat Kalfaoglu
+  year: 2026
+  venue: null
+  doi: null
+  arxiv: '2606.03748'
+  coverage: partial
+method: YOLO26
+taxonomy:
+  task: object-detection
+code: https://github.com/ultralytics/ultralytics
+weights: https://github.com/ultralytics/ultralytics
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: YOLO26x
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 40 epochs.'
+  protocol_id: null
+  metric: ap
+  value: 57.5
+  source: Table S8
+  checked: false
+- dataset: COCO-Detection
+  method: YOLO26l
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 60 epochs.'
+  protocol_id: null
+  metric: ap
+  value: 55.0
+  source: Table S8
+  checked: false
+- dataset: COCO-Detection
+  method: YOLO26m
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 80 epochs.'
+  protocol_id: null
+  metric: ap
+  value: 53.1
+  source: Table S8
+  checked: false
+- dataset: COCO-Detection
+  method: YOLO26s
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 70 epochs.'
+  protocol_id: null
+  metric: ap
+  value: 48.6
+  source: Table S8
+  checked: false
+notes: 'Read arXiv v1. Only the object detection part on COCO is used. The values are those of the branch with NMS, which the comparison table uses; Table 7 prints the same values. Also reported and not recorded: the end-to-end branch without NMS (Table 7, 0.6 to 0.8 AP lower), YOLO26n, the box AP of the segmentation models (Table S9), and the tests on instance segmentation, pose estimation, oriented boxes (DOTA), ImageNet classification and open-vocabulary detection (LVIS).'

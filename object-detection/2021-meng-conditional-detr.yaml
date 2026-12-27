@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: Conditional DETR for Fast Training Convergence
+  authors:
+  - Depu Meng
+  - Xiaokang Chen
+  - Zejia Fan
+  - Gang Zeng
+  - Houqiang Li
+  - Yuhui Yuan
+  - Lei Sun
+  - Jingdong Wang
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.00363
+  arxiv: '2108.06152'
+method: Conditional DETR
+taxonomy:
+  task: object-detection
+code: https://github.com/Atten4Vis/ConditionalDETR
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: Conditional DETR-DC5-R101
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. DC5-R101 backbone pretrained on ImageNet, 300 queries, single-scale features, 108 epochs.
+  protocol_id: null
+  metric: ap
+  value: 45.9
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: Conditional DETR-DC5-R101
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. DC5-R101 backbone pretrained on ImageNet, 300 queries, single-scale features, 75 epochs.
+  protocol_id: null
+  metric: ap
+  value: 45.6
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: Conditional DETR-DC5-R50
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. DC5-R50 backbone pretrained on ImageNet, 300 queries, single-scale features, 108 epochs.
+  protocol_id: null
+  metric: ap
+  value: 45.1
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: Conditional DETR-DC5-R101
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. DC5-R101 backbone pretrained on ImageNet, 300 queries, single-scale features, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 45.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. Table 1 has twelve own rows, four backbones (R50, DC5-R50, R101, DC5-R101) with 50, 75 and 108 epochs; the four with the highest AP are recorded and the other eight are left out, for example R50 with 50 epochs (40.9) and R101 with 108 epochs (44.5). Also reported and not recorded: AP50, AP75, AP by object size and the ablations. The words single-scale in the paper describe the feature maps, not the test images.'

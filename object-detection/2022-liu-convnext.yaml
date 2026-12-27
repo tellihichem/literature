@@ -1,0 +1,24 @@
+schema: literature/1
+paper:
+  type: method
+  title: A ConvNet for the 2020s
+  authors:
+  - Zhuang Liu
+  - Hanzi Mao
+  - Chao-Yuan Wu
+  - Christoph Feichtenhofer
+  - Trevor Darrell
+  - Saining Xie
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01167
+  arxiv: '2201.03545'
+  coverage: partial
+method: ConvNeXt
+taxonomy:
+  task: object-detection
+code: https://github.com/facebookresearch/ConvNeXt
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v2. The part on this task is the use of the backbone in Mask R-CNN and Cascade Mask R-CNN (Section 4, Table 3); the paper also covers image classification and semantic segmentation. The box AP values of Table 3 are not recorded, because neither the caption nor the text names the COCO split. Also reported and not recorded: the mask AP, and the results on ImageNet and ADE20K.'

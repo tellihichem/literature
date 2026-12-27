@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'D-FINE: Redefine Regression Task in DETRs as Fine-grained Distribution Refinement'
+  authors:
+  - Yansong Peng
+  - Hebei Li
+  - Peixi Wu
+  - Yueyi Zhang
+  - Xiaoyan Sun
+  - Feng Wu
+  year: 2025
+  venue: International Conference on Learning Representations (ICLR)
+  doi: null
+  arxiv: '2410.13842'
+method: D-FINE
+taxonomy:
+  task: object-detection
+code: https://github.com/Peterande/D-FINE
+weights: https://github.com/Peterande/D-FINE
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: D-FINE-X
+  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. HGNetv2-B5 backbone pretrained on ImageNet, 300 queries, 21 epochs on Objects365, 31 epochs on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 59.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: D-FINE-L
+  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. HGNetv2-B4 backbone pretrained on ImageNet, 300 queries, 21 epochs on Objects365, 32 epochs on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 57.1
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: D-FINE-X
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. HGNetv2-B5 backbone pretrained on ImageNet, 300 queries, 72 + 2 epochs.
+  protocol_id: null
+  metric: ap
+  value: 55.8
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: D-FINE-M
+  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. HGNetv2-B2 backbone pretrained on ImageNet, 300 queries, 29 epochs on Objects365, 49 epochs on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 55.1
+  source: Table 7
+  checked: false
+notes: Read arXiv v1. D-FINE-L (54.0), D-FINE-M (52.3) and D-FINE-S (48.5) without extra data and D-FINE-S with Objects365 (50.7) are not recorded because of the limit of four values. The gains of the two components on other DETR models (Table 2, up to 52.4) are not recorded for the same reason.

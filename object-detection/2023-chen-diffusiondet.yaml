@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DiffusionDet: Diffusion Model for Object Detection'
+  authors:
+  - Shoufa Chen
+  - Peize Sun
+  - Yibing Song
+  - Ping Luo
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.01816
+  arxiv: '2211.09788'
+method: DiffusionDet
+taxonomy:
+  task: object-detection
+code: https://github.com/ShoufaChen/DiffusionDet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: DiffusionDet (4 @ 300)
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-Base pretrained on ImageNet-21K, 450K iterations, 4 sampling steps, 300 evaluation boxes.
+  protocol_id: null
+  metric: ap
+  value: 53.3
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: DiffusionDet (4 @ 500)
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-Base pretrained on ImageNet-21K, 450K iterations, 4 sampling steps, 500 evaluation boxes.
+  protocol_id: null
+  metric: ap
+  value: 53.3
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: DiffusionDet (1 @ 500)
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-Base pretrained on ImageNet-21K, 450K iterations, 1 sampling step, 500 evaluation boxes.
+  protocol_id: null
+  metric: ap
+  value: 53.0
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: DiffusionDet (1 @ 300)
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-Base pretrained on ImageNet-21K, 450K iterations, 1 sampling step, 300 evaluation boxes.
+  protocol_id: null
+  metric: ap
+  value: 52.5
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Table 2 also has the same four settings with ResNet-50 and ResNet-101, not recorded because of the limit of four. The settings differ in the number of sampling steps and evaluation boxes at inference; the predictions of the steps are combined with NMS. Also reported and not recorded: AP50, AP75, AP by object size, the ablation tables, LVIS, CrowdHuman (zero-shot transfer and full training) and speed.'

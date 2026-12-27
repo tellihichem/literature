@@ -1,0 +1,64 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'LW-DETR: A Transformer Replacement to YOLO for Real-Time Detection'
+  authors:
+  - Qiang Chen
+  - Xiangbo Su
+  - Xinyu Zhang
+  - Jian Wang
+  - Jiahui Chen
+  - Yunpeng Shen
+  - Chuchu Han
+  - Ziliang Chen
+  - Weixiang Xu
+  - Fanrong Li
+  - Shan Zhang
+  - Kun Yao
+  - Errui Ding
+  - Gang Zhang
+  - Jingdong Wang
+  year: 2024
+  venue: null
+  doi: null
+  arxiv: '2406.03459'
+method: LW-DETR
+taxonomy:
+  task: object-detection
+code: https://github.com/Atten4Vis/LW-DETR
+weights: https://github.com/Atten4Vis/LW-DETR
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: LW-DETR-xlarge
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Plain ViT encoder, input 640 x 640, 300 queries, 30 epochs on Objects365, 25 epochs on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 58.3
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: LW-DETR-large
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Plain ViT encoder, input 640 x 640, 300 queries, 30 epochs on Objects365, 25 epochs on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 56.1
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: LW-DETR-medium
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Plain ViT encoder, input 640 x 640, 300 queries, 30 epochs on Objects365, 50 epochs on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 52.5
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: LW-DETR-small
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Plain ViT encoder, input 640 x 640, 300 queries, 30 epochs on Objects365, 50 epochs on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 48.0
+  source: Table 3
+  checked: false
+notes: Read arXiv v1. LW-DETR-tiny (42.6, Table 3) is not recorded because of the limit of four values. Table 5 studies the effect of the pretraining and also gives the models without Objects365 (36.5 to 53.0) and with ResNet-18 and ResNet-50 encoders (44.4 and 54.4 with pretraining); they are not recorded. The UVO and Roboflow 100 results are not recorded.

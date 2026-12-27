@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'RF-DETR: Neural Architecture Search for Real-Time Detection Transformers'
+  authors:
+  - Isaac Robinson
+  - Peter Robicheaux
+  - Matvei Popov
+  - Deva Ramanan
+  - Neehar Peri
+  year: 2026
+  venue: International Conference on Learning Representations (ICLR)
+  doi: null
+  arxiv: '2511.09554'
+method: RF-DETR
+taxonomy:
+  task: object-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: RF-DETR Max
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. DINOv2-B backbone, input 828 x 828, 300 queries, end-to-end without NMS, the paper says validation set.'
+  protocol_id: null
+  metric: ap
+  value: 61.8
+  source: Table 12
+  checked: false
+- dataset: COCO-Detection
+  method: RF-DETR 2XL
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. DINOv2-B backbone, input 880 x 880, 300 queries, end-to-end without NMS, the paper says validation set.'
+  protocol_id: null
+  metric: ap
+  value: 60.1
+  source: Table 12
+  checked: false
+- dataset: COCO-Detection
+  method: RF-DETR XL
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. DINOv2-B backbone, input 700 x 700, 300 queries, end-to-end without NMS, the paper says validation set.'
+  protocol_id: null
+  metric: ap
+  value: 58.6
+  source: Table 12
+  checked: false
+- dataset: COCO-Detection
+  method: RF-DETR L
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. DINOv2-S backbone, input 704 x 704, 300 queries, end-to-end without NMS, the paper says validation set.'
+  protocol_id: null
+  metric: ap
+  value: 56.5
+  source: Table 12
+  checked: false
+notes: 'Read arXiv v2. The smaller sizes N, S and M of Table 2 are left out because of the limit of four variants. Also reported and not recorded: the change of the AP after a further fine-tuning (Table 15, printed only as differences), the mask AP of RF-DETR-Seg, results on RF100-VL and RF20-VL, latency and ablations. The code is said to be on GitHub, but the text prints no link.'
