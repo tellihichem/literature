@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks'
+  authors:
+  - Shaoqing Ren
+  - Kaiming He
+  - Ross Girshick
+  - Jian Sun
+  year: 2017
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2016.2577031
+  arxiv: '1506.01497'
+method: Faster R-CNN
+taxonomy:
+  task: object-detection
+code: https://github.com/shaoqingren/faster_rcnn
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. VGG-16 pretrained on ImageNet, 300 RPN proposals, trained on COCO train, 240k + 80k iterations, shorter side 600 pixels.
+  protocol_id: null
+  metric: ap
+  value: 21.5
+  source: Table 11
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. VGG-16 pretrained on ImageNet, 300 RPN proposals, trained on COCO trainval, 240k + 80k iterations, shorter side 600 pixels.
+  protocol_id: null
+  metric: ap
+  value: 21.9
+  source: Table 11
+  checked: false
+notes: 'Read arXiv v3. Not recorded: the AP on COCO val, because that set has 40k images here (VGG-16 in Table 11 and ResNet-101 in the text), the AP at IoU 0.5, the authors'' Fast R-CNN baseline, and the results on PASCAL VOC 2007 and 2012. The text also cites ResNet-101 results on test-dev of another paper (He et al.), which are not recorded here.'

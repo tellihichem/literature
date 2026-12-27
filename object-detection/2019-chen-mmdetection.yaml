@@ -1,0 +1,442 @@
+schema: literature/1
+paper:
+  type: comparative
+  title: 'MMDetection: Open MMLab Detection Toolbox and Benchmark'
+  authors:
+  - Kai Chen
+  - Jiaqi Wang
+  - Jiangmiao Pang
+  - Yuhang Cao
+  - Yu Xiong
+  - Xiaoxiao Li
+  - Shuyang Sun
+  - Wansen Feng
+  - Ziwei Liu
+  - Jiarui Xu
+  - Zheng Zhang
+  - Dazhi Cheng
+  - Chenchen Zhu
+  - Tianheng Cheng
+  - Qijie Zhao
+  - Buyu Li
+  - Xin Lu
+  - Rui Zhu
+  - Yue Wu
+  - Jifeng Dai
+  - Jingdong Wang
+  - Jianping Shi
+  - Wanli Ouyang
+  - Chen Change Loy
+  - Dahua Lin
+  year: 2019
+  venue: null
+  doi: null
+  arxiv: '1906.07155'
+method: null
+taxonomy:
+  task: object-detection
+code: https://github.com/open-mmlab/mmdetection
+weights: https://github.com/open-mmlab/mmdetection
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 41.3
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 2x schedule (24 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 2x schedule (24 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.4
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.1
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Cascade R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 20 epochs, images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 44.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Cascade R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 44.5
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Cascade R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 20 epochs, images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 44.0
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Cascade R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 43.6
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: SSD300
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. VGG16, 120e schedule.
+  protocol_id: null
+  metric: ap
+  value: 25.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: SSD512
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. VGG16, 120e schedule.
+  protocol_id: null
+  metric: ap
+  value: 29.3
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: RetinaNet
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.0
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: RetinaNet
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 2x schedule (24 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.6
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: RetinaNet
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 2x schedule (24 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.3
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: RetinaNet
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.0
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: RetinaNet-GHM
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 41.6
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: RetinaNet-GHM
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.5
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: RetinaNet-GHM
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 (pytorch-style), 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.0
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: RetinaNet-GHM
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50 (pytorch-style), 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 36.9
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: FCOS
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 2x schedule (24 epochs), images resized to at most 1333 x 800, multi-scale training, printed as FCOS (mstrain).
+  protocol_id: null
+  metric: ap
+  value: 42.8
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: FCOS
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 (caffe-style), 2x schedule (24 epochs), images resized to at most 1333 x 800, multi-scale training, printed as FCOS (mstrain).
+  protocol_id: null
+  metric: ap
+  value: 40.8
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: FCOS
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 (caffe-style), 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.1
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: FCOS
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 (caffe-style), 2x schedule (24 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.1
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Libra Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 42.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Libra Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 41.6
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Libra Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 (pytorch-style), 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.3
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Libra Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50 (pytorch-style), 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 38.5
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: GA-Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 43.9
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: GA-Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 42.9
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: GA-Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 (caffe-style), 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 41.5
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: GA-Faster R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50 (caffe-style), 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 39.9
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: GA-RetinaNet
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.8
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: GA-RetinaNet
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.3
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: GA-RetinaNet
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 (caffe-style), 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 38.9
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: GA-RetinaNet
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50 (caffe-style), 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 37.0
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 42.1
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 2x schedule (24 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 42.0
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 2x schedule (24 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 41.4
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 41.1
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Mask Scoring R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 42.2
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Mask Scoring R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 2x schedule (24 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 42.2
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Mask Scoring R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 2x schedule (24 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 41.5
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Mask Scoring R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 (caffe-style), 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 40.0
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 20 epochs, images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 45.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 45.4
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 20 epochs, images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 44.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 1x schedule (12 epochs), images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 44.4
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Hybrid Task Cascade
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-64x4d, 20 epochs, images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 46.9
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Hybrid Task Cascade
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101-32x4d, 20 epochs, images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 46.1
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Hybrid Task Cascade
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 (pytorch-style), 20 epochs, images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 44.9
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: Hybrid Task Cascade
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50 (pytorch-style), 20 epochs, images resized to at most 1333 x 800.
+  protocol_id: null
+  metric: ap
+  value: 43.2
+  source: Table 10
+  checked: false
+notes: 'Read arXiv v1. The paper presents a toolbox and a benchmark of existing detectors that the authors trained with it. For each method the four rows of Table 10 with the best box AP are recorded; the rows with other backbones and schedules are left out, and FCOS with and without multi-scale training counts as one method. Also reported and not recorded: the mask AP, AP50, AP75 and the AP by object size, inference speed and memory, and the studies on losses, normalization, training scales and mixed precision.'

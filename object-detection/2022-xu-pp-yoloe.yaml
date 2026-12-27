@@ -1,0 +1,68 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PP-YOLOE: An evolved version of YOLO'
+  authors:
+  - Shangliang Xu
+  - Xinxin Wang
+  - Wenyu Lv
+  - Qinyao Chang
+  - Cheng Cui
+  - Kaipeng Deng
+  - Guanzhong Wang
+  - Qingqing Dang
+  - Shengyu Wei
+  - Yuning Du
+  - Baohua Lai
+  year: 2022
+  venue: null
+  doi: null
+  arxiv: '2203.16250'
+method: PP-YOLOE
+taxonomy:
+  task: object-detection
+code: https://github.com/PaddlePaddle/PaddleDetection
+weights: https://github.com/PaddlePaddle/PaddleDetection
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: PP-YOLOE+-x
+  protocol_stated: 'COCO test-dev. Test scale not stated. Extra data: Objects365. CSPRepResNet backbone, input 640 x 640, model pretrained on Objects365, COCO 2017 test-dev.'
+  protocol_id: null
+  metric: ap
+  value: 54.7
+  source: Table 4
+  checked: false
+- dataset: COCO-Detection
+  method: PP-YOLOE+-l
+  protocol_stated: 'COCO test-dev. Test scale not stated. Extra data: Objects365. CSPRepResNet backbone, input 640 x 640, model pretrained on Objects365, COCO 2017 test-dev.'
+  protocol_id: null
+  metric: ap
+  value: 52.9
+  source: Table 4
+  checked: false
+- dataset: COCO-Detection
+  method: PP-YOLOE-x
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. CSPRepResNet backbone, input 640 x 640, 300 epochs, COCO 2017 test-dev.
+  protocol_id: null
+  metric: ap
+  value: 52.2
+  source: Table 4
+  checked: false
+- dataset: COCO-Detection
+  method: PP-YOLOE-l
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. CSPRepResNet backbone, input 640 x 640, 300 epochs, COCO 2017 test-dev.
+  protocol_id: null
+  metric: ap
+  value: 51.4
+  source: Table 4
+  checked: false
+- dataset: COCO-Detection
+  method: PP-YOLOE-l
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Input 640 x 640, last row of the ablation table (complete model).
+  protocol_id: null
+  metric: ap
+  value: 50.9
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v3. The four best of eight models on test-dev are recorded; the sizes s and m of PP-YOLOE and PP-YOLOE+ are left out. The value on the validation set comes from the last row of the ablation table, because no comparison table exists for that split. Also reported and not recorded: AP50, AP75, AP by object size, speed, and a label assignment study with 36 epochs (Table 3).'

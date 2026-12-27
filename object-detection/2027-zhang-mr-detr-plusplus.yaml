@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Mr. DETR++: Instructive Multi-Route Training for Detection Transformers with Mixture-of-Experts'
+  authors:
+  - Chang-Bin Zhang
+  - Yujie Zhong
+  - Kai Han
+  year: 2027
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2026.3743281
+  arxiv: '2412.10028'
+method: Mr. DETR++
+taxonomy:
+  task: object-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: Mr. DETR++
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. DINO with IA-BCE loss, Swin-L backbone pretrained on ImageNet, 12 epochs, 900 queries.
+  protocol_id: null
+  metric: ap
+  value: 58.7
+  source: Table III
+  checked: false
+- dataset: COCO-Detection
+  method: Mr. DETR
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. DINO with IA-BCE loss, Swin-L backbone pretrained on ImageNet, 12 epochs, 900 queries.
+  protocol_id: null
+  metric: ap
+  value: 58.4
+  source: Table III
+  checked: false
+- dataset: COCO-Detection
+  method: Align-DETR w/ Mr. DETR++
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet, 24 epochs, 900 queries.
+  protocol_id: null
+  metric: ap
+  value: 52.4
+  source: Table II
+  checked: false
+- dataset: COCO-Detection
+  method: DINO w/ Mr. DETR++
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet, 24 epochs, 900 queries.
+  protocol_id: null
+  metric: ap
+  value: 52.3
+  source: Table II
+  checked: false
+notes: 'Read arXiv v4. The method is a training scheme for existing detection transformers, in two versions, Mr. DETR and Mr. DETR++. Table II has more rows with the method (Deformable-DETR++, H-DETR, DINO and Align-DETR with 12 or 24 epochs), left out because of the limit of four; Align-DETR with Mr. DETR also has 52.3. Also reported and not recorded: results on Objects365 and NuImages, the box AP of the models for instance and panoptic segmentation, mask AP, PQ and ablations.'

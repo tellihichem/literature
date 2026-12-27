@@ -67,6 +67,10 @@
     "query": "cat:cs.CV AND (ti:\"face detection\" OR ti:\"face detector\" OR abs:\"WIDER FACE\")",
     "words": ["face detect", "wider face"]
   },
+  "object-detection": {
+    "query": "cat:cs.CV AND (ti:\"object detection\" OR ti:\"object detector\" OR ti:DETR OR ti:YOLO) AND abs:COCO",
+    "words": ["object detect", "detr", "yolo"]
+  },
   "face-recognition": {
     "query": "cat:cs.CV AND (ti:\"face recognition\" OR ti:\"face verification\" OR abs:\"IJB-C\")",
     "words": ["face recogni", "face verif", "ijb-c"]

@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DAMO-YOLO : A Report on Real-Time Object Detection Design'
+  authors:
+  - Xianzhe Xu
+  - Yiqi Jiang
+  - Weihua Chen
+  - Yilun Huang
+  - Yuan Zhang
+  - Xiuyu Sun
+  year: 2022
+  venue: null
+  doi: null
+  arxiv: '2211.15444'
+method: DAMO-YOLO
+taxonomy:
+  task: object-detection
+code: https://github.com/tinyvision/damo-yolo
+weights: https://github.com/tinyvision/damo-yolo
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: DAMO-YOLO-L
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, with distillation, paper says MSCOCO validation set.
+  protocol_id: null
+  metric: ap
+  value: 51.9
+  source: Table 9
+  checked: false
+- dataset: COCO-Detection
+  method: DAMO-YOLO-L
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, without distillation, paper says MSCOCO validation set.
+  protocol_id: null
+  metric: ap
+  value: 50.8
+  source: Table 9
+  checked: false
+- dataset: COCO-Detection
+  method: DAMO-YOLO-M
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, with distillation, paper says MSCOCO validation set.
+  protocol_id: null
+  metric: ap
+  value: 50.4
+  source: Table 9
+  checked: false
+  notes: The abstract prints 50.2 for DAMO-YOLO-M.
+- dataset: COCO-Detection
+  method: DAMO-YOLO-M
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, without distillation, paper says MSCOCO validation set.
+  protocol_id: null
+  metric: ap
+  value: 49.2
+  source: Table 9
+  checked: false
+notes: 'Read arXiv v4. The four best rows of the comparison table are recorded; the sizes T and S and the light models Ns, Nm and Nl (Table 10) are left out. Also reported and not recorded: AP50, AP75, AP by object size, DAMO-YOLO-S trained on COCO, Objects365 and OpenImage (Table 11), and a test on VisDrone. The abstract gives 50.2 for DAMO-YOLO-M, while Table 9 gives 50.4 with distillation.'

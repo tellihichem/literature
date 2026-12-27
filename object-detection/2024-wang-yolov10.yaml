@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'YOLOv10: Real-Time End-to-End Object Detection'
+  authors:
+  - Ao Wang
+  - Hui Chen
+  - Lihao Liu
+  - Kai Chen
+  - Zijia Lin
+  - Jungong Han
+  - Guiguang Ding
+  year: 2024
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/079017-3429
+  arxiv: '2405.14458'
+method: YOLOv10
+taxonomy:
+  task: object-detection
+code: https://github.com/THU-MIG/yolov10
+weights: https://github.com/THU-MIG/yolov10
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: YOLOv10-X
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. NMS-free training, end-to-end without NMS, 500 epochs, trained from scratch.
+  protocol_id: null
+  metric: ap
+  value: 54.4
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv10-L
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. NMS-free training, end-to-end without NMS, 500 epochs, trained from scratch.
+  protocol_id: null
+  metric: ap
+  value: 53.2
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv10-B
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. NMS-free training, end-to-end without NMS, 500 epochs, trained from scratch.
+  protocol_id: null
+  metric: ap
+  value: 52.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv10-M
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. NMS-free training, end-to-end without NMS, 500 epochs, trained from scratch.
+  protocol_id: null
+  metric: ap
+  value: 51.1
+  source: Table 1
+  checked: false
+notes: Read arXiv v2. Table 1 also gives each model with the original one-to-many training and NMS (54.4 for X, 53.4 for L, 52.7 for B, 51.3 for M); these and YOLOv10-S and YOLOv10-N are left out because of the limit of four. Table 19 has the values after 300 epochs. AP50, AP75, AP by object size, latency and the ablations are not recorded.

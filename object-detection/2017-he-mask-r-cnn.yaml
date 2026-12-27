@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: Mask R-CNN
+  authors:
+  - Kaiming He
+  - Georgia Gkioxari
+  - Piotr Dollár
+  - Ross Girshick
+  year: 2017
+  venue: IEEE International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2017.322
+  arxiv: '1703.06870'
+  coverage: partial
+method: Mask R-CNN
+taxonomy:
+  task: object-detection
+code: https://github.com/facebookresearch/Detectron
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN, trained on trainval35k with masks, 160k iterations, shorter edge 800 pixels, mask output ignored.
+  protocol_id: null
+  metric: ap
+  value: 38.2
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-101-FPN, trained on trainval35k with masks, 160k iterations, shorter edge 800 pixels, mask output ignored.
+  protocol_id: null
+  metric: ap
+  value: 39.8
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Single scale. No extra data stated. minival, ResNeXt-152-FPN with non-local model, pretrained on ImageNet-5k, end-to-end training, train-time scale augmentation, 260k iterations.
+  protocol_id: null
+  metric: ap
+  value: 45.0
+  source: Table 8
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. minival, ResNeXt-152-FPN with non-local model, pretrained on ImageNet-5k, end-to-end training, train-time scale augmentation, 260k iterations, scales 400 to 1200 pixels and horizontal flips.
+  protocol_id: null
+  metric: ap
+  value: 47.3
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v3. Only the box detection part of the paper is recorded (Section 4.3 and Appendix B). Not recorded: the mask AP, the keypoint AP, the person box AP of Table 5, the authors'' Faster R-CNN with RoIAlign in Table 3, the box AP of the ablation in Table 2(d), the first six rows of Table 8 (from the original baseline to the 152-layer model, minival) and the results on Cityscapes.'

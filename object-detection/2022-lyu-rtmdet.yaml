@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'RTMDet: An Empirical Study of Designing Real-Time Object Detectors'
+  authors:
+  - Chengqi Lyu
+  - Wenwei Zhang
+  - Haian Huang
+  - Yue Zhou
+  - Yudong Wang
+  - Yanyi Liu
+  - Shilong Zhang
+  - Kai Chen
+  year: 2022
+  venue: null
+  doi: null
+  arxiv: '2212.07784'
+method: RTMDet
+taxonomy:
+  task: object-detection
+code: https://github.com/open-mmlab/mmdetection/tree/3.x/configs/rtmdet
+weights: https://github.com/open-mmlab/mmdetection/tree/3.x/configs/rtmdet
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: RTMDet-x
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
+  protocol_id: null
+  metric: ap
+  value: 52.8
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: RTMDet-l
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
+  protocol_id: null
+  metric: ap
+  value: 51.5
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: RTMDet-m
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
+  protocol_id: null
+  metric: ap
+  value: 49.4
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: RTMDet-s
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
+  protocol_id: null
+  metric: ap
+  value: 44.6
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The four best of five models are recorded; RTMDet-tiny is left out. Also reported and not recorded: AP50, the box and mask AP of the instance segmentation models RTMDet-Ins (Table 3), and rotated object detection on DOTA and HRSC2016. The text gives 44.6 and 49.4 for RTMDet-m and RTMDet-l, while Table 2 has these values for RTMDet-s and RTMDet-m.'

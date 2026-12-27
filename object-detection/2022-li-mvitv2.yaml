@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MViTv2: Improved Multiscale Vision Transformers for Classification and Detection'
+  authors:
+  - Yanghao Li
+  - Chao-Yuan Wu
+  - Haoqi Fan
+  - Karttikeya Mangalam
+  - Bo Xiong
+  - Jitendra Malik
+  - Christoph Feichtenhofer
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00476
+  arxiv: '2112.01526'
+  coverage: partial
+method: MViTv2
+taxonomy:
+  task: object-detection
+code: https://github.com/facebookresearch/mvit
+weights: https://github.com/facebookresearch/mvit
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: MViTv2-L
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. MViTv2-L backbone pretrained on ImageNet-21K, Cascade Mask R-CNN, large-scale jittering, 50 epochs, SoftNMS.
+  protocol_id: null
+  metric: ap
+  value: 58.7
+  source: Table 5 (b)
+  checked: false
+- dataset: COCO-Detection
+  method: MViTv2-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MViTv2-L backbone, Cascade Mask R-CNN, SoftNMS.
+  protocol_id: null
+  metric: ap
+  value: 56.9
+  source: Table A.1
+  checked: false
+- dataset: COCO-Detection
+  method: MViTv2-H
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MViTv2-H backbone pretrained on ImageNet-21K, Cascade Mask R-CNN, large-scale jittering, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 56.1
+  source: Table 5 (b)
+  checked: false
+- dataset: COCO-Detection
+  method: MViTv2-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MViTv2-L backbone pretrained on ImageNet-21K, Cascade Mask R-CNN, large-scale jittering, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 55.8
+  source: Table 5 (b)
+  checked: false
+notes: 'Read arXiv v2. A general backbone; only the box AP of the object detection part (Section 5.2 and Table A.1) is recorded. The sizes T, S and B and the results with Mask R-CNN (Table 5 a) are left out because of the limit of four. Also reported and not recorded: the mask AP, ImageNet, Kinetics, Something-Something and AVA results and ablations.'
