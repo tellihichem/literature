@@ -1,0 +1,28 @@
+schema: literature/1
+paper:
+  type: method
+  title: Single-Stage Multi-Person Pose Machines
+  authors:
+  - Xuecheng Nie
+  - Jianfeng Zhang
+  - Shuicheng Yan
+  - Jiashi Feng
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00705
+  arxiv: '1908.09220'
+method: SPM
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. Hourglass network with 8 modules, six-scale test with flipping, refined with a single-person model trained on the same dataset. Printed as 0.669.
+  protocol_id: null
+  metric: ap
+  value: 66.9
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Not recorded: mAP on MPII and on the extended PASCAL-Person-Part dataset, and 3D-PCK for 3D pose on CMU Panoptic. The run time in the table is counted for a single-scale test without the refinement, while the accuracy is for the multi-scale test with refinement.'

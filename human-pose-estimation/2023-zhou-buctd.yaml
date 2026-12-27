@@ -1,0 +1,77 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Rethinking pose estimation in crowds: overcoming the detection information-bottleneck and ambiguity'
+  authors:
+  - Mu Zhou
+  - Lucas Stoffl
+  - Mackenzie Weygandt Mathis
+  - Alexander Mathis
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.01350
+  arxiv: '2306.07879'
+method: BUCTD
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/amathislab/BUCTD
+weights: null
+tysirai_model: null
+results:
+- dataset: CrowdPose
+  method: BUCTD-CoAM-W48
+  protocol_stated: CrowdPose test set. Top-down. No extra data stated. Hybrid method, boxes and conditional poses from the bottom-up model HigherHRNet-W32 in place of a person detector, HRNet-W48 with CoAM, input 384 x 288, empirical sampling, trained on trainval.
+  protocol_id: null
+  metric: ap
+  value: 72.9
+  source: Table 2
+  checked: false
+- dataset: CrowdPose
+  method: BUCTD-CoAM-W48+
+  protocol_stated: CrowdPose test set. Top-down. No extra data stated. Hybrid method, boxes and conditional poses from CID-W32 in place of a person detector, HRNet-W48 with CoAM, input 384 x 288, empirical sampling, trained on trainval.
+  protocol_id: null
+  metric: ap
+  value: 75.3
+  source: Table 2
+  checked: false
+- dataset: CrowdPose
+  method: BUCTD-CoAM-W48++
+  protocol_stated: CrowdPose test set. Top-down. No extra data stated. Hybrid method, boxes and conditional poses from PETR in place of a person detector, HRNet-W48 with CoAM, input 384 x 288, empirical sampling, trained on trainval.
+  protocol_id: null
+  metric: ap
+  value: 76.7
+  source: Table 2
+  checked: false
+- dataset: CrowdPose
+  method: BUCTD-CoAM-W48++σ
+  protocol_stated: CrowdPose test set. Top-down. No extra data stated. Hybrid method, boxes and conditional poses from PETR in place of a person detector, HRNet-W48 with CoAM, input 384 x 288, generative sampling, trained on trainval.
+  protocol_id: null
+  metric: ap
+  value: 78.5
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: BUCTD-preNet-W48 (PETR)σ
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Hybrid method, boxes and conditional poses from PETR in place of a person detector, HRNet-W48 with preNet, generative sampling.
+  protocol_id: null
+  metric: ap
+  value: 77.8
+  source: Table 6
+  checked: false
+- dataset: COCO-Keypoints
+  method: BUCTD-CoAM-W48 (PETR)σ
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Hybrid method, boxes and conditional poses from PETR in place of a person detector, HRNet-W48 with CoAM, generative sampling.
+  protocol_id: null
+  metric: ap
+  value: 77.1
+  source: Table 6
+  checked: false
+- dataset: COCO-Keypoints
+  method: BUCTD-TP-H-A6 (PETR)σ
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Hybrid method, boxes and conditional poses from PETR in place of a person detector, TransPose-H-A6, generative sampling.
+  protocol_id: null
+  metric: ap
+  value: 76.0
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the smaller models and other pose sources of Table 1, the ablations, CrowdPose val with ground-truth boxes, OCHuman and three animal datasets. On COCO val the rows with poses from DEKR and CID-W32 (both 74.8) are left out, and the row with poses from the top-down HRNet-W48 (76.5) is left out because the paper does not say which person boxes that model used. The PoseFix rows that the authors ran themselves are a baseline and are not recorded.'

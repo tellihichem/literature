@@ -1,0 +1,44 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Detection, Pose Estimation and Segmentation for Multiple Bodies: Closing the Virtuous Circle'
+  authors:
+  - Miroslav Purkrabek
+  - Jiri Matas
+  year: 2025
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51701.2025.00842
+  arxiv: '2412.01562'
+  coverage: partial
+method: BBox-Mask-Pose
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: MaskPose-b
+  protocol_stated: 'COCO val2017. Top-down. Extra data: AI Challenger, MPII. Pose model conditioned on boxes and instance masks, built on ViTPose, person detector RTMDet-L, 210 epochs.'
+  protocol_id: null
+  metric: ap
+  value: 76.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: BBox-Mask-Pose 1×
+  protocol_stated: 'COCO val2017. Top-down. Extra data: AI Challenger, MPII. Loop of a fine-tuned RTMDet-L detector, MaskPose-b and SAM2, called iterative in the table, one iteration.'
+  protocol_id: null
+  metric: ap
+  value: 76.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: BBox-Mask-Pose 2×
+  protocol_stated: 'COCO val2017. Top-down. Extra data: AI Challenger, MPII. Loop of a fine-tuned RTMDet-L detector, MaskPose-b and SAM2, called iterative in the table, two iterations.'
+  protocol_id: null
+  metric: ap
+  value: 76.5
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. The part on this task is the pose estimation comparison of Section 4.2 (Table 1); the paper is also about person detection and instance segmentation. Also reported and not recorded: pose, box and mask results on OCHuman, detection and masks on CIHP. The paper links a project website for code and models, not a code repository.'

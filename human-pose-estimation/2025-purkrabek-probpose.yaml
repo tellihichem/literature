@@ -1,0 +1,19 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ProbPose: A Probabilistic Approach to 2D Human Pose Estimation'
+  authors:
+  - Miroslav Purkrabek
+  - Jiri Matas
+  year: 2025
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52734.2025.02526
+  arxiv: '2412.02254'
+method: ProbPose
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v1. The paper reports the mAP of a top-down model on COCO, CropCOCO and OCHuman (Tables 1 and 2), and states that all experiments use ground-truth person boxes, so no value is recorded. It also reports Ex-mAP, a new metric that counts keypoints outside the image. The paper prints a project page but no code link.

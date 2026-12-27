@@ -1,0 +1,77 @@
+schema: literature/1
+paper:
+  type: method
+  title: Deep High-Resolution Representation Learning for Human Pose Estimation
+  authors:
+  - Ke Sun
+  - Bin Xiao
+  - Dong Liu
+  - Jingdong Wang
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00584
+  arxiv: '1902.09212'
+method: HRNet
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/leoxiaobin/deep-high-resolution-net.pytorch
+weights: https://github.com/leoxiaobin/deep-high-resolution-net.pytorch
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: HRNet-W48
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W48, input 384 x 288, detected boxes of the SimpleBaseline person detector, flip test, ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 76.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: HRNet-W32
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W32, input 384 x 288, detected boxes of the SimpleBaseline person detector, flip test, ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 75.8
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: HRNet-W48
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W48, input 256 x 192, detected boxes of the SimpleBaseline person detector, flip test, ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 75.1
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: HRNet-W32
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W32, input 256 x 192, detected boxes of the SimpleBaseline person detector, flip test, ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 74.4
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: HRNet-W48
+  protocol_stated: 'COCO test-dev. Top-down. Extra data: AI Challenger. HRNet-W48, input 384 x 288, detected boxes of the SimpleBaseline person detector, flip test, test-dev2017.'
+  protocol_id: null
+  metric: ap
+  value: 77.0
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: HRNet-W48
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRNet-W48, input 384 x 288, detected boxes of the SimpleBaseline person detector, flip test, test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 75.5
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: HRNet-W32
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRNet-W32, input 384 x 288, detected boxes of the SimpleBaseline person detector, flip test, test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 74.9
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Not recorded: HRNet-W32 trained from scratch at 256 x 192 on val2017 (the fifth own row of Table 1), the ablation study, AP50, AP75, AP by person size and AR, PCKh on MPII and the results on PoseTrack2017. The person boxes come from the detector that SimpleBaseline provides, for both splits.'

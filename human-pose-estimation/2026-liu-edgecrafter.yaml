@@ -1,0 +1,60 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation'
+  authors:
+  - Longfei Liu
+  - Yongjie Hou
+  - Yang Li
+  - Qirui Wang
+  - Youyang Sha
+  - Yongjun Yu
+  - Yinzhi Wang
+  - Peizhe Ru
+  - Xuanlong Yu
+  - Xi Shen
+  year: 2026
+  venue: Transactions on Machine Learning Research
+  doi: null
+  arxiv: '2603.18739'
+  coverage: partial
+method: EdgeCrafter
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: ECPose-X
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. ECViT-S+ backbone, end-to-end set prediction, backbone distilled from a DINOv3 teacher, detector pretrained on Objects365.
+  protocol_id: null
+  metric: ap
+  value: 75.9
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: ECPose-X
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. ECViT-S+ backbone, end-to-end set prediction, backbone distilled from a DINOv3 teacher, without Objects365.
+  protocol_id: null
+  metric: ap
+  value: 74.8
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: ECPose-L
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. ECViT-S backbone, end-to-end set prediction, backbone distilled from a DINOv3 teacher, detector pretrained on Objects365.
+  protocol_id: null
+  metric: ap
+  value: 74.5
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: ECPose-L
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. ECViT-S backbone, end-to-end set prediction, backbone distilled from a DINOv3 teacher, without Objects365.
+  protocol_id: null
+  metric: ap
+  value: 73.5
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v5. The paper covers object detection, instance segmentation and pose estimation; only the pose model ECPose (Section 3.4.1 and Table 3) is about this task. Not recorded: the smaller models ECPose-S and ECPose-M in the same table, the initialization ablation of Table 13, AP50, AP75, AP by person size and AR, and the box and mask results. The paper prints a project page as the place of the code, so no code link is recorded.'

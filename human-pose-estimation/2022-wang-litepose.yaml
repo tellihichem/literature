@@ -1,0 +1,70 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Lite Pose: Efficient Architecture Design for 2D Human Pose Estimation'
+  authors:
+  - Yihan Wang
+  - Muyang Li
+  - Han Cai
+  - Wei-Ming Chen
+  - Song Han
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01278
+  arxiv: '2205.01271'
+method: LitePose
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/mit-han-lab/litepose
+weights: https://github.com/mit-han-lab/litepose
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: LitePose-S
+  protocol_stated: 'COCO val2017. Bottom-up. Extra data: CrowdPose. Input 448 x 448, initialized with the supernet trained on CrowdPose, trained on the COCO train set.'
+  protocol_id: null
+  metric: ap
+  value: 56.8
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: LitePose-XS
+  protocol_stated: 'COCO val2017. Bottom-up. Extra data: CrowdPose. Input 256 x 256, initialized with the supernet trained on CrowdPose, trained on the COCO train set.'
+  protocol_id: null
+  metric: ap
+  value: 40.6
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: LitePose-S
+  protocol_stated: 'COCO test-dev. Bottom-up. Extra data: CrowdPose. Input 448 x 448, initialized with the supernet trained on CrowdPose, trained on the COCO train set.'
+  protocol_id: null
+  metric: ap
+  value: 56.7
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: LitePose-XS
+  protocol_stated: 'COCO test-dev. Bottom-up. Extra data: CrowdPose. Input 256 x 256, initialized with the supernet trained on CrowdPose, trained on the COCO train set.'
+  protocol_id: null
+  metric: ap
+  value: 37.8
+  source: Table 2
+  checked: false
+- dataset: CrowdPose
+  method: LitePose-S
+  protocol_stated: 'CrowdPose test set. Bottom-up. Extra data: COCO. Input 448 x 448, supernet pretrained on the COCO train set, trained on train+val of CrowdPose.'
+  protocol_id: null
+  metric: ap
+  value: 58.3
+  source: Table 1
+  checked: false
+- dataset: CrowdPose
+  method: LitePose-XS
+  protocol_stated: 'CrowdPose test set. Bottom-up. Extra data: COCO. Input 256 x 256, supernet pretrained on the COCO train set, trained on train+val of CrowdPose, distillation from LitePose-S.'
+  protocol_id: null
+  metric: ap
+  value: 49.5
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v4. Not recorded: the larger LitePose models, whose AP on CrowdPose is only in the plots of Figure 9, the ablations of Table 3, the scaled HigherHRNet models that the authors use as baselines, and the latency on devices. The paper says that the COCO models are trained only on the COCO train set, and also that they start from the supernet trained on CrowdPose.'
