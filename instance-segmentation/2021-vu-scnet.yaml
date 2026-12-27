@@ -39,7 +39,7 @@ results:
   source: Table 1
   checked: false
 - dataset: COCO-Instance
-  protocol_stated: COCO val2017. Single scale. No extra data stated. Cascade of 3 stages with a semantic branch, 20 epochs, images resized to 1333 x 800, all components of the ablation study, backbone not named in the table.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Cascade of 3 stages with a semantic branch, 20 epochs, images resized to 1333 x 800, all components of the ablation study, backbone not named in the table, the paper writes COCO val.
   protocol_id: null
   metric: ap
   value: 39.8

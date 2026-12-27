@@ -11,7 +11,7 @@ One dataset and one metric are recorded:
 
 1. The split: `COCO val2017.` or `COCO test-dev.` Papers also write val, minival or val-5k for the same 5,000 images; the word of the paper is in the free words. The validation set of 2014 with about 40,000 images is another set, and its values are not recorded.
 2. The test scale: `Single scale.`, `Multi-scale test.` (also written as test-time augmentation or TTA) or `Test scale not stated.` `Single scale.` is also used when the paper gives one test image size for the model, in its text or in a column of the result table, and names no other. A size that is given only for the training does not count.
-3. The extra detection or segmentation data: `Extra data: Objects365.`, `Extra data: <name>.` or `No extra data stated.` The pretraining of the backbone for classification is not extra data and stands in the free words.
+3. The extra detection or segmentation data: `Extra data: Objects365.`, `Extra data: <name>.` or `No extra data stated.` The pretraining of the backbone for classification is not extra data and stands in the free words. The same holds for more labels of the same COCO images, for example the COCO-Stuff labels of the semantic branch of HTC.
 
 After these sentences come words of the paper on the backbone and its pretraining, the training schedule, the input size and the framework that the method is added to.
 
@@ -41,7 +41,6 @@ The candidates come from arXiv, Semantic Scholar, OpenAlex and Crossref (2026-12
 | [`2020-lee-centermask`](2020-lee-centermask.yaml) | method | Lee and Park | 2020 | CenterMask | 8 | 8 |
 | [`2020-liu-cbnet`](2020-liu-cbnet.yaml) | method | Liu et al. | 2020 | CBNet | 4 | 4 |
 | [`2020-peng-deep-snake`](2020-peng-deep-snake.yaml) | method | Peng et al. | 2020 | Deep Snake | 2 | 2 |
-| [`2020-riaz-fouriernet`](2020-riaz-fouriernet.yaml) | method | Riaz et al. | 2020 | FourierNet | 3 | 3 |
 | [`2020-tian-condinst`](2020-tian-condinst.yaml) | method | Tian et al. | 2020 | CondInst | 5 | 5 |
 | [`2020-wang-centermask`](2020-wang-centermask.yaml) | method | Wang et al. | 2020 | CenterMask | 5 | 5 |
 | [`2020-wang-rdsnet`](2020-wang-rdsnet.yaml) | method | Wang et al. | 2020 | RDSNet | 4 | 4 |
@@ -64,6 +63,7 @@ The candidates come from arXiv, Semantic Scholar, OpenAlex and Crossref (2026-12
 | [`2021-oksuz-maiou`](2021-oksuz-maiou.yaml) | method | Oksuz et al. | 2021 | maIoU | 6 | 6 |
 | [`2021-oksuz-rs-loss`](2021-oksuz-rs-loss.yaml) | method | Oksuz et al. | 2021 | RS Loss | 8 | 8 |
 | [`2021-qiao-detectors`](2021-qiao-detectors.yaml) | method | Qiao et al. | 2021 | DetectoRS | 5 | 5 |
+| [`2021-riaz-fouriernet`](2021-riaz-fouriernet.yaml) | method | Riaz et al. | 2021 | FourierNet | 3 | 3 |
 | [`2021-vu-scnet`](2021-vu-scnet.yaml) | method | Vu et al. | 2021 | SCNet | 4 | 4 |
 | [`2021-zhang-k-net`](2021-zhang-k-net.yaml) | method | Zhang et al. | 2021 | K-Net | 6 | 6 |
 | [`2021-zhang-refinemask`](2021-zhang-refinemask.yaml) | method | Zhang et al. | 2021 | RefineMask | 8 | 8 |
