@@ -1,0 +1,65 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PersonLab: Person Pose Estimation and Instance Segmentation with a Bottom-Up, Part-Based, Geometric Embedding Model'
+  authors:
+  - George Papandreou
+  - Tyler Zhu
+  - Liang-Chieh Chen
+  - Spyros Gidaris
+  - Jonathan Tompson
+  - Kevin Murphy
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01264-9_17
+  arxiv: '1803.08225'
+  coverage: partial
+method: PersonLab
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: PersonLab (ResNet152)
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. ResNet-152 pretrained on ImageNet, multi-scale test. Printed as 0.687.
+  protocol_id: null
+  metric: ap
+  value: 68.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: PersonLab (ResNet101)
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. ResNet-101 pretrained on ImageNet, multi-scale test. Printed as 0.678.
+  protocol_id: null
+  metric: ap
+  value: 67.8
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: PersonLab (ResNet152)
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. ResNet-152 pretrained on ImageNet, single-scale test with larger side 1401. Printed as 0.665.
+  protocol_id: null
+  metric: ap
+  value: 66.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: PersonLab (ResNet101)
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. ResNet-101 pretrained on ImageNet, single-scale test with larger side 1401. Printed as 0.655.
+  protocol_id: null
+  metric: ap
+  value: 65.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: PersonLab (ResNet101)
+  protocol_stated: COCO val2017. Bottom-up. No extra data stated. ResNet-101 pretrained on ImageNet, single-scale test with larger side 1401, output stride 8. Printed as 0.665.
+  protocol_id: null
+  metric: ap
+  value: 66.5
+  source: Table 8
+  checked: false
+  notes: Row without imputed keypoints, which the paper prints in bold as the variant of its main keypoint results.
+notes: 'Read arXiv v1. The part on this topic is the keypoint task; the paper also reports person instance segmentation on COCO. The validation values are only in the ablations of the appendix, all with ResNet-101 and a single scale; the variant that the paper marks as its final one is recorded. Not recorded: the other input sizes and output strides, scoring and suppression variants, and the segmentation results. Only COCO data is used for training.'

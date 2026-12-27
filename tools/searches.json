@@ -55,6 +55,10 @@
     "query": "cat:cs.CV AND (ti:\"head pose\" OR ti:\"face pose\" OR abs:\"head pose estimation\")",
     "words": ["head pose", "face pose"]
   },
+  "human-pose-estimation": {
+    "query": "cat:cs.CV AND (ti:\"pose estimation\" OR ti:\"keypoint detection\" OR abs:\"human pose estimation\") AND (abs:COCO OR abs:CrowdPose)",
+    "words": ["human pose", "pose estimation", "keypoint", "crowdpose"]
+  },
   "image-captioning": {
     "query": "(cat:cs.CV OR cat:cs.CL OR cat:cs.AI) AND (abs:\"image captioning\" OR abs:NoCaps) AND (abs:\"language model\" OR abs:multimodal OR abs:\"vision-language\")",
     "words": ["captioning", "nocaps"]

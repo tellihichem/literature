@@ -1,0 +1,28 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Associative Embedding: End-to-End Learning for Joint Detection and Grouping'
+  authors:
+  - Alejandro Newell
+  - Zhiao Huang
+  - Jia Deng
+  year: 2017
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '1611.05424'
+  coverage: partial
+method: Associative Embedding
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. Four stacked hourglass modules, input 512 x 512, multi-scale test, refined with a single-person pose model trained on the same dataset, detection and grouping in one single-stage network. Printed as 0.655.
+  protocol_id: null
+  metric: ap
+  value: 65.5
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. The part on this topic is Section 4.1 on multi-person pose; Section 4.2 is about instance segmentation on PASCAL VOC. Not recorded: the result on COCO test-std, the ablation on test-dev without multi-scale test or without refinement (Table 4), the test on 500 held-out training images, and the AP on MPII Multi-Person.'

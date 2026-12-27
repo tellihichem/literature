@@ -1,0 +1,79 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'HigherHRNet: Scale-Aware Representation Learning for Bottom-Up Human Pose Estimation'
+  authors:
+  - Bowen Cheng
+  - Bin Xiao
+  - Jingdong Wang
+  - Honghui Shi
+  - Thomas S. Huang
+  - Lei Zhang
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00543
+  arxiv: '1908.10357'
+method: HigherHRNet
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/HRNet/Higher-HRNet-Human-Pose-Estimation
+weights: https://github.com/HRNet/Higher-HRNet-Human-Pose-Estimation
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: HigherHRNet (HRNet-W48)
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. COCO2017 test-dev, HRNet-W48 backbone, input size 640, flip test, multi-scale test, no refinement.
+  protocol_id: null
+  metric: ap
+  value: 70.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: HigherHRNet (HRNet-W48)
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. COCO2017 test-dev, HRNet-W48 backbone, input size 640, flip test, single-scale test, no refinement.
+  protocol_id: null
+  metric: ap
+  value: 68.4
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: HigherHRNet (HRNet-W32)
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. COCO2017 test-dev, HRNet-W32 backbone, input size 512, flip test, single-scale test, no refinement.
+  protocol_id: null
+  metric: ap
+  value: 66.4
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: HigherHRNet (HRNet-W48)
+  protocol_stated: COCO val2017. Bottom-up. No extra data stated. HRNet-W48 backbone, flip test, input size not printed in the table.
+  protocol_id: null
+  metric: ap
+  value: 69.9
+  source: Table 6
+  checked: false
+- dataset: COCO-Keypoints
+  method: HigherHRNet (HRNet-W32)
+  protocol_stated: COCO val2017. Bottom-up. No extra data stated. HRNet-W32 backbone, input size 512, flip test.
+  protocol_id: null
+  metric: ap
+  value: 67.1
+  source: Table 5
+  checked: false
+- dataset: CrowdPose
+  method: HigherHRNet-W48
+  protocol_stated: CrowdPose test set. Bottom-up. No extra data stated. HRNet-W48 backbone, trained on CrowdPose train and val, crop size 640 x 640, flip test, multi-scale test.
+  protocol_id: null
+  metric: ap
+  value: 67.6
+  source: Table 7
+  checked: false
+- dataset: CrowdPose
+  method: HigherHRNet-W48
+  protocol_stated: CrowdPose test set. Bottom-up. No extra data stated. HRNet-W48 backbone, trained on CrowdPose train and val, crop size 640 x 640, flip test, single-scale test.
+  protocol_id: null
+  metric: ap
+  value: 65.9
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v3. The comparison with other methods is on test-dev; the val2017 values come from the ablation tables, for the two models of the comparison only. Also reported and not recorded: the HRNet-W40 backbone, the HRNet-W32 model with inputs of 640 and 768, the bottom-up HRNet baseline, the ablations of the components, AP50, AP75, AP by size and by crowding level, and AR. Table 6 does not print the input size; its parameters and GFLOPs for HRNet-W48 are those of the model with input 640 in Table 1.'

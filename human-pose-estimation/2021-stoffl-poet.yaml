@@ -1,0 +1,27 @@
+schema: literature/1
+paper:
+  type: method
+  title: End-to-End Trainable Multi-Instance Pose Estimation with Transformers
+  authors:
+  - Lucas Stoffl
+  - Maxime Vidal
+  - Alexander Mathis
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2103.12115'
+method: POET
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. End-to-end transformer, POET-R50 with ResNet50 backbone at stride 32, initialized from ImageNet weights, 250 epochs, without multi-scale test.
+  protocol_id: null
+  metric: ap
+  value: 53.6
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. The model regresses the poses directly with a transformer, and Table 1 lists it in the group of the bottom-up methods. Also reported and not recorded: ablations of the loss with models trained at a maximum image size of 512 (Tables 2 and 3), whose captions do not name the split, plots on the COCO validation set, and results on MacaquePose.'

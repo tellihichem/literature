@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'The Center of Attention: Center-Keypoint Grouping via Attention for Multi-Person Pose Estimation'
+  authors:
+  - Guillem Brasó
+  - Nikita Kister
+  - Laura Leal-Taixé
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01164
+  arxiv: '2110.05132'
+method: CenterGroup
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/dvl-tum/center-group
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  protocol_stated: COCO val2017. Bottom-up. No extra data stated. HigherHRNet-W32, input 512 x 512, flip test, single scale, backbone and keypoint module pretrained as in HigherHRNet
+  protocol_id: null
+  metric: ap
+  value: 68.6
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. HigherHRNet-W48, input 640, flip test, multi-scale test, backbone and keypoint module pretrained as in HigherHRNet
+  protocol_id: null
+  metric: ap
+  value: 71.4
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. HigherHRNet-W32, input 512, flip test, multi-scale test, backbone and keypoint module pretrained as in HigherHRNet
+  protocol_id: null
+  metric: ap
+  value: 70.3
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. HigherHRNet-W48, input 640, flip test, single scale, backbone and keypoint module pretrained as in HigherHRNet
+  protocol_id: null
+  metric: ap
+  value: 69.6
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Bottom-up. No extra data stated. HigherHRNet-W32, input 512, flip test, single scale, backbone and keypoint module pretrained as in HigherHRNet
+  protocol_id: null
+  metric: ap
+  value: 67.6
+  source: Table 4
+  checked: false
+- dataset: CrowdPose
+  protocol_stated: CrowdPose test set. Bottom-up. No extra data stated. HigherHRNet-W48, trained on train and validation, flip test, multi-scale test, backbone and keypoint module pretrained as in HigherHRNet
+  protocol_id: null
+  metric: ap
+  value: 70.0
+  source: Table 5
+  checked: false
+- dataset: CrowdPose
+  protocol_stated: CrowdPose test set. Bottom-up. No extra data stated. HigherHRNet-W48, trained on train and validation, flip test, single scale, backbone and keypoint module pretrained as in HigherHRNet
+  protocol_id: null
+  metric: ap
+  value: 67.6
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. The value on val2017 comes from the ablation study, where the last row is the complete model. Table 6 of the supplement repeats the test-dev values with the input sizes. Also reported and not recorded: the other ablation rows and the runtime.'

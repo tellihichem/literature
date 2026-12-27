@@ -1,0 +1,60 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DirectPose: Direct End-to-End Multi-Person Pose Estimation'
+  authors:
+  - Zhi Tian
+  - Hao Chen
+  - Chunhua Shen
+  year: 2019
+  venue: null
+  doi: null
+  arxiv: '1911.07451'
+method: DirectPose
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: DirectPose (R-101)
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. ResNet-101 backbone, direct end-to-end, multi-scale test, ImageNet pretraining, 100 epochs.
+  protocol_id: null
+  metric: ap
+  value: 64.8
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: DirectPose (R-101)
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. ResNet-101 backbone, direct end-to-end, single-scale test, no flip test, ImageNet pretraining, 100 epochs.
+  protocol_id: null
+  metric: ap
+  value: 63.3
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: DirectPose (R-50)
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. ResNet-50 backbone, direct end-to-end, multi-scale test, ImageNet pretraining, 100 epochs.
+  protocol_id: null
+  metric: ap
+  value: 63.0
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: DirectPose (R-50)
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. ResNet-50 backbone, direct end-to-end, single-scale test, no flip test, ImageNet pretraining, 100 epochs.
+  protocol_id: null
+  metric: ap
+  value: 62.2
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: DirectPose (R-50)
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. Printed as minival, ResNet-50 backbone, direct end-to-end, ImageNet pretraining, 100 epochs.
+  protocol_id: null
+  metric: ap
+  value: 63.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. The comparison with other methods is on test-dev only; the minival value is the last row of the ablation in Table 3, the complete model with the long schedule. Not recorded: the other ablation rows of Tables 1 to 3, the variant with a person box branch in Table 4 (61.5 on minival) and its box AP, AP50, AP75 and AP by person size. No code link is printed.'

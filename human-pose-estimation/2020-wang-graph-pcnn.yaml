@@ -1,0 +1,71 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Graph-PCNN: Two Stage Human Pose Estimation with Graph Pose Refinement'
+  authors:
+  - Jian Wang
+  - Xiang Long
+  - Yuan Gao
+  - Errui Ding
+  - Shilei Wen
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58621-8_29
+  arxiv: '2007.10599'
+method: Graph-PCNN
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet backbone HR32, input 384 x 288, person detector with 56.4 AP, single model, flip test.
+  protocol_id: null
+  metric: ap
+  value: 77.2
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet backbone HR32, input 256 x 192, person detector with 56.4 AP, single model, flip test.
+  protocol_id: null
+  metric: ap
+  value: 76.2
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet backbone HR48, input 128 x 96, person detector with 56.4 AP, single model, flip test.
+  protocol_id: null
+  metric: ap
+  value: 72.8
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNet backbone R50, input 256 x 192, person detector with 56.4 AP, single model, flip test.
+  protocol_id: null
+  metric: ap
+  value: 72.6
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRNet backbone HR48, input 384 x 288, person detector with 60.9 AP, single model, flip test.
+  protocol_id: null
+  metric: ap
+  value: 76.8
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRNet backbone HR32, input 384 x 288, person detector with 60.9 AP, single model, flip test.
+  protocol_id: null
+  metric: ap
+  value: 76.4
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet backbone R152, input 384 x 288, person detector with 60.9 AP, single model, flip test.
+  protocol_id: null
+  metric: ap
+  value: 75.1
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. On val2017 the four best values of the two comparison tables are recorded. Also reported and not recorded: four more models at input 128 x 96 in Table 3, the ablation with ResNet-50, where input 384 x 288 has 73.6 AP, and the values of the first stage alone. The paper gives no value on val2017 for HR48 at the larger input sizes.'

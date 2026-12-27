@@ -1,0 +1,58 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DistilPose: Tokenized Pose Regression with Heatmap Distillation'
+  authors:
+  - Suhang Ye
+  - Yingyi Zhang
+  - Jie Hu
+  - Liujuan Cao
+  - Shengchuan Zhang
+  - Lei Shen
+  - Jun Wang
+  - Shouhong Ding
+  - Rongrong Ji
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.00215
+  arxiv: '2303.02455'
+method: DistilPose
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/yshMars/DistilPose
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: DistilPose-L
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Regression with heatmap distillation, HRNet-W48-stage3 backbone, input 256 x 192, detected boxes, person detector of SimpleBaselines with 56.4 AP, flip test, 300 epochs.
+  protocol_id: null
+  metric: ap
+  value: 74.4
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: DistilPose-S
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Regression with heatmap distillation, stemnet backbone, input 256 x 192, detected boxes, person detector of SimpleBaselines with 56.4 AP, flip test, 300 epochs.
+  protocol_id: null
+  metric: ap
+  value: 71.6
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: DistilPose-L
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Regression with heatmap distillation, HRNet-W48-stage3 backbone, input 256 x 192, detected boxes, person detector of SimpleBaselines with 60.9 AP, 300 epochs.
+  protocol_id: null
+  metric: ap
+  value: 73.7
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: DistilPose-S
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Regression with heatmap distillation, stemnet backbone, input 256 x 192, detected boxes, person detector of SimpleBaselines with 60.9 AP, 300 epochs.
+  protocol_id: null
+  metric: ap
+  value: 71.0
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the heatmap teacher model, ablation tables on COCO val, the simulated heatmaps added to Deeppose (Table 6), AP50, AP75, AP by size and the inference speed. Table 1 names the column mAP and Table 2 names it AP; the text defines one metric for both.'

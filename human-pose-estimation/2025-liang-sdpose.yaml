@@ -1,0 +1,31 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation'
+  authors:
+  - Shuang Liang
+  - Jing He
+  - Lejun Liao
+  - Chuanmeizhi Wang
+  - Guo Zhang
+  - Yingcong Chen
+  - Yuan Yuan
+  year: 2025
+  venue: null
+  doi: null
+  arxiv: '2509.24980'
+method: SDPose
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/T-S-Liang/SDPose-OOD
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Stable Diffusion v2 U-Net backbone, input 1024 x 768, person boxes from the detection file released with COCO, 40 epochs.
+  protocol_id: null
+  metric: ap
+  value: 81.2
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v4. The value is for the 17-keypoint body model with feature aggregation, and Table 1 prints the same number. Also reported and not recorded: the ablation rows, a variant on Stable Diffusion v1.5 with a single feature level, a ViTPose-H and a DINOv2-L baseline trained by the authors, HumanArt, COCO-OOD and COCO-WholeBody. The size of the backbone is 0.98B parameters in the tables and 0.95B in the supplementary text.'

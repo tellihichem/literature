@@ -1,0 +1,70 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Dite-HRNet: Dynamic Lightweight High-Resolution Network for Human Pose Estimation'
+  authors:
+  - Qun Li
+  - Ziyi Zhang
+  - Fu Xiao
+  - Feng Zhang
+  - Bir Bhanu
+  year: 2022
+  venue: International Joint Conference on Artificial Intelligence (IJCAI)
+  doi: 10.24963/ijcai.2022/153
+  arxiv: '2204.10762'
+method: Dite-HRNet
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/ZiyiZhang27/Dite-HRNet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: Dite-HRNet-30
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Lightweight network with 1.8M parameters, input 384 x 288, person detectors of SimpleBaseline, average with the flipped image, backbone without ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 71.5
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: Dite-HRNet-18
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Lightweight network with 1.1M parameters, input 384 x 288, person detectors of SimpleBaseline, average with the flipped image, backbone without ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 69.0
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: Dite-HRNet-30
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Lightweight network with 1.8M parameters, input 256 x 192, person detectors of SimpleBaseline, average with the flipped image, backbone without ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 68.3
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: Dite-HRNet-18
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Lightweight network with 1.1M parameters, input 256 x 192, person detectors of SimpleBaseline, average with the flipped image, backbone without ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 65.9
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: Dite-HRNet-30
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Lightweight network with 1.8M parameters, input 384 x 288, person detectors of SimpleBaseline, average with the flipped image. test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 70.6
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: Dite-HRNet-18
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Lightweight network with 1.1M parameters, input 384 x 288, person detectors of SimpleBaseline, average with the flipped image. test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 68.4
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: AP50, AP75, AP by person size, average recall, the ablations on COCO val2017, and PCKh on MPII.'

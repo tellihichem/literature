@@ -1,0 +1,21 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'RSPose: Ranking Based Losses for Human Pose Estimation'
+  authors:
+  - Muhammed Can Keles
+  - Bedrettin Cetinkaya
+  - Sinan Kalkan
+  - Emre Akbas
+  year: 2025
+  venue: null
+  doi: null
+  arxiv: '2511.13857'
+method: RSPose
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v1. The paper adds ranking losses to SimCC, ViTPose and HRNet and reports the average precision on the COCO val set (Tables 2 and 6) and on CrowdPose (Table 3), but it never says whether the person boxes are detected or ground truth, so no value is recorded. For CrowdPose the split is not named either. Also reported: PCK on MPII and a rank correlation between confidence and localization quality.'

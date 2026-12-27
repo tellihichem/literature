@@ -1,0 +1,46 @@
+schema: literature/1
+paper:
+  type: method
+  title: Online Knowledge Distillation for Efficient Pose Estimation
+  authors:
+  - Zheng Li
+  - Jingwen Ye
+  - Mingli Song
+  - Ying Huang
+  - Zhigeng Pan
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01153
+  arxiv: '2108.02092'
+method: OKDHP
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: 8-Stack HG
+  protocol_stated: COCO val2017. Top-down. No extra data stated. 8-Stack Hourglass network trained with online distillation, input 256 x 192, person detector with 56.4 AP.
+  protocol_id: null
+  metric: ap
+  value: 76.2
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  method: 4-Stack HG
+  protocol_stated: COCO val2017. Top-down. No extra data stated. 4-Stack Hourglass network trained with online distillation, input 256 x 192, person detector with 56.4 AP.
+  protocol_id: null
+  metric: ap
+  value: 74.8
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  method: 2-Stack HG
+  protocol_stated: COCO val2017. Top-down. No extra data stated. 2-Stack Hourglass network trained with online distillation, input 256 x 192, person detector with 56.4 AP.
+  protocol_id: null
+  metric: ap
+  value: 72.8
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. An online distillation that is added to the Hourglass network; the rows of Table 4 with OKDHP are recorded, the rows without it are the baselines. Also reported and not recorded: MPII with PCKh, AP50, AP75, AP by person size and average recall. The paper says that the code will be released and prints no link. The pretraining of the network is not stated.'

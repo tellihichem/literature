@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'YOLO-Pose: Enhancing YOLO for Multi Person Pose Estimation Using Object Keypoint Similarity Loss'
+  authors:
+  - Debapriya Maji
+  - Soyeb Nagori
+  - Manu Mathew
+  - Deepak Poddar
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+  doi: 10.1109/cvprw56347.2022.00297
+  arxiv: '2204.06806'
+method: YOLO-Pose
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/TexasInstruments/edgeai-yolov5
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: YOLOv5l6-pose
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. Darknet_csp-d53-l backbone, input 960, no test time augmentation, 300 epochs, compared with bottom-up methods
+  protocol_id: null
+  metric: ap
+  value: 69.4
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: YOLOv5m6-pose
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. Darknet_csp-d53-m backbone, input 960, no test time augmentation, 300 epochs, compared with bottom-up methods
+  protocol_id: null
+  metric: ap
+  value: 67.4
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: YOLOv5s6-pose
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. Darknet_csp-d53-s backbone, input 960, no test time augmentation, 300 epochs, compared with bottom-up methods
+  protocol_id: null
+  metric: ap
+  value: 63.8
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: YOLOv5l6-pose
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. Darknet_csp-d53-l backbone, input 960, no test time augmentation, 300 epochs, compared with bottom-up methods
+  protocol_id: null
+  metric: ap
+  value: 68.5
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: YOLOv5m6-pose
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. Darknet_csp-d53-m backbone, input 960, no test time augmentation, 300 epochs, compared with bottom-up methods
+  protocol_id: null
+  metric: ap
+  value: 66.6
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: YOLOv5s6-pose
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. Darknet_csp-d53-s backbone, input 960, no test time augmentation, 300 epochs, compared with bottom-up methods
+  protocol_id: null
+  metric: ap
+  value: 62.9
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The paper names its approach single shot and end-to-end, and compares it with bottom-up methods. Also reported and not recorded: ablations of the loss, of the input size (up to 1280 for the small model) and of the quantization, and a table of models with low complexity on val2017. The paper prints two code links, one for YOLOv5 and one for YOLOX; the first is recorded.'

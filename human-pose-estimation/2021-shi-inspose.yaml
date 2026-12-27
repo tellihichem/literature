@@ -1,0 +1,63 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'InsPose: Instance-Aware Networks for Single-Stage Multi-Person Pose Estimation'
+  authors:
+  - Dahu Shi
+  - Xing Wei
+  - Xiaodong Yu
+  - Wenming Tan
+  - Ye Ren
+  - Shiliang Pu
+  year: 2021
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3474085.3475447
+  arxiv: '2107.08982'
+method: InsPose
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/hikvision-research/opera
+weights: https://github.com/hikvision-research/opera
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: InsPose HRNet-w32
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. HRNet-w32, multi-scale test, 100 epochs.
+  protocol_id: null
+  metric: ap
+  value: 71.0
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: InsPose HRNet-w32
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. HRNet-w32, single-scale test without flipping, shorter side 800 pixels, 100 epochs.
+  protocol_id: null
+  metric: ap
+  value: 69.3
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: InsPose ResNet-101
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. ResNet-101, ImageNet pretrained, multi-scale test, 100 epochs.
+  protocol_id: null
+  metric: ap
+  value: 67.8
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: InsPose ResNet-101
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. ResNet-101, ImageNet pretrained, single-scale test without flipping, shorter side 800 pixels, 100 epochs.
+  protocol_id: null
+  metric: ap
+  value: 66.3
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: InsPose ResNet-50
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. ResNet-50, ImageNet pretrained, shorter side 800 pixels, 36 epochs.
+  protocol_id: null
+  metric: ap
+  value: 63.1
+  source: Table 1
+  checked: false
+notes: Read arXiv v3. On test-dev the two best backbones are recorded with both test scales; the ResNet-50 model (65.4 single scale, 67.1 multi-scale) is left out. The comparison with other methods is on test-dev only, so the val2017 value is the complete model of the ablation study, with ResNet-50 and a shorter schedule. The variant with an additional box head (62.5 on val2017), the other ablations, box AP and inference times are not recorded.
