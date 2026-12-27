@@ -47,6 +47,10 @@
     "query": "cat:cs.CV AND (ti:\"micro-expression\" OR ti:\"microexpression\" OR abs:\"micro-expression recognition\")",
     "words": ["micro-expression", "microexpression"]
   },
+  "temporal-action-localization": {
+    "query": "cat:cs.CV AND (ti:\"temporal action localization\" OR ti:\"temporal action detection\" OR abs:\"temporal action localization\" OR abs:\"temporal action detection\") AND (abs:THUMOS OR abs:THUMOS14 OR abs:ActivityNet)",
+    "words": ["temporal action"]
+  },
   "facial-valence-arousal-estimation": {
     "query": "cat:cs.CV AND ((ti:valence AND ti:arousal) OR abs:\"valence-arousal estimation\" OR abs:\"valence and arousal estimation\")",
     "words": ["valence", "arousal"]

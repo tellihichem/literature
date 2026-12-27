@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: Bottom-Up Temporal Action Localization with Mutual Regularization
+  authors:
+  - Peisen Zhao
+  - Lingxi Xie
+  - Chen Ju
+  - Ya Zhang
+  - Yanfeng Wang
+  - Qi Tian
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58598-3_32
+  arxiv: '2002.07358'
+method: IntraC&InterC
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/PeisenZhao/Bottom-Up-TAL-with-MR
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. Two-stream features, class scores of UntrimmedNet.'
+  protocol_id: null
+  metric: map
+  value: 45.4
+  source: Table 3
+  checked: false
+- dataset: THUMOS14
+  method: PGCN + IntraC&InterC
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. Two-stream features, proposals of BSN with the two consistency losses.'
+  protocol_id: null
+  metric: map
+  value: 50.1
+  source: Table 7
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. Features: I3D. Two-stream features, video-level classification results of the CUHK, ETHZ and SIAT submission to the ActivityNet challenge 2017.'
+  protocol_id: null
+  metric: map
+  value: 43.47
+  source: Table 5
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: I3D. Two-stream features, video-level classification results of the CUHK, ETHZ and SIAT submission to the ActivityNet challenge 2017.'
+  protocol_id: null
+  metric: map
+  value: 30.12
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v3. The paper calls its own model only Ours; the method here is named after its two consistency losses. Also reported and not recorded: the other single thresholds, average recall and AUC of the proposals, the losses in TSA-Net (average recall only) and results with oracle ranks or labels. No mean over thresholds is printed for THUMOS14.'

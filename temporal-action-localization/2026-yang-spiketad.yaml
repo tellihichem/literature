@@ -1,0 +1,92 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SpikeTAD: Spiking Neural Networks for End-to-End Temporal Action Detection'
+  authors:
+  - Min Yang
+  - Mi Zhou
+  - Limin Wang
+  year: 2026
+  venue: Pattern Recognition
+  doi: 10.1016/j.patcog.2026.113672
+  arxiv: '2606.12033'
+method: SpikeTAD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/MCG-NJU/SpikeTAD
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: SpikeTAD (T=4)
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: ViT-S. RGB only, spiking network converted from the trained ANN, 4 time steps in the backbone, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 67.0
+  source: Table 2
+  checked: false
+- dataset: THUMOS14
+  method: SpikeTAD (T=4)
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: ViT-S. RGB only, spiking network converted from the trained ANN, 4 time steps in the backbone, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 64.0
+  source: Table 2
+  checked: false
+- dataset: THUMOS14
+  method: SpikeTAD (T=8)
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: ViT-S. RGB only, spiking network converted from the trained ANN, 8 time steps in the backbone, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 70.0
+  source: Table 2
+  checked: false
+- dataset: THUMOS14
+  method: SpikeTAD (T=8)
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: ViT-S. RGB only, spiking network converted from the trained ANN, 8 time steps in the backbone, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 66.5
+  source: Table 2
+  checked: false
+- dataset: THUMOS14
+  method: SpikeTAD (T=16)
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: ViT-S. RGB only, spiking network converted from the trained ANN, 16 time steps in the backbone, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 70.5
+  source: Table 2
+  checked: false
+- dataset: THUMOS14
+  method: SpikeTAD (T=16)
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: ViT-S. RGB only, spiking network converted from the trained ANN, 16 time steps in the backbone, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 67.2
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  method: SpikeTAD (T=4)
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: ViT-S. RGB only, spiking network converted from the trained ANN, 4 time steps in the backbone, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 55.26
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  method: SpikeTAD (T=8)
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: ViT-S. RGB only, spiking network converted from the trained ANN, 8 time steps in the backbone, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 55.87
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  method: SpikeTAD (T=16)
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: ViT-S. RGB only, spiking network converted from the trained ANN, 16 time steps in the backbone, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 56.04
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Table 2 also has an average on ActivityNet-1.3 (36.53, 37.05 and 37.42 for 4, 8 and 16 time steps), but the paper never states its tIoU thresholds, so it is not recorded. Also not recorded: the ANN version before the conversion (69.7 and 67.1 on THUMOS14, 55.83 at tIoU 0.5 on ActivityNet-1.3), the ANN baseline, the ablations, the energy values, and the means over five runs with 16 time steps (70.36 and 67.16 on THUMOS14). The drops against the baseline that the text gives for eight time steps (0.9 and 0.65) do not match Table 2.'

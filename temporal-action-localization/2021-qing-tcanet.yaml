@@ -1,0 +1,34 @@
+schema: literature/1
+paper:
+  type: method
+  title: Temporal Context Aggregation Network for Temporal Action Proposal Refinement
+  authors:
+  - Zhiwu Qing
+  - Haisheng Su
+  - Weihao Gan
+  - Dongliang Wang
+  - Wei Wu
+  - Xiang Wang
+  - Yu Qiao
+  - Junjie Yan
+  - Changxin Gao
+  - Nong Sang
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00055
+  arxiv: '2103.13141'
+method: TCANet
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream network. RGB and optical flow, class scores of UntrimmedNet, score fusion of BMN and TCANet, proposals of BMN.'
+  protocol_id: null
+  metric: map
+  value: 44.6
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. Table 3 prints the thresholds on THUMOS14 from 0.7 down to 0.3 and no mean. Also reported and not recorded: HACS, AR@AN and AUC of the proposals, and all ablations, which are on HACS. The paper lists the training, validation and testing videos of ActivityNet-v1.3; the caption of Table 2 with the mAP on ActivityNet-v1.3 and the text on it do not name the evaluated set, so these values are not recorded. Only Table 5, with the proposal results, is marked with (val).'

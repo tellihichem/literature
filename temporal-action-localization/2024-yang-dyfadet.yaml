@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DyFADet: Dynamic Feature Aggregation for Temporal Action Detection'
+  authors:
+  - Le Yang
+  - Ziwei Zheng
+  - Yizeng Han
+  - Hao Cheng
+  - Shiji Song
+  - Gao Huang
+  - Fan Li
+  year: 2024
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-72952-2_18
+  arxiv: '2407.03197'
+method: DyFADet
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/yangle15/DyFADet-pytorch
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. Two-stream I3D.'
+  protocol_id: null
+  metric: map
+  value: 72.7
+  source: Table 2
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. Two-stream I3D.'
+  protocol_id: null
+  metric: map
+  value: 69.2
+  source: Table 2
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: VideoMAEv2-giant.'
+  protocol_id: null
+  metric: map
+  value: 70.5
+  source: Table 3
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: VideoMAEv2-giant and optical flow.'
+  protocol_id: null
+  metric: map
+  value: 71.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. Table 3 (VideoMAEv2-giant features) has a column with the head 0.55 between 0.3 and 0.7, so no value at tIoU 0.5 is recorded for its two rows. Table 2 also reports ActivityNet-1.3 with R(2+1)D (TSP) features and external classification scores; the paper speaks of 4,926 videos for tests and does not name the validation set, so these values are not recorded. Also reported and not recorded: the other thresholds, the ablations, HACS, Epic-Kitchen 100, Ego4D-MQ1.0 and FineAction.'

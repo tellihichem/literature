@@ -1,0 +1,27 @@
+schema: literature/1
+paper:
+  type: method
+  title: Single Shot Temporal Action Detection
+  authors:
+  - Tianwei Lin
+  - Xu Zhao
+  - Zheng Shou
+  year: 2017
+  venue: Proceedings of the 25th ACM international conference on Multimedia
+  doi: 10.1145/3123266.3123343
+  arxiv: '1710.06236'
+method: SSAD
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream network and C3D. RGB and optical flow, snippet-level action scores of the classifiers as features.'
+  protocol_id: null
+  metric: map
+  value: 24.6
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. No mean over several thresholds is printed. Also reported and not recorded: THUMOS14 at tIoU 0.1 to 0.4, the ablations on the action classifiers, the network and the post-processing, and MEXaction2.'

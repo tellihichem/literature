@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: Exploring Temporal Preservation Networks for Precise Temporal Action Localization
+  authors:
+  - Ke Yang
+  - Peng Qiao
+  - Dongsheng Li
+  - Shaohe Lv
+  - Yong Dou
+  year: 2018
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v32i1.12234
+  arxiv: '1708.03280'
+method: TPC network
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: TPC + S-CNN
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: C3D. Proposals of S-CNN, backbone pretrained on Sports-1M.'
+  protocol_id: null
+  metric: map
+  value: 25.3
+  source: Table 3
+  checked: false
+- dataset: THUMOS14
+  method: TPC + FGM
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: C3D. Frame grouping method (FGM) on the frame-level predictions, backbone pretrained on Sports-1M.'
+  protocol_id: null
+  metric: map
+  value: 28.2
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Table 3 has the thresholds 0.3 to 0.7 and no mean. Also reported and not recorded: the frame-level mAP (49.5 for the full model in Table 2) and the ablation variants that use the new filters in only one or two layers. The paper announces code and models without a link.'

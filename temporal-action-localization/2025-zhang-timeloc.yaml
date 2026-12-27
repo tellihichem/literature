@@ -1,0 +1,24 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TimeLoc: A Unified End-to-End Framework for Precise Timestamp Localization in Long Videos'
+  authors:
+  - Chen-Lin Zhang
+  - Lin Sui
+  - Shuming Liu
+  - Fangzhou Mu
+  - Zhangcheng Wang
+  - Bernard Ghanem
+  year: 2025
+  venue: null
+  doi: null
+  arxiv: '2503.06526'
+  coverage: partial
+method: TimeLoc
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/sming256/TimeLoc
+weights: https://github.com/sming256/TimeLoc
+tysirai_model: null
+results: []
+notes: Read arXiv v1. The part on temporal action localization is Section 4.3.1 with Tables 1 and 15; the paper also covers temporal grounding, moment retrieval and event boundary detection. Values on THUMOS14 for end-to-end training with VideoMAE-B and VideoMAE-L at two resolutions are printed and not recorded, because the paper gives 413 videos for the dataset and does not name the split that is tested. EPIC-Kitchens 100 is also reported and not recorded.

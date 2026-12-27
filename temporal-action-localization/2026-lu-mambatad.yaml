@@ -1,0 +1,80 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MambaTAD: When State-Space Models Meet Long-Range Temporal Action Detection'
+  authors:
+  - Hui Lu
+  - Yi Yu
+  - Shijian Lu
+  - Deepu Rajan
+  - Boon Poh Ng
+  - Alex C. Kot
+  - Xudong Jiang
+  year: 2026
+  venue: IEEE Transactions on Multimedia
+  doi: 10.1109/tmm.2026.3676839
+  arxiv: '2511.17929'
+method: MambaTAD
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. RGB and optical flow.'
+  protocol_id: null
+  metric: map
+  value: 74.1
+  source: Table I
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. RGB and optical flow.'
+  protocol_id: null
+  metric: map
+  value: 69.9
+  source: Table I
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: InternVideo-6B. Single-stream features, IV6B in the table.'
+  protocol_id: null
+  metric: map
+  value: 78.3
+  source: Table I
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: InternVideo-6B. Single-stream features, IV6B in the table.'
+  protocol_id: null
+  metric: map
+  value: 73.9
+  source: Table I
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: VideoMAE-L. The backbone is frozen except the adapter.'
+  protocol_id: null
+  metric: map
+  value: 78.0
+  source: Table II
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: VideoMAE-L. The backbone is frozen except the adapter.'
+  protocol_id: null
+  metric: map
+  value: 74.3
+  source: Table II
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: VideoMAE-H. The backbone is frozen except the adapter.'
+  protocol_id: null
+  metric: map
+  value: 78.8
+  source: Table II
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: VideoMAE-H. The backbone is frozen except the adapter.'
+  protocol_id: null
+  metric: map
+  value: 74.7
+  source: Table II
+  checked: false
+notes: Read arXiv v2. ActivityNet-1.3 values are printed in Tables I and II and are not recorded, because the paper lists training, validation and test videos and does not say which split the values come from. Table VI also gives an average mAP on THUMOS14 with VideoMAE-B, without the value at tIoU 0.5; it is not recorded. MultiThumos, HACS-Segment and FineAction are reported and not recorded.

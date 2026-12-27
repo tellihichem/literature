@@ -138,6 +138,10 @@ datasets:
     note: Flickr30k captioning, CIDEr in points as printed (cider); the split is in protocol_stated; no card in the catalog yet
   - name: Charades-STA
     note: Charades-STA, video temporal grounding of sentences, recall at rank 1 at an IoU threshold (accuracy, in percent) and mean IoU (miou, in percent); which one is in protocol_stated; no card in the catalog yet
+  - name: THUMOS14
+    note: THUMOS14, temporal action localization with 20 classes; mean average precision on the test set; the temporal IoU thresholds and the features in protocol_stated; no card in the catalog yet
+  - name: ActivityNet-1.3
+    note: ActivityNet 1.3, temporal action localization with 200 classes; mean average precision on the validation set; the temporal IoU thresholds and the features in protocol_stated; no card in the catalog yet
   - name: OULU-NPU
     note: OULU-NPU, videos of live faces and of print and replay attacks recorded with six mobile phones, with four protocols (APCER, BPCER and ACER in percent); the protocol, or the training datasets of a cross-dataset test, is in protocol_stated; no card in the catalog yet
   - name: CASIA-FASD

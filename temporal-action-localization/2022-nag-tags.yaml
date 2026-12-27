@@ -1,0 +1,49 @@
+schema: literature/1
+paper:
+  type: method
+  title: Proposal-Free Temporal Action Detection via Global Segmentation Mask Learning
+  authors:
+  - Sauradip Nag
+  - Xiatian Zhu
+  - Yi-Zhe Song
+  - Tao Xiang
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-20062-5_37
+  arxiv: '2207.06580'
+method: TAGS
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/sauradip/TAGS
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. RGB and optical flow. I3D pretrained on Kinetics.'
+  protocol_id: null
+  metric: map
+  value: 57.0
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. RGB and optical flow. I3D pretrained on Kinetics.'
+  protocol_id: null
+  metric: map
+  value: 52.8
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream model. RGB and optical flow. Fine-tuned two-stream model.'
+  protocol_id: null
+  metric: map
+  value: 46.5
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: two-stream model. RGB and optical flow. Fine-tuned two-stream model.'
+  protocol_id: null
+  metric: map
+  value: 44.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Table 1 also has mAP values on ActivityNet v1.3; they are not recorded because the paper names a training, a validation and a testing subset and does not say which one is used for the evaluation. Also not recorded: mAP at the other single thresholds and the ablations on ActivityNet, one of them with UntrimmedNet as external classifier.'

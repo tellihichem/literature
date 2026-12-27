@@ -1,0 +1,91 @@
+schema: literature/1
+paper:
+  type: method
+  title: Class Semantics-based Attention for Action Detection
+  authors:
+  - Deepak Sridhar
+  - Niamul Quader
+  - Srikanth Muralidharan
+  - Yaoxin Li
+  - Peng Dai
+  - Juwei Lu
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01348
+  arxiv: '2109.02613'
+method: CSA
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: BMN-CSA
+  protocol_stated: 'Test set. tIoU 0.5. Features: TSN. Class scores of UntrimmedNets.'
+  protocol_id: null
+  metric: map
+  value: 49.2
+  source: Table 1
+  checked: false
+  notes: The paper calls the 213 evaluation videos validation videos; they are the test videos of THUMOS14.
+- dataset: THUMOS14
+  method: BMN-CSA
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: TSN. Class scores of UntrimmedNets.'
+  protocol_id: null
+  metric: map
+  value: 47.5
+  source: Table 1
+  checked: false
+  notes: The paper calls the 213 evaluation videos validation videos; they are the test videos of THUMOS14.
+- dataset: THUMOS14
+  method: GTAD-CSA
+  protocol_stated: 'Test set. tIoU 0.5. Features: TSN. Class scores of UntrimmedNets.'
+  protocol_id: null
+  metric: map
+  value: 44.0
+  source: Table 1
+  checked: false
+  notes: The paper calls the 213 evaluation videos validation videos; they are the test videos of THUMOS14.
+- dataset: THUMOS14
+  method: GTAD-CSA
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: TSN. Class scores of UntrimmedNets.'
+  protocol_id: null
+  metric: map
+  value: 42.6
+  source: Table 1
+  checked: false
+  notes: The paper calls the 213 evaluation videos validation videos; they are the test videos of THUMOS14.
+- dataset: ActivityNet-1.3
+  method: BMN-CSA (TSP)
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSP. Class scores of the CUHK classifier.'
+  protocol_id: null
+  metric: map
+  value: 52.64
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  method: GTAD-CSA
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSN. Class scores of the CUHK classifier.'
+  protocol_id: null
+  metric: map
+  value: 51.88
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  method: BMN-CSA-Trans
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSN. Class scores of the CUHK classifier. With Transformer self-attention in the encoder.'
+  protocol_id: null
+  metric: map
+  value: 52.03
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  method: BMN-CSA-SE
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSN. Class scores of the CUHK classifier. With SE attention in the encoder.'
+  protocol_id: null
+  metric: map
+  value: 52.45
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. CSA is an attention module added to existing detectors; the rows with the module are recorded, except BMN-CSA and DBG-CSA with TSN features on ActivityNet v1.3, which have a lower printed average and are left out because of the limit of four. Also reported and not recorded: the baselines without the module, the other single thresholds, the average recall and the ablations. The average mAP on ActivityNet v1.3 is not recorded, because the paper does not write which thresholds it covers. The paper calls the 213 evaluation videos of THUMOS14 validation videos.'

@@ -1,0 +1,30 @@
+schema: literature/1
+paper:
+  type: method
+  title: Precise Temporal Action Localization by Evolving Temporal Proposals
+  authors:
+  - Haonan Qiu
+  - Yingbin Zheng
+  - Hao Ye
+  - Yao Lu
+  - Feng Wang
+  - Liang He
+  year: 2018
+  venue: Proceedings of the 2018 ACM on International Conference on Multimedia Retrieval
+  doi: 10.1145/3206025.3206029
+  arxiv: '1804.04803'
+method: ETP
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: Inception V3. RGB and optical flow. Backbone pretrained on Kinetics, the paper writes Kinetics. ResNet-34 for the actionness scores.'
+  protocol_id: null
+  metric: map
+  value: 34.2
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: mAP at tIoU 0.3, 0.4, 0.6 and 0.7, the AP of each class, and the ablations with one modality. The paper prints no mean over the thresholds.'

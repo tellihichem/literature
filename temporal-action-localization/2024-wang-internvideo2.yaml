@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'InternVideo2: Scaling Foundation Models for Multimodal Video Understanding'
+  authors:
+  - Yi Wang
+  - Kunchang Li
+  - Xinhao Li
+  - Jiashuo Yu
+  - Yinan He
+  - Chenting Wang
+  - Guo Chen
+  - Baoqi Pei
+  - Ziang Yan
+  - Rongkun Zheng
+  - Jilan Xu
+  - Zun Wang
+  - Yansong Shi
+  - Tianxiang Jiang
+  - Songze Li
+  - Hongjie Zhang
+  - Yifei Huang
+  - Yu Qiao
+  - Yali Wang
+  - Limin Wang
+  year: 2024
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-73013-9_23
+  arxiv: '2403.15377'
+  coverage: partial
+method: InternVideo2
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/OpenGVLab/InternVideo/tree/main/InternVideo2
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v4. Only Section 5.1.2 and Appendix C.1 are about temporal action localization: frozen InternVideo2 features (1B and 6B) with an ActionFormer head. Table 7 and Table 23 print only an average mAP on THUMOS14, ActivityNet, HACS Segment and FineAction; the paper names neither the thresholds of this average nor the test split nor the version of ActivityNet, so nothing is recorded. No mAP at tIoU 0.5 is given.'

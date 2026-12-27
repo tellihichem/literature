@@ -1,0 +1,43 @@
+schema: literature/1
+paper:
+  type: method
+  title: Fast Learning of Temporal Action Proposal via Dense Boundary Generator
+  authors:
+  - Chuming Lin
+  - Jian Li
+  - Yabiao Wang
+  - Ying Tai
+  - Donghao Luo
+  - Zhipeng Cui
+  - Chengjie Wang
+  - Jilin Li
+  - Feiyue Huang
+  - Rongrong Ji
+  year: 2020
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v34i07.6815
+  arxiv: '1911.04127'
+method: DBG
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/TencentYoutuResearch/ActionDetection-DBG
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: DBG + SCNN-cls
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream network. RGB and optical flow. Class scores of SCNN.'
+  protocol_id: null
+  metric: map
+  value: 32.9
+  source: Table 7
+  checked: false
+- dataset: THUMOS14
+  method: DBG + UNet
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream network. RGB and optical flow. Class scores of UntrimmedNet.'
+  protocol_id: null
+  metric: map
+  value: 39.8
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v1. DBG makes proposals, and the detection results come from the proposals with a classifier. No mean over the thresholds is printed for THUMOS14. No detection mAP is reported for ActivityNet-1.3. Also reported and not recorded: AR@AN and AUC of the proposals on both datasets.'

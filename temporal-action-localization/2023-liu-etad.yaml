@@ -1,0 +1,70 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ETAD: Training Action Detection End to End on a Laptop'
+  authors:
+  - Shuming Liu
+  - Mengmeng Xu
+  - Chen Zhao
+  - Xu Zhao
+  - Bernard Ghanem
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+  doi: 10.1109/cvprw59228.2023.00476
+  arxiv: '2205.07134'
+method: ETAD
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: ETAD
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: I3D. Two-stream I3D, video-level classification scores of UntrimmedNet.'
+  protocol_id: null
+  metric: map
+  value: 56.17
+  source: Table 2
+  checked: false
+- dataset: THUMOS14
+  method: ActionFormer + ETAD
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: Video Swin-T. RGB only, ActionFormer detector trained end to end with the gradient sampling of ETAD.'
+  protocol_id: null
+  metric: map
+  value: 57.28
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  method: ETAD
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: TSM-ResNet50. RGB only, class scores of the CUHK & ETHZ & SIAT classifier (2017).'
+  protocol_id: null
+  metric: map
+  value: 53.79
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: ETAD
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. End-to-end training: TSM-ResNet50. RGB only, class scores of the CUHK & ETHZ & SIAT classifier (2017).'
+  protocol_id: null
+  metric: map
+  value: 36.79
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: ETAD
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: R(2+1)D-34 (TSP). RGB only, class scores of the CUHK & ETHZ & SIAT classifier (2017).'
+  protocol_id: null
+  metric: map
+  value: 55.49
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: ETAD
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. End-to-end training: R(2+1)D-34 (TSP). RGB only, class scores of the CUHK & ETHZ & SIAT classifier (2017).'
+  protocol_id: null
+  metric: map
+  value: 38.25
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. The THUMOS14 table prints no mean over the thresholds, so only the values at tIoU 0.5 are recorded there. Also reported and not recorded: the other single thresholds, results on HACS, and ablations on both datasets, among them SlowOnly and TSM encoders with RGB on THUMOS14 (Table 11). The first two stages of the video encoder stay frozen in the end-to-end training.'

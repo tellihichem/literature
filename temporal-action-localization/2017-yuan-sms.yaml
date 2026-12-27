@@ -1,0 +1,28 @@
+schema: literature/1
+paper:
+  type: method
+  title: Temporal Action Localization by Structured Maximal Sums
+  authors:
+  - Zehuan Yuan
+  - Jonathan C. Stroud
+  - Tong Lu
+  - Jia Deng
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.342
+  arxiv: '1704.04671'
+method: SMS
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: VGG. RGB and optical flow. Two-stream network, spatial stream pretrained on ImageNet and motion stream on UCF101. Videos filtered by the class scores of action recognition models.'
+  protocol_id: null
+  metric: map
+  value: 17.8
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. SMS stands for structured maximal sums, the name of the inference algorithm. Also reported and not recorded: the thresholds 0.1 to 0.4, the average precision of each class and the ablations. No mean over the thresholds is printed, and THUMOS14 is the only dataset.'

@@ -1,0 +1,84 @@
+schema: literature/1
+paper:
+  type: method
+  title: Two-Stream Region Convolutional 3D Network for Temporal Activity Detection
+  authors:
+  - Huijuan Xu
+  - Abir Das
+  - Kate Saenko
+  year: 2019
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2019.2921539
+  arxiv: '1906.02182'
+method: Two-stream R-C3D
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: Two-stream R-C3D (Concat)
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: C3D. RGB and optical flow, C3D initialized from Sports-1M and UCF101 weights.'
+  protocol_id: null
+  metric: map
+  value: 33.1
+  source: Table II
+  checked: false
+- dataset: THUMOS14
+  method: Two-stream R-C3D (Sum)
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: C3D. RGB and optical flow, C3D initialized from Sports-1M and UCF101 weights.'
+  protocol_id: null
+  metric: map
+  value: 33.4
+  source: Table II
+  checked: false
+- dataset: THUMOS14
+  method: Single-stream R-C3D + OHEM
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: C3D. RGB only, C3D initialized from Sports-1M and UCF101 weights.'
+  protocol_id: null
+  metric: map
+  value: 35.8
+  source: Table II
+  checked: false
+- dataset: THUMOS14
+  method: Two-stream R-C3D (Sum) + OHEM
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: C3D. RGB and optical flow, C3D initialized from Sports-1M and UCF101 weights.'
+  protocol_id: null
+  metric: map
+  value: 36.1
+  source: Table II
+  checked: false
+- dataset: ActivityNet-1.3
+  method: Two-stream R-C3D (Concat)
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: C3D. RGB and optical flow, C3D initialized from Sports-1M weights fine-tuned on ActivityNet, first two convolutional layers frozen.'
+  protocol_id: null
+  metric: map
+  value: 25.8
+  source: Table V
+  checked: false
+- dataset: ActivityNet-1.3
+  method: Two-stream R-C3D (Sum)
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: C3D. RGB and optical flow, C3D initialized from Sports-1M weights fine-tuned on ActivityNet, first two convolutional layers frozen.'
+  protocol_id: null
+  metric: map
+  value: 26.5
+  source: Table V
+  checked: false
+- dataset: ActivityNet-1.3
+  method: Single-stream R-C3D + OHEM
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: C3D. RGB only, C3D initialized from Sports-1M weights fine-tuned on ActivityNet, first two convolutional layers frozen.'
+  protocol_id: null
+  metric: map
+  value: 27.7
+  source: Table V
+  checked: false
+- dataset: ActivityNet-1.3
+  method: Single-stream R-C3D + OHEM
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. End-to-end training: C3D. RGB only, C3D initialized from Sports-1M weights fine-tuned on ActivityNet, first two convolutional layers frozen.'
+  protocol_id: null
+  metric: map
+  value: 15.4
+  source: Table VI
+  checked: false
+notes: 'Read arXiv v1. The rows of the single-stream R-C3D without hard example mining are cited from the earlier conference paper of the authors and are left out. Also reported and not recorded: THUMOS14 at tIoU 0.1 to 0.4, the ActivityNet 1.3 test server, the proposal AUC and Charades. THUMOS14 has no mean over thresholds. The average mAP on ActivityNet 1.3 is printed only for the single-stream models.'

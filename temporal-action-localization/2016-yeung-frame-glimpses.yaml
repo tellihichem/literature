@@ -1,0 +1,28 @@
+schema: literature/1
+paper:
+  type: method
+  title: End-to-end Learning of Action Detection from Frame Glimpses in Videos
+  authors:
+  - Serena Yeung
+  - Olga Russakovsky
+  - Greg Mori
+  - Li Fei-Fei
+  year: 2016
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2016.293
+  arxiv: '1511.06984'
+method: Frame Glimpses
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: VGG-16. fc7 features of single frames, network fine-tuned on the dataset, test videos first filtered by video-level class probabilities.'
+  protocol_id: null
+  metric: map
+  value: 17.1
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. The paper gives its model no name (Ours); the name here comes from the title. Also reported and not recorded: THUMOS14 at IoU 0.1 to 0.4, the ablation models, and mAP at IoU 0.5 on the Sports and the Work subset of the ActivityNet validation set, which are parts of the dataset without a stated version. No mean over thresholds is printed.'

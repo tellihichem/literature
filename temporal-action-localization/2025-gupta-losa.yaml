@@ -1,0 +1,79 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'LoSA: Long-Short-range Adapter for Scaling End-to-End Temporal Action Localization'
+  authors:
+  - Akshita Gupta
+  - Gaurav Mittal
+  - Ahmed Magooda
+  - Ye Yu
+  - Graham W. Taylor
+  - Mei Chen
+  year: 2025
+  venue: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+  doi: 10.1109/wacv61041.2025.00210
+  arxiv: '2404.01282'
+method: LoSA
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: SlowFast-101. RGB only, adapters beside the backbone.'
+  protocol_id: null
+  metric: map
+  value: 61.2
+  source: Table 3 (a)
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: SlowFast-101. RGB only, adapters beside the backbone.'
+  protocol_id: null
+  metric: map
+  value: 58.2
+  source: Table 3 (a)
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: VideoMAEv2 (ViT-Base). RGB only, adapters beside the backbone, ActionFormer head.'
+  protocol_id: null
+  metric: map
+  value: 70.2
+  source: Table 3 (a)
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: VideoMAEv2 (ViT-Base). RGB only, adapters beside the backbone, ActionFormer head.'
+  protocol_id: null
+  metric: map
+  value: 67.3
+  source: Table 3 (a)
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: VideoMAEv2 (ViT-g). RGB only, adapters beside the backbone, ActionFormer head.'
+  protocol_id: null
+  metric: map
+  value: 74.5
+  source: Table 3 (a)
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: VideoMAEv2 (ViT-g). RGB only, adapters beside the backbone, ActionFormer head.'
+  protocol_id: null
+  metric: map
+  value: 71.0
+  source: Table 3 (a)
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: VideoMAEv2 (ViT-Base). RGB only, adapters beside the backbone, ActionFormer head.'
+  protocol_id: null
+  metric: map
+  value: 57.7
+  source: Table 3 (b)
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: VideoMAEv2 (ViT-g). RGB only, adapters beside the backbone, ActionFormer head.'
+  protocol_id: null
+  metric: map
+  value: 58.5
+  source: Table 3 (b)
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the other thresholds, the head-only baselines and the ablations on THUMOS14. Table 3 (b) also prints an average mAP on ActivityNet v1.3 for both models; the paper does not say which thresholds it covers, so it is not recorded. The paper does not say if class scores of an external classifier are used on ActivityNet v1.3.'

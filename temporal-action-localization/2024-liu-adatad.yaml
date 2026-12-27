@@ -1,0 +1,21 @@
+schema: literature/1
+paper:
+  type: method
+  title: End-to-End Temporal Action Detection with 1B Parameters Across 1000 Frames
+  authors:
+  - Shuming Liu
+  - Chen-Lin Zhang
+  - Chen Zhao
+  - Bernard Ghanem
+  year: 2024
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52733.2024.01759
+  arxiv: '2311.17241'
+method: AdaTAD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/sming256/AdaTAD
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v2. Table 2 reports the mAP of eight AdaTAD models on ActivityNet-1.3 and THUMOS14, but the paper never says on which split of these two datasets the models are tested, so no value is recorded. The paper also reports EPIC-Kitchens 100 and Ego4D-MQ, where it names the validation set; both are other datasets.

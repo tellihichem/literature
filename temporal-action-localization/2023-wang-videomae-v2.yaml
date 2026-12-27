@@ -1,0 +1,26 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'VideoMAE V2: Scaling Video Masked Autoencoders with Dual Masking'
+  authors:
+  - Limin Wang
+  - Bingkun Huang
+  - Zhiyu Zhao
+  - Zhan Tong
+  - Yinan He
+  - Yi Wang
+  - Yali Wang
+  - Yu Qiao
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.01398
+  arxiv: '2303.16727'
+  coverage: partial
+method: VideoMAE V2
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v2. The part on temporal action detection is Table 6 (g) and (h) with Appendix D.3.3, where the pretrained features replace those of ActionFormer. One average mAP on THUMOS14 is printed and not recorded, because the paper names neither the test split nor the tIoU thresholds of the average, and gives no value at tIoU 0.5. FineAction is also reported and not recorded.

@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'UniMD: Towards Unifying Moment Retrieval and Temporal Action Detection'
+  authors:
+  - Yingsen Zeng
+  - Yujie Zhong
+  - Chengjian Feng
+  - Lin Ma
+  year: 2024
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-72952-2_17
+  arxiv: '2404.04933'
+  coverage: partial
+method: UniMD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/yingsen1/UniMD
+weights: null
+tysirai_model: null
+results:
+- dataset: ActivityNet-1.3
+  method: UniMD+Sync.
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSP. Score fusion with external classification scores (solution 2, averaged text embeddings of all category names), trained together with moment retrieval on ActivityNet-Caption, synchronized task sampling.'
+  protocol_id: null
+  metric: map
+  value: 58.21
+  source: Table 4
+  checked: false
+- dataset: ActivityNet-1.3
+  method: UniMD+Sync.
+  protocol_stated: 'Validation set. tIoU 0.5. Features: InternVideo. Score fusion with external classification scores (solution 2, averaged text embeddings of all category names), trained together with moment retrieval on ActivityNet-Caption, synchronized task sampling.'
+  protocol_id: null
+  metric: map
+  value: 60.29
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. The paper covers temporal action detection and moment retrieval; only the detection part is used. The paper writes ActivityNet without the version and gives 200 categories and about 20,000 videos. Table 4 also has an mAP column (38.76 with TSP, 39.83 with InternVideo) whose tIoU thresholds the paper never states, so it is not recorded. Also not recorded: Ego4D, Charades, moment retrieval, and the ablations with other sampling policies and without score fusion.'

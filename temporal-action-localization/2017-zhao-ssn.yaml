@@ -1,0 +1,39 @@
+schema: literature/1
+paper:
+  type: method
+  title: Temporal Action Detection with Structured Segment Networks
+  authors:
+  - Yue Zhao
+  - Yuanjun Xiong
+  - Limin Wang
+  - Zhirong Wu
+  - Xiaoou Tang
+  - Dahua Lin
+  year: 2017
+  venue: IEEE International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2017.317
+  arxiv: '1704.06228'
+method: SSN
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: two-stream CNN. RGB and optical flow, CNNs initialized from ImageNet models.'
+  protocol_id: null
+  metric: map
+  value: 29.1
+  source: Table 4
+  checked: false
+  notes: Row SSN, the metric in the convention of THUMOS14. The same model has 29.8 in the row SSN*.
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: two-stream CNN. RGB and optical flow, CNNs initialized from ImageNet models, metric in the PASCAL VOC style used by ActivityNet.'
+  protocol_id: null
+  metric: map
+  value: 29.8
+  source: Table 4
+  checked: false
+  notes: Row SSN*, the metric calculated in the PASCAL VOC style used by ActivityNet. The same model has 29.1 in the row SSN.
+notes: 'Read arXiv v2. The THUMOS14 table has the thresholds 0.1 to 0.5 and no mean. Also reported and not recorded: ActivityNet v1.3 on the test server (Table 5), proposal recall, and ablations on ActivityNet v1.2. The paper links the code through the project page of an author, which is not entered as a code link.'

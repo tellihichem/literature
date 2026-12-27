@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: Rethinking the Faster R-CNN Architecture for Temporal Action Localization
+  authors:
+  - Yu-Wei Chao
+  - Sudheendra Vijayanarasimhan
+  - Bryan Seybold
+  - David A. Ross
+  - Jia Deng
+  - Rahul Sukthankar
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00124
+  arxiv: '1804.07667'
+method: TAL-Net
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. RGB and optical flow, late fusion of the two streams.'
+  protocol_id: null
+  metric: map
+  value: 42.8
+  source: Table 5
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. Features: I3D. RGB and optical flow, late fusion of the two streams.'
+  protocol_id: null
+  metric: map
+  value: 38.23
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v1. The ActivityNet 1.3 table also has an average mAP of 20.22, but the paper does not say which thresholds it covers, so it is not recorded. Also reported and not recorded: the other single thresholds, average recall of the proposals, the ablations by stream and fusion, and a THUMOS14 value with InceptionV3 RGB features whose threshold is not given. No mean over thresholds is printed for THUMOS14.'
