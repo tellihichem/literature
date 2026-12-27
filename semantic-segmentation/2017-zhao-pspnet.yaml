@@ -1,0 +1,68 @@
+schema: literature/1
+paper:
+  type: method
+  title: Pyramid Scene Parsing Network
+  authors:
+  - Hengshuang Zhao
+  - Jianping Shi
+  - Xiaojuan Qi
+  - Xiaogang Wang
+  - Jiaya Jia
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.660
+  arxiv: '1612.01105'
+method: PSPNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/hszhao/PSPNet
+weights: https://github.com/hszhao/PSPNet
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: PSPNet(269)
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ResNet269 backbone, 150K iterations. The ResNet is pretrained, the pretraining data is not named.
+  protocol_id: null
+  metric: miou
+  value: 44.94
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: PSPNet(269)
+  protocol_stated: Validation set. Single scale. Pretraining not stated. ResNet269 backbone, 150K iterations. The ResNet is pretrained, the pretraining data is not named.
+  protocol_id: null
+  metric: miou
+  value: 43.81
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: PSPNet(152)
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ResNet152 backbone, 150K iterations. The ResNet is pretrained, the pretraining data is not named.
+  protocol_id: null
+  metric: miou
+  value: 43.51
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: PSPNet(101)
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ResNet101 backbone, 150K iterations. The ResNet is pretrained, the pretraining data is not named.
+  protocol_id: null
+  metric: miou
+  value: 43.29
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Test set. Multi-scale test. Pretraining not stated. ResNet101 backbone, 90K iterations, trained with fine data only. The ResNet is pretrained, the pretraining data is not named.
+  protocol_id: null
+  metric: miou
+  value: 78.4
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Test set. Multi-scale test. Pretraining not stated. ResNet101 backbone, 90K iterations, trained with fine and coarse data. The ResNet is pretrained, the pretraining data is not named.
+  protocol_id: null
+  metric: miou
+  value: 80.2
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v2. Four of the eight ADE20K variants of Table 3 are recorded, those with the highest mean IoU; the ResNet50 results and the single-scale results of ResNet101 and ResNet152 are left out. Also reported and not recorded: pixel accuracy, the ADE20K challenge score on the test set (a mean of mean IoU and pixel accuracy), PASCAL VOC 2012, and the instance-level, category and per-class IoU on Cityscapes.'

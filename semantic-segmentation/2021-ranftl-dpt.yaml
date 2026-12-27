@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: Vision Transformers for Dense Prediction
+  authors:
+  - René Ranftl
+  - Alexey Bochkovskiy
+  - Vladlen Koltun
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01196
+  arxiv: '2103.13413'
+  coverage: partial
+method: DPT
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/intel-isl/DPT
+weights: https://github.com/intel-isl/DPT
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: DPT-Hybrid
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ViT-Hybrid backbone, crop 480 x 480, 240 epochs.
+  protocol_id: null
+  metric: miou
+  value: 49.02
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: DPT-Large
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ViT-Large backbone, crop 480 x 480, 240 epochs.
+  protocol_id: null
+  metric: miou
+  value: 47.63
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. An architecture for dense prediction; only Section 4.2 is about semantic segmentation. Also reported and not recorded: pixel accuracy and IoU per class on ADE20K, the finetuned DPT-Hybrid on Pascal Context (Table 5), and monocular depth estimation.'

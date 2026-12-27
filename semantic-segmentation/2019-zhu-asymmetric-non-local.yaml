@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Asymmetric Non-local Neural Networks for Semantic Segmentation
+  authors:
+  - Zhen Zhu
+  - Mengde Xu
+  - Song Bai
+  - Tengteng Huang
+  - Xiang Bai
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00068
+  arxiv: '1908.07678'
+method: Asymmetric Non-local Neural Network
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/MendelXu/ANN.git
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. ResNet-101 backbone, crop 769 x 769, 120K iterations on the fine training and validation sets, sliding crop and left-right flip testing.
+  protocol_id: null
+  metric: miou
+  value: 81.3
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ResNet-101 backbone, crop 520 x 520, 150K iterations, whole image and left-right flip testing.
+  protocol_id: null
+  metric: miou
+  value: 45.24
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v5. The ablations on the Cityscapes validation set with a single scale (Tables 6, 7 and 9) are not recorded; the full model has 79.9 there. Also reported and not recorded: PASCAL Context, COCO-Stuff-10K, NYUD-V2, and the time, memory and parameter counts.'

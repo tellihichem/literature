@@ -1,0 +1,139 @@
+schema: literature/1
+paper:
+  type: dataset
+  title: Semantic Understanding of Scenes through the ADE20K Dataset
+  authors:
+  - Bolei Zhou
+  - Hang Zhao
+  - Xavier Puig
+  - Tete Xiao
+  - Sanja Fidler
+  - Adela Barriuso
+  - Antonio Torralba
+  year: 2019
+  venue: International Journal of Computer Vision
+  doi: 10.1007/s11263-018-1140-0
+  arxiv: '1608.05442'
+  coverage: partial
+method: null
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/CSAILVision/semantic-segmentation-pytorch
+weights: https://github.com/CSAILVision/semantic-segmentation-pytorch
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: FCN-8s
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. SceneParse150 benchmark. Printed as 0.2939.
+  protocol_id: null
+  metric: miou
+  value: 29.39
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: SegNet
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. SceneParse150 benchmark. Printed as 0.2164.
+  protocol_id: null
+  metric: miou
+  value: 21.64
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: DilatedVGG
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. SceneParse150 benchmark. Printed as 0.3231.
+  protocol_id: null
+  metric: miou
+  value: 32.31
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: DilatedResNet-34
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. SceneParse150 benchmark. Printed as 0.3277.
+  protocol_id: null
+  metric: miou
+  value: 32.77
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: DilatedResNet-50
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. SceneParse150 benchmark. Printed as 0.3385.
+  protocol_id: null
+  metric: miou
+  value: 33.85
+  source: Table 2
+  checked: false
+  notes: Table 3 prints 0.3549 for a later reimplementation with multi-scale test.
+- dataset: ADE20K
+  method: Cascade-SegNet
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. SceneParse150 benchmark. Printed as 0.2751.
+  protocol_id: null
+  metric: miou
+  value: 27.51
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: Cascade-DilatedVGG
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. SceneParse150 benchmark. Printed as 0.3490.
+  protocol_id: null
+  metric: miou
+  value: 34.9
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: DilatedResNet-18
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. SceneParse150 benchmark, reimplementation in PyTorch. Printed as 0.3534.
+  protocol_id: null
+  metric: miou
+  value: 35.34
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: DilatedResNet-50
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. SceneParse150 benchmark, reimplementation in PyTorch. Printed as 0.3549.
+  protocol_id: null
+  metric: miou
+  value: 35.49
+  source: Table 3
+  checked: false
+  notes: Table 2 prints 0.3385 for the first baseline of this name, without a stated test scale.
+- dataset: ADE20K
+  method: DilatedResNet-18 + PPM
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. SceneParse150 benchmark, reimplementation in PyTorch. Printed as 0.3800.
+  protocol_id: null
+  metric: miou
+  value: 38.0
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: DilatedResNet-50 + PPM
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. SceneParse150 benchmark, reimplementation in PyTorch. Printed as 0.4204.
+  protocol_id: null
+  metric: miou
+  value: 42.04
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: DilatedResNet-101 + PPM
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. SceneParse150 benchmark, reimplementation in PyTorch. Printed as 0.4253.
+  protocol_id: null
+  metric: miou
+  value: 42.53
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: UPerNet-50
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. SceneParse150 benchmark, reimplementation in PyTorch. Printed as 0.4155.
+  protocol_id: null
+  metric: miou
+  value: 41.55
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: UPerNet-101
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. SceneParse150 benchmark, reimplementation in PyTorch. Printed as 0.4266.
+  protocol_id: null
+  metric: miou
+  value: 42.66
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. The part on this task is the scene parsing benchmark (Sections 3.1 and 3.2); the paper also describes the dataset and an instance segmentation benchmark. Also reported and not recorded: pixel accuracy, mean accuracy and weighted IoU, the batch normalization settings of the PPM model without multi-scale test (Table 4), the fusion of PPM models with Mask R-CNN outputs (Table 6), and the challenge entries of other teams on the test set (Tables 7 and 8). The paper says that most segmentation models are fine-tuned from ImageNet but does not state the pretraining of its own scene parsing models.'

@@ -1,0 +1,83 @@
+schema: literature/1
+paper:
+  type: method
+  title: Per-Pixel Classification is Not All You Need for Semantic Segmentation
+  authors:
+  - Bowen Cheng
+  - Alexander G. Schwing
+  - Alexander Kirillov
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2107.06278'
+  coverage: partial
+method: MaskFormer
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: MaskFormer (Swin-L)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. Swin-L backbone, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 54.1
+  source: Table 1
+  checked: false
+  notes: The paper gives a standard deviation of 0.2.
+- dataset: ADE20K
+  method: MaskFormer (Swin-L)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. Swin-L backbone, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 55.6
+  source: Table 1
+  checked: false
+  notes: The paper gives a standard deviation of 0.1.
+- dataset: ADE20K
+  method: MaskFormer (Swin-B)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. Swin-B backbone, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 52.7
+  source: Table 1
+  checked: false
+  notes: The paper gives a standard deviation of 0.4.
+- dataset: ADE20K
+  method: MaskFormer (Swin-B)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. Swin-B backbone, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 53.9
+  source: Table 1
+  checked: false
+  notes: The paper gives a standard deviation of 0.2.
+- dataset: ADE20K
+  method: MaskFormer (Swin-L)
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet-22K. Swin-L backbone, trained on the training and validation sets.
+  protocol_id: null
+  metric: miou
+  value: 49.67
+  source: Table I
+  checked: false
+- dataset: Cityscapes
+  method: MaskFormer (R101)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. R101 backbone, crop 512 x 1024, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.3
+  source: Table III (a)
+  checked: false
+  notes: The paper gives a standard deviation of 0.1.
+- dataset: Cityscapes
+  method: MaskFormer (R101c)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. R101c backbone, crop 512 x 1024, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.4
+  source: Table III (a)
+  checked: false
+  notes: The paper gives a standard deviation of 0.2.
+notes: 'Read arXiv v2. Most of the paper is on semantic segmentation; the panoptic segmentation of COCO and ADE20K is the other part. Also reported and not recorded: ADE20K with R50, R101, R101c, Swin-T, Swin-S and Swin-B pretrained on ImageNet-1K (Table 1), COCO-Stuff-10K, ADE20K-Full, Mapillary Vistas, pixel accuracy and the final test score. Table 2 gives a single scale value on Cityscapes (78.5, R101 backbone) without naming the split, so it is not recorded.'

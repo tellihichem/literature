@@ -79,6 +79,10 @@
     "query": "cat:cs.CV AND (ti:\"face parsing\" OR abs:\"face parsing\" OR abs:CelebAMask-HQ OR abs:LaPa)",
     "words": ["face parsing", "celebamask", "lapa"]
   },
+  "semantic-segmentation": {
+    "query": "cat:cs.CV AND (ti:\"semantic segmentation\" OR abs:\"semantic segmentation\") AND (abs:ADE20K OR abs:Cityscapes)",
+    "words": ["semantic segmentation", "ade20k", "cityscapes"]
+  },
   "facial-landmark-localization": {
     "query": "cat:cs.CV AND (ti:\"face alignment\" OR ti:\"facial landmark\" OR abs:WFLW OR abs:\"300W\")",
     "words": ["face alignment", "facial landmark", "wflw", "300w"]

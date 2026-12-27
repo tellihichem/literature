@@ -1,0 +1,23 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'EfficientViT: Multi-Scale Linear Attention for High-Resolution Dense Prediction'
+  authors:
+  - Han Cai
+  - Junyan Li
+  - Muyan Hu
+  - Chuang Gan
+  - Song Han
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: null
+  arxiv: '2205.14756'
+  coverage: partial
+method: EfficientViT
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/mit-han-lab/efficientvit
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v6. The part on this task is Section 3.3, which gives the mean IoU of EfficientViT-B0 to B3, L1 and L2 on Cityscapes (Table 3) and of B1 to B3, L1 and L2 on ADE20K (Table 4), with a single scale and ImageNet pretraining. The paper does not name the split of these results, so none is recorded. Also reported and not recorded: an ablation on Cityscapes from random initialization, super-resolution, Segment Anything models, ImageNet classification and latency.'

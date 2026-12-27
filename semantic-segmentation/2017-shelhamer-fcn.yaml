@@ -1,0 +1,20 @@
+schema: literature/1
+paper:
+  type: method
+  title: Fully Convolutional Networks for Semantic Segmentation
+  authors:
+  - Evan Shelhamer
+  - Jonathan Long
+  - Trevor Darrell
+  year: 2017
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2016.2572683
+  arxiv: '1605.06211'
+method: FCN
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v1. The paper has no result on ADE20K or Cityscapes. It reports mean IU, pixel accuracy, mean accuracy and frequency weighted IU of FCN-32s, FCN-16s and FCN-8s on PASCAL VOC 2011 and 2012, NYUDv2, SIFT Flow and PASCAL-Context, which are not recorded here.

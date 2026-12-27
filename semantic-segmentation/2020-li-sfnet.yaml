@@ -1,0 +1,72 @@
+schema: literature/1
+paper:
+  type: method
+  title: Semantic Flow for Fast and Accurate Scene Parsing
+  authors:
+  - Xiangtai Li
+  - Ansheng You
+  - Zhen Zhu
+  - Houlong Zhao
+  - Maoke Yang
+  - Kuiyuan Yang
+  - Yunhai Tong
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58452-8_45
+  arxiv: '2002.10120'
+method: SFNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/lxtGH/SFSegNets
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: SFNet(ResNet-18)
+  protocol_stated: Test set. Single scale. Pretrained on ImageNet. ResNet-18 backbone, input 1024 x 2048, crop 1024 x 1024, 50K iterations, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 78.9
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: SFNet(ResNet-18)
+  protocol_stated: Test set. Single scale. Pretrained on ImageNet. ResNet-18 backbone, input 1024 x 2048, crop 1024 x 1024, 50K iterations, extra data Mapillary Vistas.
+  protocol_id: null
+  metric: miou
+  value: 80.4
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: SFNet(ResNet-18)
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. ResNet-18 backbone, crop 1024 x 1024, 50K iterations, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 79.5
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: SFNet(ResNet-101)
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. ResNet-101 backbone, crop 1024 x 1024, 50K iterations, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 81.8
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: SFNet(ResNet-50)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ResNet-50 backbone, crop 512, 120 epochs.
+  protocol_id: null
+  metric: miou
+  value: 42.81
+  source: Table 5 (b)
+  checked: false
+- dataset: ADE20K
+  method: SFNet(ResNet-101)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ResNet-101 backbone, crop 512, 120 epochs.
+  protocol_id: null
+  metric: miou
+  value: 44.67
+  source: Table 5 (b)
+  checked: false
+notes: 'Read arXiv v3. Four of the six variants on the Cityscapes test set are recorded, those with the highest mean IoU; SFNet(DF1) and SFNet(DF2) of Table 3 are left out. For ADE20K the supplement describes 20K images for training and 2K for validation and no test set, so the values of Table 5 (b) are read as validation values. Also reported and not recorded: ablations and per-class IoU on the Cityscapes validation set, Pascal Context, CamVid and speed.'

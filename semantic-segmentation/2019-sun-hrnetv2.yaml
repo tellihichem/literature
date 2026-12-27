@@ -1,0 +1,60 @@
+schema: literature/1
+paper:
+  type: method
+  title: High-Resolution Representations for Labeling Pixels and Regions
+  authors:
+  - Ke Sun
+  - Yang Zhao
+  - Borui Jiang
+  - Tianheng Cheng
+  - Bin Xiao
+  - Dong Liu
+  - Yadong Mu
+  - Xinggang Wang
+  - Wenyu Liu
+  - Jingdong Wang
+  year: 2019
+  venue: null
+  doi: null
+  arxiv: '1904.04514'
+  coverage: partial
+method: HRNetV2
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/HRNet
+weights: https://github.com/HRNet
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: HRNetV2-W40
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. No flipping, crop 512 x 1024, 120k iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.2
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2-W48
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. No flipping, crop 512 x 1024, 120k iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.1
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2-W48
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. Six scales and flipping, trained on the train set, no coarse data, crop 512 x 1024, 120k iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.4
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2-W48
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. Six scales and flipping, trained on the train+valid set, no coarse data, crop 512 x 1024, 120k iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.6
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The part on semantic segmentation (Section 4.1) is on this task; the paper also covers COCO object detection and facial landmark detection. Also reported and not recorded: the iIoU and category scores of the Cityscapes test set, PASCAL Context, LIP, and a plot that compares HRNetV1, HRNetV1h and HRNetV2 on the Cityscapes validation set.'

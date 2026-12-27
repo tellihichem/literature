@@ -1,0 +1,26 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'CSWin Transformer: A General Vision Transformer Backbone with Cross-Shaped Windows'
+  authors:
+  - Xiaoyi Dong
+  - Jianmin Bao
+  - Dongdong Chen
+  - Weiming Zhang
+  - Nenghai Yu
+  - Lu Yuan
+  - Dong Chen
+  - Baining Guo
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01181
+  arxiv: '2107.00652'
+  coverage: partial
+method: CSWin Transformer
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v3. A general backbone; only Section 4.3 and a part of the supplementary material are about semantic segmentation. The paper reports mIoU on ADE20K for CSWin-T, CSWin-S, CSWin-B and CSWin-L with UperNet (single scale and multi-scale) and for the first three with Semantic FPN (Table 6), but it does not name the split, so no value is recorded. Also reported and not recorded: ablations on ADE20K (Tables 8 to 10), ImageNet classification, and COCO detection and instance segmentation.'

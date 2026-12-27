@@ -1,0 +1,40 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model'
+  authors:
+  - Lianghui Zhu
+  - Bencheng Liao
+  - Qian Zhang
+  - Xinlong Wang
+  - Wenyu Liu
+  - Xinggang Wang
+  year: 2024
+  venue: International Conference on Machine Learning (ICML)
+  doi: null
+  arxiv: '2401.09417'
+  coverage: partial
+method: Vim
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/hustvl/Vim
+weights: https://github.com/hustvl/Vim
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: Vim-Ti
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-1K. Vim-Ti backbone with UperNet, image size 512 x 512, 160K iterations, images rescaled to a shorter side of 512 at evaluation.
+  protocol_id: null
+  metric: miou
+  value: 41.0
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: Vim-S
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-1K. Vim-S backbone with UperNet, image size 512 x 512, 160K iterations, images rescaled to a shorter side of 512 at evaluation.
+  protocol_id: null
+  metric: miou
+  value: 44.9
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v3. The part about this task is Section 4.2 with Table 2 and Appendix B. Also reported and not recorded: an ablation of the bidirectional design on ADE20K with a two-layer Segmenter head (Table 4), image classification on ImageNet-1K, and object detection and instance segmentation on COCO. The paper does not say single scale or multi-scale for the segmentation results.'

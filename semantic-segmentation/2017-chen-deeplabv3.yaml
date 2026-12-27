@@ -1,0 +1,42 @@
+schema: literature/1
+paper:
+  type: method
+  title: Rethinking Atrous Convolution for Semantic Image Segmentation
+  authors:
+  - Liang-Chieh Chen
+  - George Papandreou
+  - Florian Schroff
+  - Hartwig Adam
+  year: 2017
+  venue: null
+  doi: null
+  arxiv: '1706.05587'
+method: DeepLabv3
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. ResNet backbone, crop size 769, 90K iterations, trained on the train_fine set, evaluation output stride 8.
+  protocol_id: null
+  metric: miou
+  value: 77.82
+  source: Table 12
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ResNet backbone, crop size 769, 90K iterations, trained on the train_fine set, evaluation output stride 8, scales 0.75, 1 and 1.25 with left-right flip.
+  protocol_id: null
+  metric: miou
+  value: 79.3
+  source: Table 12
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. ResNet backbone, trained on the trainval_coarse set (3475 fine and 20000 coarse images), evaluation output stride 4, six scales from 0.75 to 2.
+  protocol_id: null
+  metric: miou
+  value: 81.3
+  source: Table 13
+  checked: false
+notes: 'Read arXiv v3. The Cityscapes results are in Appendix C; two further inference settings of Table 12 (output stride 16, and multi-scale without flip) are not recorded. Also reported and not recorded: PASCAL VOC 2012 on the validation and test sets, with ablations and models pretrained on MS-COCO and JFT-300M. The Cityscapes section does not name the depth of the ResNet.'

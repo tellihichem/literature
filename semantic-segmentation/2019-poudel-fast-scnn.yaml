@@ -1,0 +1,76 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Fast-SCNN: Fast Semantic Segmentation Network'
+  authors:
+  - Rudra P K Poudel
+  - Stephan Liwicki
+  - Roberto Cipolla
+  year: 2019
+  venue: null
+  doi: null
+  arxiv: '1902.04502'
+method: Fast-SCNN
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: Fast-SCNN
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. Input 1024 x 2048.
+  protocol_id: null
+  metric: miou
+  value: 68.0
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: Fast-SCNN
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. Input 512 x 1024.
+  protocol_id: null
+  metric: miou
+  value: 62.8
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: Fast-SCNN
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. Input 256 x 512.
+  protocol_id: null
+  metric: miou
+  value: 51.9
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: Fast-SCNN
+  protocol_stated: Validation set. Test scale not stated. No pretraining. Fine annotations only, 1,000 epochs.
+  protocol_id: null
+  metric: miou
+  value: 68.62
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: Fast-SCNN + ImageNet
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. Fine annotations only, 1,000 epochs.
+  protocol_id: null
+  metric: miou
+  value: 69.15
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: Fast-SCNN + Coarse
+  protocol_stated: Validation set. Test scale not stated. No pretraining. With the 20,000 coarsely labeled images, 1,000 epochs.
+  protocol_id: null
+  metric: miou
+  value: 69.22
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: Fast-SCNN + Coarse + ImageNet
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. With the 20,000 coarsely labeled images, 1,000 epochs.
+  protocol_id: null
+  metric: miou
+  value: 69.19
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v1. The paper does not say which of the four training settings of Table 6 was sent to the test server. Also reported and not recorded: the category IoU, the speed, and the validation result without the skip connection. The caption of Figure 5 shows validation images but repeats the class and category values that Table 4 gives for the test set.'

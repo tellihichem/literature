@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'BiSeNet V2: Bilateral Network with Guided Aggregation for Real-time Semantic Segmentation'
+  authors:
+  - Changqian Yu
+  - Changxin Gao
+  - Jingbo Wang
+  - Gang Yu
+  - Chunhua Shen
+  - Nong Sang
+  year: 2021
+  venue: International Journal of Computer Vision
+  doi: 10.1007/s11263-021-01515-2
+  arxiv: '2004.02147'
+method: BiSeNetV2
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: BiSeNetV2
+  protocol_stated: Validation set. Single scale. No pretraining. Trained from scratch, input 2048 x 1024 resized to 1024 x 512, 150K iterations.
+  protocol_id: null
+  metric: miou
+  value: 73.4
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: BiSeNetV2-L
+  protocol_stated: Validation set. Single scale. No pretraining. Trained from scratch, input 2048 x 1024 resized to 1024 x 512, 150K iterations.
+  protocol_id: null
+  metric: miou
+  value: 75.8
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: BiSeNetV2
+  protocol_stated: Test set. Single scale. No pretraining. Trained from scratch, input 2048 x 1024 resized to 1024 x 512, 150K iterations, trained on the training and validation sets.
+  protocol_id: null
+  metric: miou
+  value: 72.6
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: BiSeNetV2-L
+  protocol_stated: Test set. Single scale. No pretraining. Trained from scratch, input 2048 x 1024 resized to 1024 x 512, 150K iterations, trained on the training and validation sets.
+  protocol_id: null
+  metric: miou
+  value: 75.3
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: ablations on the Cityscapes validation set (wider and deeper models, other networks as Semantic Branch), CamVid, COCO-Stuff and speed. The paper announces the release of code and models without a link.'

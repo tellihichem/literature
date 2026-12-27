@@ -1,0 +1,45 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'CCNet: Criss-Cross Attention for Semantic Segmentation'
+  authors:
+  - Zilong Huang
+  - Xinggang Wang
+  - Yunchao Wei
+  - Lichao Huang
+  - Humphrey Shi
+  - Wenyu Liu
+  - Thomas S. Huang
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00069
+  arxiv: '1811.11721'
+method: CCNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/speedinghzl/CCNet
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. ResNet-101 backbone, crop 769 x 769, fine annotations only.
+  protocol_id: null
+  metric: miou
+  value: 80.5
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. ResNet-101 backbone, crop 769 x 769, trained on the train-fine and val-fine sets.
+  protocol_id: null
+  metric: miou
+  value: 81.9
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. ResNet-101 backbone, with the category consistent loss.
+  protocol_id: null
+  metric: miou
+  value: 45.76
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2, the journal version with the category consistent loss. The ablation rows on the Cityscapes validation set (Tables 2 to 5, with ResNet-50 and ResNet-101) are not recorded. Also reported and not recorded: LIP, CamVid and instance segmentation on COCO. The caption of Table 1 names only the test set, but the table has one part for the validation set and one for the test set.'

@@ -1,0 +1,62 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Swin Transformer V2: Scaling Up Capacity and Resolution'
+  authors:
+  - Ze Liu
+  - Han Hu
+  - Yutong Lin
+  - Zhuliang Yao
+  - Zhenda Xie
+  - Yixuan Wei
+  - Jia Ning
+  - Yue Cao
+  - Zheng Zhang
+  - Li Dong
+  - Furu Wei
+  - Baining Guo
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01170
+  arxiv: '2111.09883'
+  coverage: partial
+method: Swin Transformer V2
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/microsoft/Swin-Transformer
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: SwinV2-G (UperNet)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K-ext. UperNet, trained at 640 x 640 (window 40), tested at 896 x 896 (window 56), 80K iterations.
+  protocol_id: null
+  metric: miou
+  value: 59.9
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: SwinV2-G (UperNet)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K-ext. UperNet, trained at 640 x 640 (window 40), tested at 896 x 896 (window 56), 80K iterations.
+  protocol_id: null
+  metric: miou
+  value: 59.3
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: SwinV2-G (UperNet)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K-ext. UperNet, trained and tested at 640 x 640 (window 40), 80K iterations.
+  protocol_id: null
+  metric: miou
+  value: 59.1
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: SwinV2-L (UperNet)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. UperNet, trained and tested at 640 x 640 (window 40), 40K iterations.
+  protocol_id: null
+  metric: miou
+  value: 55.9
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. The part about this task is Table 4 and the ADE20K paragraphs of the appendix. ImageNet-22K-ext is a private set of 70 million images, used first for self-supervised and then for supervised pretraining. Also reported and not recorded: Swin-T with three kinds of position bias on ADE20K (Table 1, an ablation), ImageNet classification, COCO object detection and instance segmentation, and Kinetics-400.'

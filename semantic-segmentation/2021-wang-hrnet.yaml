@@ -1,0 +1,78 @@
+schema: literature/1
+paper:
+  type: method
+  title: Deep High-Resolution Representation Learning for Visual Recognition
+  authors:
+  - Jingdong Wang
+  - Ke Sun
+  - Tianheng Cheng
+  - Borui Jiang
+  - Chaorui Deng
+  - Yang Zhao
+  - Dong Liu
+  - Yadong Mu
+  - Mingkui Tan
+  - Xinggang Wang
+  - Wenyu Liu
+  - Bin Xiao
+  year: 2021
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2020.2983686
+  arxiv: '1908.07919'
+  coverage: partial
+method: HRNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/HRNet
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: HRNetV2-W40
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. No flipping, crop 512 x 1024, 120k iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.2
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2-W48
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. No flipping, crop 512 x 1024, 120k iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.1
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2 + OCR
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. No flipping, HRNetV2-W48 backbone, crop 512 x 1024, 120k iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.6
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2-W48
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. Six scales and flipping, trained on the train set, no coarse data, crop 512 x 1024, 120k iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.4
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2-W48
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. Six scales and flipping, trained on the train+val set, no coarse data, crop 512 x 1024, 120k iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.6
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2 + OCR
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. Six scales and flipping, HRNetV2-W48 backbone, trained on the train+val set, no coarse data, crop 512 x 1024, 120k iterations.
+  protocol_id: null
+  metric: miou
+  value: 82.5
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. The part on semantic segmentation (Section 5) is on this task; the paper also covers human pose estimation, COCO object detection and, in the appendix, facial landmark detection. Also reported and not recorded: the iIoU and category scores of the Cityscapes test set, PASCAL-Context, LIP, and the ablation rows on the Cityscapes validation set that are trained from scratch (Table 12). The OCR scheme that is combined with HRNetV2 comes from a separate paper that the authors cite.'

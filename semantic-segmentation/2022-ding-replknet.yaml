@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Scaling Up Your Kernels to 31x31: Revisiting Large Kernel Design in CNNs'
+  authors:
+  - Xiaohan Ding
+  - Xiangyu Zhang
+  - Yizhuang Zhou
+  - Jungong Han
+  - Guiguang Ding
+  - Jian Sun
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01166
+  arxiv: '2203.06717'
+  coverage: partial
+method: RepLKNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/megvii-research/RepLKNet
+weights: https://github.com/megvii-research/RepLKNet
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: RepLKNet-XL
+  protocol_stated: Validation set. Single scale. Pretrained on MegData73M. UperNet, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 55.2
+  source: Table 8
+  checked: false
+- dataset: ADE20K
+  method: RepLKNet-XL
+  protocol_stated: Validation set. Multi-scale test. Pretrained on MegData73M. UperNet, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 56.0
+  source: Table 8
+  checked: false
+- dataset: ADE20K
+  method: RepLKNet-31L
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. UperNet, crop 640 x 640, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 52.4
+  source: Table 8
+  checked: false
+- dataset: ADE20K
+  method: RepLKNet-31L
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. UperNet, crop 640 x 640, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 52.7
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v4. The part about this task is Section 4.4 with Tables 7 and 8. The Cityscapes results of RepLKNet-31B (Table 7) are not recorded because the paper does not name their split. Also reported and not recorded: RepLKNet-31B on ADE20K with ImageNet-1K and ImageNet-22K pretraining (Table 8), the tests of kernel sizes (Tables 3, 4, 5 and 11), ImageNet classification and COCO object detection. MegData73M is a private set with labeled and unlabeled images.'

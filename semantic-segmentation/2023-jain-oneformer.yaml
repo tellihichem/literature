@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'OneFormer: One Transformer to Rule Universal Image Segmentation'
+  authors:
+  - Jitesh Jain
+  - Jiachen Li
+  - MangTik Chiu
+  - Ali Hassani
+  - Nikita Orlov
+  - Humphrey Shi
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.00292
+  arxiv: '2211.06220'
+  coverage: partial
+method: OneFormer
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/SHI-Labs/OneFormer
+weights: https://github.com/SHI-Labs/OneFormer
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: OneFormer (ConvNeXt-XL)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. ConvNeXt-XL backbone, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 57.4
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: OneFormer (ConvNeXt-XL)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. ConvNeXt-XL backbone, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 58.8
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: OneFormer (DiNAT-L)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. DiNAT-L backbone, crop 1280 x 1280, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 58.2
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: OneFormer (DiNAT-L)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. DiNAT-L backbone, crop 1280 x 1280, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 58.7
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: OneFormer (ConvNeXt-XL)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. ConvNeXt-XL backbone, crop 512 x 1024, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 83.6
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: OneFormer (ConvNeXt-XL)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. ConvNeXt-XL backbone, crop 512 x 1024, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 84.6
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: OneFormer (Swin-L)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. Swin-L backbone, crop 512 x 1024, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 83.0
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: OneFormer (Swin-L)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. Swin-L backbone, crop 512 x 1024, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 84.4
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The part on semantic segmentation is the mIoU columns of Tables 1 and 2; one model is trained jointly for semantic, instance and panoptic segmentation. The two models with the best values for each dataset are recorded, each with both test scales; other backbones and crop sizes are in the same tables. Also reported and not recorded: PQ and AP, COCO, and ablations with an R50 backbone. Appendix E.1 gives the best multi-scale value on ADE20K to ConvNeXt-L, while Tables 1 and VI print it for ConvNeXt-XL; the appendix also states a crop of 512 x 512 for ADE20K, while the tables list larger crops.'
