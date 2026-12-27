@@ -1,0 +1,28 @@
+schema: literature/1
+paper:
+  type: dataset
+  title: 'Microsoft COCO: Common Objects in Context'
+  authors:
+  - Tsung-Yi Lin
+  - Michael Maire
+  - Serge Belongie
+  - Lubomir Bourdev
+  - Ross Girshick
+  - James Hays
+  - Pietro Perona
+  - Deva Ramanan
+  - C. Lawrence Zitnick
+  - Piotr Dollár
+  year: 2014
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-319-10602-1_48
+  arxiv: '1405.0312'
+  coverage: partial
+method: null
+taxonomy:
+  task: object-detection
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v3. The paper introduces the dataset; the part on this task is the bounding-box baseline of Section 7, and the paper also covers the annotation, the statistics and a segmentation baseline. No value is recorded: Table 1 gives the average precision of DPMv5-P and DPMv5-C over 20 classes on a part of 55,000 images, made before the final split into train, val and test, and the paper says that baselines on the test set will come later. It does not report an average over the IoU thresholds from 0.50 to 0.95.'

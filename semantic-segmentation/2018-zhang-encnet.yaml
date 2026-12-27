@@ -1,0 +1,40 @@
+schema: literature/1
+paper:
+  type: method
+  title: Context Encoding for Semantic Segmentation
+  authors:
+  - Hang Zhang
+  - Kristin Dana
+  - Jianping Shi
+  - Zhongyue Zhang
+  - Xiaogang Wang
+  - Ambrish Tyagi
+  - Amit Agrawal
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00747
+  arxiv: '1803.08904'
+method: EncNet
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: EncNet (Res50)
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ResNet-50 backbone, 120 epochs. The ResNet is pre-trained, the pretraining data is not named.
+  protocol_id: null
+  metric: miou
+  value: 41.11
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: EncNet (Res101)
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ResNet-101 backbone, 120 epochs. The ResNet is pre-trained, the pretraining data is not named.
+  protocol_id: null
+  metric: miou
+  value: 44.65
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: pixel accuracy, the final score of EncNet-101 on the ADE20K test set (not a mean IoU), PASCAL-Context, PASCAL VOC 2012 and image classification on CIFAR-10. Multi-scale testing is stated once for all experiments in the implementation details, not in Table 4.'

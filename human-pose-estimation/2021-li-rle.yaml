@@ -1,0 +1,81 @@
+schema: literature/1
+paper:
+  type: method
+  title: Human Pose Regression with Residual Log-likelihood Estimation
+  authors:
+  - Jiefeng Li
+  - Siyuan Bian
+  - Ailing Zeng
+  - Can Wang
+  - Bo Pang
+  - Wentao Liu
+  - Cewu Lu
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01084
+  arxiv: '2107.11291'
+  coverage: partial
+method: RLE
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/Jeff-sjtu/res-loglikelihood-regression
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: HRNet-W32 + RLE
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W32, soft-argmax with an FC layer for the deviation, person detector of SimplePose, the paper prints COCO validation set without the year.
+  protocol_id: null
+  metric: ap
+  value: 74.3
+  source: Table 2 (b)
+  checked: false
+- dataset: COCO-Keypoints
+  method: '*Regression with RLE'
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNet-50 with an FC layer, backbone pretrained by the heatmap loss, person detector of SimplePose, the paper prints COCO validation set without the year.
+  protocol_id: null
+  metric: ap
+  value: 71.3
+  source: Table 2 (a)
+  checked: false
+- dataset: COCO-Keypoints
+  method: Regression with RLE
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNet-50 with an FC layer, person detector of SimplePose, the paper prints COCO validation set without the year.
+  protocol_id: null
+  metric: ap
+  value: 70.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: PointSet Anchor + RLE
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. RLE in the regression head of PointSet Anchor, called one-stage in the paper, the paper prints COCO validation set without the year.
+  protocol_id: null
+  metric: ap
+  value: 67.4
+  source: Table 2 (d)
+  checked: false
+- dataset: COCO-Keypoints
+  method: HRNet + RLE
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRNet-W48, person detector of SimplePose.
+  protocol_id: null
+  metric: ap
+  value: 75.7
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: '*ResNet + RLE'
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet-152, backbone pretrained by the heatmap loss, person detector of SimplePose.
+  protocol_id: null
+  metric: ap
+  value: 75.1
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: ResNet + RLE
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet-152, person detector of SimplePose.
+  protocol_id: null
+  metric: ap
+  value: 74.2
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v3. The part on this topic is Section 4 on COCO; Section 5 is about 3D pose on Human3.6M. Not recorded: Mask R-CNN with RLE on the validation set (a fifth variant with a lower AP), the variant with direct likelihood estimation, the ablations, PCKh on MPII, the 3D results and the retina experiment of the appendix. The input size of the COCO models is not printed.'

@@ -1,0 +1,64 @@
+schema: literature/1
+paper:
+  type: method
+  title: Multi-Person Pose Estimation with Enhanced Channel-wise and Spatial Information
+  authors:
+  - Kai Su
+  - Dongdong Yu
+  - Zhenqi Xu
+  - Xin Geng
+  - Changhu Wang
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00582
+  arxiv: '1905.03466'
+method: CSM + SCARB
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNet-50 backbone, input 384 x 288, person detector of CPN with 55.3 AP, flip test, Online Hard Keypoints Mining, ImageNet pretraining
+  protocol_id: null
+  metric: ap
+  value: 73.8
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNet-50 backbone, input 256 x 192, person detector of CPN with 55.3 AP, flip test, Online Hard Keypoints Mining, ImageNet pretraining
+  protocol_id: null
+  metric: ap
+  value: 72.1
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet-152 backbone, input 384 x 288, SNIPER person detector with 58.1 AP, single model, flip and rotation test, ImageNet pretraining
+  protocol_id: null
+  metric: ap
+  value: 74.6
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet-152 backbone, input 384 x 288, SNIPER person detector with 58.1 AP, single model, flip test, ImageNet pretraining
+  protocol_id: null
+  metric: ap
+  value: 74.3
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet-101 backbone, input 384 x 288, SNIPER person detector with 58.1 AP, single model, flip and rotation test, ImageNet pretraining
+  protocol_id: null
+  metric: ap
+  value: 74.1
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet-101 backbone, input 384 x 288, SNIPER person detector with 58.1 AP, single model, flip test, ImageNet pretraining
+  protocol_id: null
+  metric: ap
+  value: 73.8
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. The network has no name of its own; the paper names its two modules, the Channel Shuffle Module and the Spatial, Channel-wise Attention Residual Bottleneck, which are added to CPN. The validation set is called COCO minival with 5K images. Also reported and not recorded: the smaller models on test-dev, the ablation of each module, and test-dev values with two other person detectors.'

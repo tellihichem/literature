@@ -1,0 +1,71 @@
+schema: literature/1
+paper:
+  type: method
+  title: Human Pose as Compositional Tokens
+  authors:
+  - Zigang Geng
+  - Chunyu Wang
+  - Yixuan Wei
+  - Ze Liu
+  - Houqiang Li
+  - Han Hu
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.00071
+  arxiv: '2303.11638'
+method: PCT
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/Gengzigang/PCT
+weights: https://github.com/Gengzigang/PCT
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: PCT (Swin-Huge)
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. COCO test-dev2017, Swin-Huge backbone (Swin Transformer V2) pretrained with SimMIM on ImageNet-1K and trained on COCO with heatmap supervision, input 256 x 256, detected boxes, flip test.
+  protocol_id: null
+  metric: ap
+  value: 78.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: PCT (Swin-Large)
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. COCO test-dev2017, Swin-Large backbone (Swin Transformer V2) pretrained with SimMIM on ImageNet-1K and trained on COCO with heatmap supervision, input 256 x 256, detected boxes, flip test.
+  protocol_id: null
+  metric: ap
+  value: 77.4
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: PCT (Swin-Base)
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. COCO test-dev2017, Swin-Base backbone (Swin Transformer V2) pretrained with SimMIM on ImageNet-1K and trained on COCO with heatmap supervision, input 256 x 256, detected boxes, flip test.
+  protocol_id: null
+  metric: ap
+  value: 76.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: PCT (Swin-Huge)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Swin-Huge backbone (Swin Transformer V2) pretrained with SimMIM on ImageNet-1K and trained on COCO with heatmap supervision, input 256 x 256, detected boxes, flip test.
+  protocol_id: null
+  metric: ap
+  value: 79.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: PCT (Swin-Large)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Swin-Large backbone (Swin Transformer V2) pretrained with SimMIM on ImageNet-1K and trained on COCO with heatmap supervision, input 256 x 256, detected boxes, flip test.
+  protocol_id: null
+  metric: ap
+  value: 78.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: PCT (Swin-Base)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Swin-Base backbone (Swin Transformer V2) pretrained with SimMIM on ImageNet-1K and trained on COCO with heatmap supervision, input 256 x 256, detected boxes, flip test.
+  protocol_id: null
+  metric: ap
+  value: 77.7
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: ablations on val2017, PCKh on MPII, 3D pose on Human3.6M, and results on OCHuman, CrowdPose and SyncOCC, which use ground-truth boxes, count only the occluded joints and come from the model trained on COCO.'

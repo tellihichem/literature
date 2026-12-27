@@ -1,0 +1,60 @@
+schema: literature/1
+paper:
+  type: method
+  title: Conditional Convolutions for Instance Segmentation
+  authors:
+  - Zhi Tian
+  - Chunhua Shen
+  - Hao Chen
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58452-8_17
+  arxiv: '2003.05664'
+method: CondInst
+taxonomy:
+  task: instance-segmentation
+code: https://git.io/AdelaiDet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: CondInst w/ sem.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN pretrained on ImageNet, shorter side 800, 3x schedule, multi-scale training, auxiliary semantic segmentation task.
+  protocol_id: null
+  metric: ap
+  value: 40.1
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: CondInst
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN pretrained on ImageNet, shorter side 800, 3x schedule, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 39.1
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: CondInst w/ sem.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-50-FPN pretrained on ImageNet, shorter side 800, 3x schedule, multi-scale training, auxiliary semantic segmentation task.
+  protocol_id: null
+  metric: ap
+  value: 38.8
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: CondInst
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-50-FPN pretrained on ImageNet, shorter side 800, 3x schedule, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 37.8
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: CondInst
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50 pretrained on ImageNet, shorter side 800, 90k iterations, default model of the ablation study.
+  protocol_id: null
+  metric: ap
+  value: 35.7
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v4. Also reported and not recorded: two ResNet-50 models with the 1x schedule on test-dev (Table 6), the other ablations on val2017, among them 35.8 with a smaller upsampling factor of the masks (Table 4), and the speed.'

@@ -1,0 +1,63 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SHaRPose: Sparse High-Resolution Representation for Human Pose Estimation'
+  authors:
+  - Xiaoqi An
+  - Lin Zhao
+  - Chen Gong
+  - Nannan Wang
+  - Di Wang
+  - Jian Yang
+  year: 2024
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v38i2.27826
+  arxiv: '2312.10758'
+method: SHaRPose
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/AnxQ/sharpose
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: SHaRPose-Base
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Vision transformer, input 384 x 288, detected boxes with 56 AP, masked autoencoder pretraining, UDP post-processing, 210 epochs.
+  protocol_id: null
+  metric: ap
+  value: 77.4
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: SHaRPose-Base
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Vision transformer, input 256 x 192, detected boxes with 56 AP, masked autoencoder pretraining, UDP post-processing, 210 epochs.
+  protocol_id: null
+  metric: ap
+  value: 75.5
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: SHaRPose-Small
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Vision transformer, input 384 x 288, detected boxes with 56 AP, masked autoencoder pretraining, UDP post-processing, 210 epochs.
+  protocol_id: null
+  metric: ap
+  value: 75.2
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: SHaRPose-Small
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Vision transformer, input 256 x 192, detected boxes with 56 AP, masked autoencoder pretraining, UDP post-processing, 210 epochs.
+  protocol_id: null
+  metric: ap
+  value: 74.2
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: SHaRPose-Base
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Vision transformer, input 384 x 288, detected boxes with 60.9 AP, masked autoencoder pretraining, UDP post-processing, 210 epochs.
+  protocol_id: null
+  metric: ap
+  value: 76.7
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: PCKh on MPII, ablation tables on COCO (share of refined patches, quality threshold with ground-truth boxes, parts of the framework), AP50, AP75, AP by size, average recall and the inference speed. In Table 6 the Base model at 384 x 288 with a larger share of refined patches has another AP than the final model of Table 3.'

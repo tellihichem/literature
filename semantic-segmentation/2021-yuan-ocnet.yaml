@@ -1,0 +1,87 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'OCNet: Object Context for Semantic Segmentation'
+  authors:
+  - Yuhui Yuan
+  - Lang Huang
+  - Jianyuan Guo
+  - Chao Zhang
+  - Xilin Chen
+  - Jingdong Wang
+  year: 2021
+  venue: International Journal of Computer Vision
+  doi: 10.1007/s11263-021-01465-9
+  arxiv: '1809.00916'
+method: OCNet
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: OCNet (w/ Base-OC)
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. ResNet-101 backbone, crop 512 x 1024, 100K iterations on train+val, multi-scale and flip testing.
+  protocol_id: null
+  metric: miou
+  value: 81.4
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: OCNet (w/ ASP-OC)
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. ResNet-101 backbone, crop 512 x 1024, 100K iterations on train+val, multi-scale and flip testing.
+  protocol_id: null
+  metric: miou
+  value: 81.9
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: OCNet (w/ Base-OC)
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. HRNetV2-W48 backbone, crop 512 x 1024, 100K iterations on train+val, multi-scale and flip testing.
+  protocol_id: null
+  metric: miou
+  value: 82.0
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: OCNet (w/ ASP-OC)
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. HRNetV2-W48 backbone, crop 512 x 1024, 100K iterations on train+val, multi-scale and flip testing.
+  protocol_id: null
+  metric: miou
+  value: 82.5
+  source: Table 7
+  checked: false
+- dataset: ADE20K
+  method: OCNet (w/ Base-OC)
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. ResNet-101 backbone, crop 520 x 520, 150K iterations.
+  protocol_id: null
+  metric: miou
+  value: 45.04
+  source: Table 8
+  checked: false
+- dataset: ADE20K
+  method: OCNet (w/ ASP-OC)
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. ResNet-101 backbone, crop 520 x 520, 150K iterations.
+  protocol_id: null
+  metric: miou
+  value: 45.4
+  source: Table 8
+  checked: false
+- dataset: ADE20K
+  method: OCNet (w/ Base-OC)
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. HRNetV2-W48 backbone, crop 520 x 520, 150K iterations.
+  protocol_id: null
+  metric: miou
+  value: 45.1
+  source: Table 8
+  checked: false
+- dataset: ADE20K
+  method: OCNet (w/ ASP-OC)
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. HRNetV2-W48 backbone, crop 520 x 520, 150K iterations.
+  protocol_id: null
+  metric: miou
+  value: 45.5
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v4. Also reported and not recorded: the component studies on the Cityscapes and ADE20K validation sets (Tables 1, 2, 3 and 5), pixel accuracy, boundary F-score, PASCAL-Context, LIP, COCO-Stuff, and Mask R-CNN on COCO. Multi-scale and flip testing is stated in the paragraph on the Cityscapes test set only. The tables print the second backbone as HRNetV2-48, the text as HRNetV2-W48.'

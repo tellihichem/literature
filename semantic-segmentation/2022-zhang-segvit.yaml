@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SegViT: Semantic Segmentation with Plain Vision Transformers'
+  authors:
+  - Bowen Zhang
+  - Zhi Tian
+  - Quan Tang
+  - Xiangxiang Chu
+  - Xiaolin Wei
+  - Chunhua Shen
+  - Yifan Liu
+  year: 2022
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/068431-0359
+  arxiv: '2210.05844'
+method: SegViT
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/zbwxp/SegVit
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: SegViT
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-21K. ViT-Large backbone, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 54.6
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: SegViT
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K. ViT-Large backbone, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 55.2
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: SegViT (Shrunk)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-21K. ViT-Large backbone, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 53.9
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: SegViT (Shrunk)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K. ViT-Large backbone, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 55.1
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: SegViT with a ViT-Base backbone on ADE20K (Table 1) and with Swin-Tiny (Table 6), the ablations on ADE20K, COCO-Stuff-10K and PASCAL-Context. The backbone weights come from AugReg, trained on ImageNet-21K; with the weights of the original ViT the text gives 51.7 on ADE20K, not recorded. The full three-layer model with ViT-Base has 51.3 with a single scale in Tables 1 and 5, and the row of the full model in Table 9 has 51.2.'

@@ -1,0 +1,43 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Image as a Foreign Language: BEiT Pretraining for All Vision and Vision-Language Tasks'
+  authors:
+  - Wenhui Wang
+  - Hangbo Bao
+  - Li Dong
+  - Johan Bjorck
+  - Zhiliang Peng
+  - Qiang Liu
+  - Kriti Aggarwal
+  - Owais Khan Mohammed
+  - Saksham Singhal
+  - Subhojit Som
+  - Furu Wei
+  year: 2022
+  venue: null
+  doi: null
+  arxiv: '2208.10442'
+  coverage: partial
+method: BEiT-3
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-21K images, text corpora and image-text pairs. BEiT-3 vision encoder with a dense prediction adapter, Mask2Former, crop 896 x 896, 80k fine-tuning steps.
+  protocol_id: null
+  metric: miou
+  value: 62.0
+  source: Table 8
+  checked: false
+- dataset: ADE20K
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K images, text corpora and image-text pairs. BEiT-3 vision encoder with a dense prediction adapter, Mask2Former, crop 896 x 896, 80k fine-tuning steps.
+  protocol_id: null
+  metric: miou
+  value: 62.8
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v2. The part on semantic segmentation is one paragraph of Section 3.2 with Table 8; the paper is on a general model for images and text. Also reported and not recorded: object detection and instance segmentation on COCO, image classification on ImageNet, visual question answering, visual reasoning, captioning and image-text retrieval. The text on ADE20K names 20k training and 2k validation images, and Table 8 itself does not name the split.'

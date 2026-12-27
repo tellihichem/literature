@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: Probabilistic Anchor Assignment with IoU Prediction for Object Detection
+  authors:
+  - Kang Kim
+  - Hee Seok Lee
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58595-2_22
+  arxiv: '2007.08103'
+method: PAA
+taxonomy:
+  task: object-detection
+code: https://github.com/kkhoot/PAA
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. ResNeXt-32x8d-152-DCN backbone pretrained on ImageNet, 180k iterations, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 53.5
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-32x8d-152-DCN backbone pretrained on ImageNet, 180k iterations, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 50.8
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. ResNeXt-64x4d-101-DCN backbone pretrained on ImageNet, 180k iterations, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 51.4
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-64x4d-101-DCN backbone pretrained on ImageNet, 180k iterations, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 49.0
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. The paper writes minival, Res50 backbone pretrained on ImageNet, 135K iterations, score voting.
+  protocol_id: null
+  metric: ap
+  value: 41.1
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the test-dev rows with ResNet101 (44.8), ResNet101-DCN (47.4) and ResNeXt-64x4d-101 (46.6 single scale, 49.4 multi-scale), the ablations on minival (Tables 1 and 4), the error of the IoU prediction, AP50, AP75 and AP by object size. The paper does not say if the test-dev models use score voting. For the minival model with score voting, Tables 1 and 2 print 41.1 and the text of Section 4.2 says 41.0%.'

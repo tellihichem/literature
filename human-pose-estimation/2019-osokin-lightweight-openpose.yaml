@@ -1,0 +1,18 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Real-time 2D Multi-Person Pose Estimation on CPU: Lightweight OpenPose'
+  authors:
+  - Daniil Osokin
+  year: 2019
+  venue: Proceedings of the 8th International Conference on Pattern Recognition Applications and Methods
+  doi: 10.5220/0007555407440748
+  arxiv: '1811.12004'
+method: Lightweight OpenPose
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v1. The paper makes a bottom-up OpenPose network lighter for CPU and reports AP on the COCO validation set in Tables 2, 4 and 5. No value is recorded, because the paper says neither the year of this set nor its number of images, so it can be the set of 2014 or of 2017. Also reported and not recorded: GFLOPs, frames per second, and the AP of the original OpenPose stages. The code and the model are said to be part of the OpenVINO Toolkit, and no link to a code repository of the method is printed.'

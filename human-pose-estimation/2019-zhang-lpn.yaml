@@ -1,0 +1,68 @@
+schema: literature/1
+paper:
+  type: method
+  title: Simple and Lightweight Human Pose Estimation
+  authors:
+  - Zhe Zhang
+  - Jie Tang
+  - Gangshan Wu
+  year: 2019
+  venue: null
+  doi: null
+  arxiv: '1911.10346'
+method: LPN
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/zhang943/lpn-pytorch
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: LPN-152
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNet-152 type backbone, input 256 x 192, detected boxes of the SimpleBaseline person detector, flip test, no ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 71.0
+  source: Table I
+  checked: false
+- dataset: COCO-Keypoints
+  method: LPN-101
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNet-101 type backbone, input 256 x 192, detected boxes of the SimpleBaseline person detector, flip test, no ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 70.4
+  source: Table I
+  checked: false
+- dataset: COCO-Keypoints
+  method: LPN-50
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNet-50 type backbone, input 256 x 192, detected boxes of the SimpleBaseline person detector, flip test, no ImageNet pretraining.
+  protocol_id: null
+  metric: ap
+  value: 69.1
+  source: Table I
+  checked: false
+- dataset: COCO-Keypoints
+  method: LPN-152
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet-152 type backbone, input 256 x 192, detected boxes of the SimpleBaseline person detector, flip test, no ImageNet pretraining, test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 70.4
+  source: Table II
+  checked: false
+- dataset: COCO-Keypoints
+  method: LPN-101
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet-101 type backbone, input 256 x 192, detected boxes of the SimpleBaseline person detector, flip test, no ImageNet pretraining, test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 70.0
+  source: Table II
+  checked: false
+- dataset: COCO-Keypoints
+  method: LPN-50
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet-50 type backbone, input 256 x 192, detected boxes of the SimpleBaseline person detector, flip test, no ImageNet pretraining, test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 68.7
+  source: Table II
+  checked: false
+notes: 'Read arXiv v2. Not recorded: the ablation Tables III to V on val2017 (context block, training stages, post-processing), the post-processing applied to SimpleBaseline and HRNet in Table V, AP50, AP75, AP by person size and AR, and the speed results. The person boxes come from the detector that SimpleBaseline provides. The abstract gives 2.7M parameters for LPN-50 while Tables I and II give 2.9M.'

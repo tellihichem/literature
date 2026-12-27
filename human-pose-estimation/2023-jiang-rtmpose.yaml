@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'RTMPose: Real-Time Multi-Person Pose Estimation based on MMPose'
+  authors:
+  - Tao Jiang
+  - Peng Lu
+  - Li Zhang
+  - Ningsheng Ma
+  - Rui Han
+  - Chengqi Lyu
+  - Yining Li
+  - Kai Chen
+  year: 2023
+  venue: null
+  doi: null
+  arxiv: '2303.07399'
+method: RTMPose
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/open-mmlab/mmpose/tree/main/projects/rtmpose
+weights: https://github.com/open-mmlab/mmpose/tree/main/projects/rtmpose
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: RTMPose-l
+  protocol_stated: 'COCO val2017. Top-down. Extra data: AI Challenger. CSPNeXt-l backbone, input 256 x 192, detected boxes of RTMDet-m, no flip test.'
+  protocol_id: null
+  metric: ap
+  value: 76.6
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  method: RTMPose-l
+  protocol_stated: 'COCO val2017. Top-down. Extra data: AI Challenger. CSPNeXt-l backbone, input 256 x 192, detected boxes of Faster-RCNN, no flip test.'
+  protocol_id: null
+  metric: ap
+  value: 76.3
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  method: RTMPose-l
+  protocol_stated: COCO val2017. Top-down. No extra data stated. CSPNeXt-l backbone, input 256 x 192, detected boxes of Faster-RCNN, no flip test.
+  protocol_id: null
+  metric: ap
+  value: 74.8
+  source: Table 4
+  checked: false
+- dataset: COCO-Keypoints
+  method: RTMPose-m
+  protocol_stated: COCO val2017. Top-down. No extra data stated. CSPNeXt-m backbone, input 256 x 192, detected boxes of Faster-RCNN, no flip test.
+  protocol_id: null
+  metric: ap
+  value: 73.6
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. Table 4 has more own rows (models t, s and m, and the detectors YOLOv3, PicoDet-s and RTMDet-nano); the two best with and the two best without AI Challenger are recorded. Not recorded: the CrowdPose values of Table 8, because the paper does not say which person boxes they use, the values with ground-truth boxes in Table 10, and the results on COCO-SinglePerson, COCO-WholeBody, AP-10K and MPII. The introduction gives 75.8 AP with flipping for RTMPose-m without naming the detector. RTMPose-s with Faster-RCNN is 71.1 in Table 4 and 71.2 in Table 11.'

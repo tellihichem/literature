@@ -1,0 +1,25 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'HRFormer: High-Resolution Transformer for Dense Prediction'
+  authors:
+  - Yuhui Yuan
+  - Rao Fu
+  - Lang Huang
+  - Weihong Lin
+  - Chao Zhang
+  - Xilin Chen
+  - Jingdong Wang
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2110.09408'
+  coverage: partial
+method: HRFormer
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/HRNet/HRFormer
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v3. A backbone for dense prediction; the part on this task is Section 4.1 with Tables 3 and 4, and the ablations of Section 4.4. HRFormer-T, HRFormer-S and HRFormer-B are tested with the OKS AP on COCO val2017 and test-dev2017, but the paper does not say if the person boxes are detected or ground truth, so no value is recorded. It only refers to the default evaluation settings of mmpose. Also reported: semantic segmentation and ImageNet classification.'

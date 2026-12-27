@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ContextFormer: Redefining Efficiency in Semantic Segmentation'
+  authors:
+  - Mian Muhammad Naeem Abid
+  - Nancy Mehta
+  - Zongwei Wu
+  - Radu Timofte
+  year: 2025
+  venue: null
+  doi: null
+  arxiv: '2501.19255'
+method: ContextFormer
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: ContextFormer
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. TPEM encoder, input size 448 x 448, 160K schedule.
+  protocol_id: null
+  metric: miou
+  value: 34.2
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: ContextFormer
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. TPEM encoder, input size 512 x 512, 160K schedule.
+  protocol_id: null
+  metric: miou
+  value: 34.8
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: ContextFormer(GME)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. TPEM encoder, input size 448 x 448, 160K schedule.
+  protocol_id: null
+  metric: miou
+  value: 34.7
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: ContextFormer(GME)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. TPEM encoder, input size 512 x 512, 160K schedule.
+  protocol_id: null
+  metric: miou
+  value: 35.0
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: ContextFormer
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-1K. TPEM encoder, crop 1024 x 512.
+  protocol_id: null
+  metric: miou
+  value: 68.0
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: ContextFormer(GME)
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-1K. TPEM encoder, crop 1024 x 512.
+  protocol_id: null
+  metric: miou
+  value: 68.2
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. GME marks the variant that also gets an edge map as input. Also reported and not recorded: PASCAL Context, COCO-Stuff, object detection on COCO, ImageNet-1K accuracy, FLOPs, parameters and latency, and the ablations of Tables 3 and 4.'

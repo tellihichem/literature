@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TokenPose: Learning Keypoint Tokens for Human Pose Estimation'
+  authors:
+  - Yanjie Li
+  - Shoukui Zhang
+  - Zhicheng Wang
+  - Sen Yang
+  - Wankou Yang
+  - Shu-Tao Xia
+  - Erjin Zhou
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01112
+  arxiv: '2104.03516'
+method: TokenPose
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/leeyegy/TokenPose
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: TokenPose-L/D24
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Part of HRNet-W48 and 24 transformer layers, input 256 x 192, person detector of SimpleBaseline, CNN part pretrained on ImageNet, 300 epochs.
+  protocol_id: null
+  metric: ap
+  value: 75.8
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: TokenPose-L/D6
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Part of HRNet-W48 and 6 transformer layers, input 256 x 192, person detector of SimpleBaseline, CNN part pretrained on ImageNet, 300 epochs.
+  protocol_id: null
+  metric: ap
+  value: 75.4
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: TokenPose-B
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Part of HRNet-W32 and 12 transformer layers, input 256 x 192, person detector of SimpleBaseline, CNN part pretrained on ImageNet, 300 epochs.
+  protocol_id: null
+  metric: ap
+  value: 74.7
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: TokenPose-S-v2
+  protocol_stated: COCO val2017. Top-down. No extra data stated. Stem-net and 12 transformer layers, input 256 x 192, person detector of SimpleBaseline, no pretraining, 300 epochs.
+  protocol_id: null
+  metric: ap
+  value: 73.5
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: TokenPose-L/D24
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Part of HRNet-W48 and 24 transformer layers, input 384 x 288, person detector of SimpleBaseline, 300 epochs. test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 75.9
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: TokenPose-L/D24
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Part of HRNet-W48 and 24 transformer layers, input 256 x 192, person detector of SimpleBaseline, 300 epochs. test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 75.1
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: TokenPose-L/D6
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Part of HRNet-W48 and 6 transformer layers, input 256 x 192, person detector of SimpleBaseline, 300 epochs. test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 74.9
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: TokenPose-B
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Part of HRNet-W32 and 12 transformer layers, input 256 x 192, person detector of SimpleBaseline, 300 epochs. test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 74.0
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the smaller models TokenPose-T and TokenPose-S-v1 on COCO val and TokenPose-S-v2 on test-dev, the column with ground-truth boxes in Table 2, the ablations, and PCKh on MPII. The ImageNet pretraining of the CNN part is stated in Table 2 for the val models only.'

@@ -1,0 +1,40 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Spike2Former: Efficient Spiking Transformer for High-performance Image Segmentation'
+  authors:
+  - Zhenxin Lei
+  - Man Yao
+  - Jiakui Hu
+  - Xinhao Luo
+  - Yanye Lu
+  - Bo Xu
+  - Guoqi Li
+  year: 2025
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v39i2.32126
+  arxiv: '2412.14587'
+method: Spike2Former
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/BICLab/Spike2Former
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. Meta-Spikeformer backbone (15M), input 512 x 512, 160k iterations, T x D = 1 x 4.
+  protocol_id: null
+  metric: miou
+  value: 46.3
+  source: Table 1
+  checked: false
+  notes: The running text of the experiment section prints 44.6 in the comparison with SpikeFPN; Table 1, Table 3 and the same section elsewhere print 46.3.
+- dataset: Cityscapes
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-1K. Meta-Spikeformer backbone (15M), crop 512 x 1024, 90k iterations, T x D = 1 x 4.
+  protocol_id: null
+  metric: miou
+  value: 75.2
+  source: Table 1
+  checked: false
+  notes: 'The paper contradicts itself on the test scale: the main text says single scale for all main results, the appendix says multi-scale testing for Cityscapes.'
+notes: 'Read arXiv v1. Also reported and not recorded: Pascal VOC2012, ablations on ADE20K (Table 3 and the appendix), energy consumption, and panoptic segmentation on COCO in the appendix. Table 1 does not name the split; the captions of the appendix figures name the validation set for 46.3 on ADE20K and 75.2 on Cityscapes. The main text says that all main results use single scale inference, while the appendix describes multi-scale testing for Cityscapes.'

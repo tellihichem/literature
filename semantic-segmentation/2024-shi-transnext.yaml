@@ -1,0 +1,19 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TransNeXt: Robust Foveal Visual Perception for Vision Transformers'
+  authors:
+  - Dai Shi
+  year: 2024
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52733.2024.01683
+  arxiv: '2311.17132'
+  coverage: partial
+method: TransNeXt
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/DaiShiResearch/TransNeXt
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v3. The part about this task is Table 14 (UperNet) and Table 15 (Mask2Former), which give the mIoU of TransNeXt-Tiny, TransNeXt-Small and TransNeXt-Base on ADE20K; the paper does not name the split of these results, so none is recorded. Also reported and not recorded: image classification on ImageNet-1K and its robustness test sets, and object detection and instance segmentation on COCO.'

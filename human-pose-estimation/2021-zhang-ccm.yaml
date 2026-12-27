@@ -1,0 +1,84 @@
+schema: literature/1
+paper:
+  type: method
+  title: Towards High Performance Human Keypoint Detection
+  authors:
+  - Jing Zhang
+  - Zhe Chen
+  - Dacheng Tao
+  year: 2021
+  venue: International Journal of Computer Vision
+  doi: 10.1007/s11263-021-01482-8
+  arxiv: '2002.00537'
+method: CCM
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/chaimi2013/CCM
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: CCM (HRNet-w48)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-w48, input 384 x 288, Faster R-CNN detections with 56.4 person AP on val2017, flip test, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 77.5
+  source: Table 10
+  checked: false
+- dataset: COCO-Keypoints
+  method: CCM (ResNet-152)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNet-152, input 384 x 288, Faster R-CNN detections with 56.4 person AP on val2017, flip test, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 76.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Keypoints
+  method: CCM (HRNet-w32)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-w32, input 256 x 192, Faster R-CNN detections with 56.4 person AP on val2017, flip test, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 76.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Keypoints
+  method: CCM (ResNeXt-50)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNeXt-50, input 256 x 192, Faster R-CNN detections with 56.4 person AP on val2017, flip test, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 74.5
+  source: Table 10
+  checked: false
+- dataset: COCO-Keypoints
+  method: CCM+* (HRNet-w48)
+  protocol_stated: 'COCO test-dev. Top-down. Extra data: AI Challenger. Ensemble, HRNet-w48, input 384 x 288, Faster R-CNN detections with 56.4 person AP on val2017, flip test, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: ap
+  value: 78.9
+  source: Table 11
+  checked: false
+- dataset: COCO-Keypoints
+  method: CCM* (HRNet-w48)
+  protocol_stated: 'COCO test-dev. Top-down. Extra data: AI Challenger. HRNet-w48, input 384 x 288, Faster R-CNN detections with 56.4 person AP on val2017, flip test, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: ap
+  value: 78.0
+  source: Table 11
+  checked: false
+- dataset: COCO-Keypoints
+  method: CCM (HRNet-w48)
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRNet-w48, input 384 x 288, Faster R-CNN detections with 56.4 person AP on val2017, flip test, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 76.6
+  source: Table 11
+  checked: false
+- dataset: COCO-Keypoints
+  method: CCM (ResNet-152)
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. ResNet-152, input 384 x 288, Faster R-CNN detections with 56.4 person AP on val2017, flip test, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 75.8
+  source: Table 11
+  checked: false
+notes: 'Read arXiv v2. Not recorded: CCM with ResNet-50, MobileNet-v2 and ShuffleNet-v2 on the minival set, CCM with ResNet-152 and AI Challenger on test-dev, the ablations of the modules, training strategies and sub-pixel refinement, and the results on OCHuman and PoseTrack. The caption of Table 10 calls the method CAPE-Net, while its rows say CCM. The paper also describes training on unlabeled COCO images, and the comparison tables do not say whether it is used in their rows.'

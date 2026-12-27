@@ -1,0 +1,42 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TensorMask: A Foundation for Dense Object Segmentation'
+  authors:
+  - Xinlei Chen
+  - Ross Girshick
+  - Kaiming He
+  - Piotr Dollár
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00215
+  arxiv: '1903.12174'
+method: TensorMask
+taxonomy:
+  task: instance-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN pretrained on ImageNet, 72 epochs, scale jitter in training, shorter side 800 at test time.
+  protocol_id: null
+  metric: ap
+  value: 37.1
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-50-FPN pretrained on ImageNet, 72 epochs, scale jitter in training, shorter side 800 at test time.
+  protocol_id: null
+  metric: ap
+  value: 35.4
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50-FPN pretrained on ImageNet, 72 epochs, scale jitter in training, shorter side 800 at test time.
+  protocol_id: null
+  metric: ap
+  value: 35.2
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. The comparison with Mask R-CNN is on test-dev; the val2017 value is the final ResNet-50-FPN model with the box head in the appendix, and Table 2 (d) prints the same number. Also reported and not recorded: AP50, AP75, AP by object size, box AP, and the ablations of the heads and of the window sizes. The paper says that code will be made available and prints no link.'

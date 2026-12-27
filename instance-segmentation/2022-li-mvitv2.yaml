@@ -1,0 +1,59 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MViTv2: Improved Multiscale Vision Transformers for Classification and Detection'
+  authors:
+  - Yanghao Li
+  - Chao-Yuan Wu
+  - Haoqi Fan
+  - Karttikeya Mangalam
+  - Bo Xiong
+  - Jitendra Malik
+  - Christoph Feichtenhofer
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00476
+  arxiv: '2112.01526'
+  coverage: partial
+method: MViTv2
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/facebookresearch/mvit
+weights: https://github.com/facebookresearch/mvit
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: MViTv2-L
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. MViTv2-L backbone pretrained on ImageNet-21K, Cascade Mask R-CNN, large-scale jittering, 50 epochs, SoftNMS.
+  protocol_id: null
+  metric: ap
+  value: 50.5
+  source: Table 5 (b)
+  checked: false
+- dataset: COCO-Instance
+  method: MViTv2-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MViTv2-L backbone, Cascade Mask R-CNN, SoftNMS.
+  protocol_id: null
+  metric: ap
+  value: 48.6
+  source: Table A.1
+  checked: false
+  notes: System-level comparison with SoftNMS at test time. Table 5 (b) has 48.3 without SoftNMS. Table A.1 does not repeat the pretraining and the schedule.
+- dataset: COCO-Instance
+  method: MViTv2-H
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MViTv2-H backbone pretrained on ImageNet-21K, Cascade Mask R-CNN, large-scale jittering, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 48.5
+  source: Table 5 (b)
+  checked: false
+- dataset: COCO-Instance
+  method: MViTv2-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MViTv2-L backbone pretrained on ImageNet-21K, Cascade Mask R-CNN, large-scale jittering, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 48.3
+  source: Table 5 (b)
+  checked: false
+  notes: Without SoftNMS. Table A.1 has 48.6 with SoftNMS.
+notes: 'Read arXiv v2. The part on this task is Section 5.2 and Appendix A.1, where the backbone is tested in Mask R-CNN and Cascade Mask R-CNN. The smaller models (T, S, B), the ImageNet-1K pretraining and the Mask R-CNN rows are not recorded, because of the limit of four. Also reported and not recorded: the box AP, AP50 and AP75 on COCO, ImageNet classification, and video results on Kinetics, Something-Something-v2 and AVA.'

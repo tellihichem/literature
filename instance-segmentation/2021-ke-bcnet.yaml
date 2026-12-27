@@ -1,0 +1,60 @@
+schema: literature/1
+paper:
+  type: method
+  title: Deep Occlusion-Aware Instance Segmentation with Overlapping BiLayers
+  authors:
+  - Lei Ke
+  - Yu-Wing Tai
+  - Chi-Keung Tang
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00401
+  arxiv: '2103.12340'
+method: BCNet
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/lkeab/BCNet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: BCNet + Faster R-CNN
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. ResNet-101 backbone, Faster R-CNN detector, scale jitter with shorter side 640 to 800 in training.
+  protocol_id: null
+  metric: ap
+  value: 39.8
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: BCNet + FCOS
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. ResNet-101 backbone, FCOS detector, scale jitter with shorter side 640 to 800 in training.
+  protocol_id: null
+  metric: ap
+  value: 39.6
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: BCNet + Faster R-CNN
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. ResNet-50 backbone, Faster R-CNN detector, scale jitter with shorter side 640 to 800 in training.
+  protocol_id: null
+  metric: ap
+  value: 38.4
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: BCNet + Faster R-CNN
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50-FPN, Faster R-CNN detector, 90k iterations, images resized to at most 600 x 900.
+  protocol_id: null
+  metric: ap
+  value: 34.61
+  source: Table 4
+  checked: false
+- dataset: COCO-Instance
+  method: BCNet + FCOS
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50-FPN, FCOS detector, 90k iterations, images resized to at most 600 x 900.
+  protocol_id: null
+  metric: ap
+  value: 33.62
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. The val2017 values are the complete model with two detectors in the detector study, with smaller input images than in the test-dev comparison. Also reported and not recorded: the authors'' own COCO-OCC split of occluded validation images, training with their synthetic occlusion data, amodal results on COCOA and KINS, AP50, AP75 and AP by object size. The pretraining of the backbone is not stated.'

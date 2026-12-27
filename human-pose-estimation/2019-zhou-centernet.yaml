@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: Objects as Points
+  authors:
+  - Xingyi Zhou
+  - Dequan Wang
+  - Philipp Krähenbühl
+  year: 2019
+  venue: null
+  doi: null
+  arxiv: '1904.07850'
+  coverage: partial
+method: CenterNet
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/xingyizhou/CenterNet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: HG-jd
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. Hourglass-104 backbone, fine-tuned from center point detection, joint offsets regressed from the center point and matched to the closest joint of a bottom-up heatmap.
+  protocol_id: null
+  metric: ap
+  value: 63.0
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: DLA-jd
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. DLA-34 backbone, fine-tuned from center point detection, joint offsets regressed from the center point and matched to the closest joint of a bottom-up heatmap.
+  protocol_id: null
+  metric: ap
+  value: 57.9
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: HG-reg
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. Hourglass-104 backbone, fine-tuned from center point detection, joint offsets regressed directly from the center point.
+  protocol_id: null
+  metric: ap
+  value: 55.0
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: DLA-reg
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. DLA-34 backbone, fine-tuned from center point detection, joint offsets regressed directly from the center point.
+  protocol_id: null
+  metric: ap
+  value: 51.7
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. The paper is about object detection; the part on this task is Sections 4.2 and 6.3. The rows with -jd are the complete method, the rows with -reg leave out the matching to the joint heatmaps. Also reported and not recorded: the box AP on COCO and Pascal VOC and 3D detection on KITTI. The test augmentation of the pose results is not stated.'

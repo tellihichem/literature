@@ -1,0 +1,42 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MI-DETR: An Object Detection Model with Multi-time Inquiries Mechanism'
+  authors:
+  - Zhixiong Nan
+  - Xianghong Li
+  - Jifeng Dai
+  - Tao Xiang
+  year: 2025
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52734.2025.00443
+  arxiv: '2503.01463'
+method: MI-DETR
+taxonomy:
+  task: object-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-L backbone pretrained on ImageNet-22K, 12 epochs.
+  protocol_id: null
+  metric: ap
+  value: 58.2
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet-1K, 24 epochs.
+  protocol_id: null
+  metric: ap
+  value: 52.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet-1K, 12 epochs.
+  protocol_id: null
+  metric: ap
+  value: 52.4
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. The recorded models are the rows called Ours in Table 1; Table 3 gives the same values for the method on top of Relation-DETR. Also reported and not recorded: the method on top of DINO (Table 3) and Align-DETR (Table 7), the lite version and ablations. The paper says that the code will be released and prints no link.'

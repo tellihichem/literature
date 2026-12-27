@@ -1,0 +1,95 @@
+schema: literature/1
+paper:
+  type: method
+  title: Masked-attention Mask Transformer for Universal Image Segmentation
+  authors:
+  - Bowen Cheng
+  - Ishan Misra
+  - Alexander G. Schwing
+  - Alexander Kirillov
+  - Rohit Girdhar
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00135
+  arxiv: '2112.01527'
+  coverage: partial
+method: Mask2Former
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: Mask2Former (Swin-L-FaPN)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. Swin-L backbone, FaPN pixel decoder, crop 640 x 640.
+  protocol_id: null
+  metric: miou
+  value: 56.4
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: Mask2Former (Swin-L-FaPN)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. Swin-L backbone, FaPN pixel decoder, crop 640 x 640.
+  protocol_id: null
+  metric: miou
+  value: 57.7
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: Mask2Former (Swin-L)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. Swin-L backbone, crop 640 x 640.
+  protocol_id: null
+  metric: miou
+  value: 56.1
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: Mask2Former (Swin-L)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. Swin-L backbone, crop 640 x 640.
+  protocol_id: null
+  metric: miou
+  value: 57.3
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: Mask2Former (Swin-L-FaPN)
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet-22K. Swin-L backbone, FaPN pixel decoder, trained on the training and validation sets.
+  protocol_id: null
+  metric: miou
+  value: 49.72
+  source: Table VI
+  checked: false
+- dataset: Cityscapes
+  method: Mask2Former (Swin-B)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. Swin-B backbone, crop 512 x 1024, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 83.3
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: Mask2Former (Swin-B)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. Swin-B backbone, crop 512 x 1024, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 84.5
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: Mask2Former (Swin-L)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. Swin-L backbone, crop 512 x 1024, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 83.3
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: Mask2Former (Swin-L)
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. Swin-L backbone, crop 512 x 1024, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 84.3
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v3. The part on semantic segmentation is Tables 3, 6, V, VI and VII; the paper also covers panoptic and instance segmentation. Also reported and not recorded: the R50, R101, Swin-T, Swin-S and Swin-B models on ADE20K, the R50, R101, Swin-T and Swin-S models on Cityscapes, Mapillary Vistas, pixel accuracy and the final test score. The mIoU of the models trained for panoptic segmentation is not recorded either.'

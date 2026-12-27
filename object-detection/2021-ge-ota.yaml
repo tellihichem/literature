@@ -1,0 +1,66 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'OTA: Optimal Transport Assignment for Object Detection'
+  authors:
+  - Zheng Ge
+  - Songtao Liu
+  - Zeming Li
+  - Osamu Yoshie
+  - Jian Sun
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00037
+  arxiv: '2103.14259'
+method: OTA
+taxonomy:
+  task: object-detection
+code: https://github.com/Megvii-BaseDetection/OTA
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. ResNeXt-64x4d-101-DCN backbone, FCOS detector, 180k iterations, multi-scale training from 640 to 800.
+  protocol_id: null
+  metric: ap
+  value: 51.5
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-64x4d-101-DCN backbone, FCOS detector, 180k iterations, multi-scale training from 640 to 800.
+  protocol_id: null
+  metric: ap
+  value: 49.2
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-64x4d-101 backbone, FCOS detector, 180k iterations, multi-scale training from 640 to 800.
+  protocol_id: null
+  metric: ap
+  value: 47.0
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101 backbone, FCOS detector, 180k iterations, multi-scale training from 640 to 800.
+  protocol_id: null
+  metric: ap
+  value: 45.3
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  method: OTA (FCOS)
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone with FPN pretrained on ImageNet, 1x schedule (90k iterations), IoU branch, Center Prior and Dynamic k.
+  protocol_id: null
+  metric: ap
+  value: 40.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: OTA (RetinaNet)
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone with FPN pretrained on ImageNet, 1x schedule (90k iterations), IoU branch, Center Prior and Dynamic k, one square anchor for each location.
+  protocol_id: null
+  metric: ap
+  value: 40.7
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the partial models and the parameter studies on the val set (Tables 1 to 4), the results on CrowdHuman (Table 6), AP50, AP75 and AP by object size. The val values are the rows of the ablation table with all components, because the paper has no comparison table with other papers on val. The pretraining is stated for the default ResNet-50 backbone only.'

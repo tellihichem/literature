@@ -1,0 +1,62 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'EmbedMask: Embedding Coupling for One-stage Instance Segmentation'
+  authors:
+  - Hui Ying
+  - Zhaojin Huang
+  - Shu Liu
+  - Tianjia Shao
+  - Kun Zhou
+  year: 2019
+  venue: null
+  doi: null
+  arxiv: '1912.01954'
+method: EmbedMask
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/yinghdb/EmbedMask
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: EmbedMask
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN pretrained on ImageNet, 36 epochs, multi-scale training, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 37.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: EmbedMask
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN pretrained on ImageNet, 12 epochs, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 35.6
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: EmbedMask-600
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN pretrained on ImageNet, 36 epochs, multi-scale training, shorter side 600 at test time.
+  protocol_id: null
+  metric: ap
+  value: 35.2
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: EmbedMask
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-50-FPN pretrained on ImageNet, 12 epochs, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 33.6
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: EmbedMask
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Minival of trainval35k, ResNet-50-FPN pretrained on ImageNet, 12 epochs, shorter side 800, training samples from the box enlarged by 1.2.
+  protocol_id: null
+  metric: ap
+  value: 33.5
+  source: Table 2 (d)
+  checked: false
+notes: 'Read arXiv v2. EmbedMask-600 is the same trained model as the 36 epoch model, tested on smaller images. The minival value is the row of the ablation that has the settings of the main results. Also reported and not recorded: AP50, AP75, AP by object size, box AP, speed, and the other ablations on minival. The text says 90k iterations for all models, while Table 1 also lists a model with 36 epochs.'

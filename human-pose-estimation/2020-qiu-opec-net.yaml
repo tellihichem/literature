@@ -1,0 +1,39 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Peeking into occluded joints: A novel framework for crowd pose estimation'
+  authors:
+  - Lingteng Qiu
+  - Xuanye Zhang
+  - Yanran Li
+  - Guanbin Li
+  - Xiaojun Wu
+  - Zixiang Xiong
+  - Xiaoguang Han
+  - Shuguang Cui
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58529-7_29
+  arxiv: '2003.10506'
+method: OPEC-Net
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: CrowdPose
+  protocol_stated: CrowdPose test set. Top-down. No extra data stated. Added to AlphaPose+ with ResNet-101 backbone, Yolo V3 detector, input 320 x 256.
+  protocol_id: null
+  metric: ap
+  value: 70.6
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. COCO 2017 test-dev, added to SimplePose with ResNet-152 backbone, Mask RCNN detector, input 384 x 288.
+  protocol_id: null
+  metric: ap
+  value: 73.9
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v3. OPEC-Net refines the poses of a top-down first stage: AlphaPose+ on CrowdPose and SimplePose on COCO. Also reported and not recorded: results on OCPose (with the CoupleGraph variant) and OCHuman, ablations, and shares of visible and invisible joints. The paper promises source code and prints no link to it.'

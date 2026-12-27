@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'RMPE: Regional Multi-person Pose Estimation'
+  authors:
+  - Hao-Shu Fang
+  - Shuqin Xie
+  - Yu-Wing Tai
+  - Cewu Lu
+  year: 2017
+  venue: IEEE International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2017.256
+  arxiv: '1612.00137'
+method: RMPE
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: RMPE (ours++)
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. PyraNet pose estimator, input 320 x 256, detected boxes of Faster-RCNN with soft-NMS, multi-scale test of the detector, single model, trained on training and validation sets.
+  protocol_id: null
+  metric: ap
+  value: 72.3
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: RMPE (ours)
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Stacked hourglass pose estimator, detected boxes of a VGG-based SSD-512, single model, trained on training and validation sets.
+  protocol_id: null
+  metric: ap
+  value: 61.8
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v5. Not recorded: the mAP on the MPII multi-person dataset (Table 1), the ablation study of Table 3 with its upper bound for ground-truth boxes, AP50, AP75 and AP by person size. The caption of Table 2 names only the keypoint challenge dataset; the text says that the table is on the test-dev set. The paper prints a project page for the model and the source code, so no code link is recorded.'

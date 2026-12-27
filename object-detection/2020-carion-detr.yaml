@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: End-to-End Object Detection with Transformers
+  authors:
+  - Nicolas Carion
+  - Francisco Massa
+  - Gabriel Synnaeve
+  - Nicolas Usunier
+  - Alexander Kirillov
+  - Sergey Zagoruyko
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58452-8_13
+  arxiv: '2005.12872'
+method: DETR
+taxonomy:
+  task: object-detection
+code: https://github.com/facebookresearch/detr
+weights: https://github.com/facebookresearch/detr
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: DETR
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet, 500 epochs, 100 queries.
+  protocol_id: null
+  metric: ap
+  value: 42.0
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: DETR-DC5
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 with dilated C5 stage, backbone pretrained on ImageNet, 500 epochs, 100 queries.
+  protocol_id: null
+  metric: ap
+  value: 43.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: DETR-R101
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-101 backbone pretrained on ImageNet, 500 epochs, 100 queries.
+  protocol_id: null
+  metric: ap
+  value: 43.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: DETR-DC5-R101
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-101 with dilated C5 stage, backbone pretrained on ImageNet, 500 epochs, 100 queries.
+  protocol_id: null
+  metric: ap
+  value: 44.9
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: AP50, AP75 and AP by object size, the ablation models trained for 300 epochs (40.6 for the ResNet-50 model), and panoptic segmentation with PQ and the mask AP. The paper calls the split the COCO validation set and gives it 5k images. The inference scale is not described.'

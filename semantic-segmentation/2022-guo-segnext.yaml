@@ -1,0 +1,95 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SegNeXt: Rethinking Convolutional Attention Design for Semantic Segmentation'
+  authors:
+  - Meng-Hao Guo
+  - Cheng-Ze Lu
+  - Qibin Hou
+  - Zhengning Liu
+  - Ming-Ming Cheng
+  - Shi-Min Hu
+  year: 2022
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/068431-0084
+  arxiv: '2209.08575'
+method: SegNeXt
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: SegNeXt-L
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. MSCAN-L encoder, Hamburger decoder, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 51.0
+  source: Table 9
+  checked: false
+- dataset: ADE20K
+  method: SegNeXt-L
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. MSCAN-L encoder, Hamburger decoder, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 52.1
+  source: Table 9
+  checked: false
+- dataset: ADE20K
+  method: SegNeXt-B
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. MSCAN-B encoder, Hamburger decoder, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 48.5
+  source: Table 9
+  checked: false
+- dataset: ADE20K
+  method: SegNeXt-B
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. MSCAN-B encoder, Hamburger decoder, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 49.9
+  source: Table 9
+  checked: false
+- dataset: Cityscapes
+  method: SegNeXt-L
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. MSCAN-L encoder, Hamburger decoder, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 83.2
+  source: Table 9
+  checked: false
+- dataset: Cityscapes
+  method: SegNeXt-L
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. MSCAN-L encoder, Hamburger decoder, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 83.9
+  source: Table 9
+  checked: false
+- dataset: Cityscapes
+  method: SegNeXt-B
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. MSCAN-B encoder, Hamburger decoder, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 82.6
+  source: Table 9
+  checked: false
+- dataset: Cityscapes
+  method: SegNeXt-B
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. MSCAN-B encoder, Hamburger decoder, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 83.8
+  source: Table 9
+  checked: false
+- dataset: Cityscapes
+  method: SegNeXt-T
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet-1K. MSCAN-T encoder, Hamburger decoder, 160K iterations, input size 768 x 1536.
+  protocol_id: null
+  metric: miou
+  value: 78.0
+  source: Table 11
+  checked: false
+notes: 'Read arXiv v1. The two largest models are recorded with both test scales; SegNeXt-T and SegNeXt-S on ADE20K and on the Cityscapes validation set are not (Table 9). Also reported and not recorded: ablations on ADE20K, COCO-Stuff, Pascal VOC, Pascal Context and iSAID. For SegNeXt-T on ADE20K, Table 9 prints 41.1 and 42.2 and Table 8 prints 41.0 and 42.5.'

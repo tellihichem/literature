@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: Point-Set Anchors for Object Detection, Instance Segmentation and Pose Estimation
+  authors:
+  - Fangyun Wei
+  - Xiao Sun
+  - Hongyang Li
+  - Jingdong Wang
+  - Stephen Lin
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58607-2_31
+  arxiv: '2007.02846'
+  coverage: partial
+method: PointSetNet
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/FangyunWei/PointSetAnchor
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. Regression of the poses from point-set anchors with one refinement stage, HRNet-W48 backbone, multi-scale test, pretrained on ImageNet, 100 epochs. test-dev2017.
+  protocol_id: null
+  metric: ap
+  value: 68.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Keypoints
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. Regression of the poses from point-set anchors with one refinement stage, HRNet-W48 backbone, multi-scale test, pretrained on ImageNet, 100 epochs.
+  protocol_id: null
+  metric: ap
+  value: 69.8
+  source: Table 9
+  checked: false
+notes: 'Read arXiv v4. The part on this task is Sections 4.3 and 4.4; the paper is also about object detection and instance segmentation. The val2017 value is from the study of the backbone and the test scales, where the last row is the model of the test-dev comparison. Also reported and not recorded: smaller backbones and single-scale tests on val2017 (58.0 to 65.7 AP) and the other ablations.'

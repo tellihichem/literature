@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'YOLACT++: Better Real-time Instance Segmentation'
+  authors:
+  - Daniel Bolya
+  - Chong Zhou
+  - Fanyi Xiao
+  - Yong Jae Lee
+  year: 2022
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2020.3014297
+  arxiv: '1912.06218'
+method: YOLACT++
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/dbolya/yolact
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: YOLACT-550++
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN pretrained on ImageNet, deformable convolutions, input 550 x 550, 800k iterations.
+  protocol_id: null
+  metric: ap
+  value: 34.6
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: YOLACT-550++
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-50-FPN pretrained on ImageNet, deformable convolutions, input 550 x 550, 800k iterations.
+  protocol_id: null
+  metric: ap
+  value: 34.1
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: YOLACT-550++
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101-FPN pretrained on ImageNet, deformable convolutions, input 550 x 550, last row of the component study.
+  protocol_id: null
+  metric: ap
+  value: 34.4
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: YOLACT-550++
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50-FPN pretrained on ImageNet, deformable convolutions, input 550 x 550, last row of the component study.
+  protocol_id: null
+  metric: ap
+  value: 33.7
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. The journal version of YOLACT; the values of the complete YOLACT++ models are recorded. Also reported and not recorded: the rows of the earlier YOLACT models in Table 1, which are the same as in the YOLACT paper (arXiv 1904.02689), the ablations, the box AP, the speed and Pascal 2012 SBD.'

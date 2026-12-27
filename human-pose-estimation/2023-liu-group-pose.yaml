@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Group Pose: A Simple Baseline for End-to-End Multi-person Pose Estimation'
+  authors:
+  - Huan Liu
+  - Qiang Chen
+  - Zichang Tan
+  - Jiang-Jiang Liu
+  - Jian Wang
+  - Xiangbo Su
+  - Xiaolong Li
+  - Kun Yao
+  - Junyu Han
+  - Errui Ding
+  - Yao Zhao
+  - Jingdong Wang
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.01380
+  arxiv: '2308.07313'
+method: Group Pose
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: GroupPose
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. End-to-end transformer, Swin-L backbone, 60 epochs, test with the short side 800 and the long side at most 1333.
+  protocol_id: null
+  metric: ap
+  value: 74.8
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: GroupPose
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. End-to-end transformer, Swin-T backbone, 60 epochs, test with the short side 800 and the long side at most 1333.
+  protocol_id: null
+  metric: ap
+  value: 73.6
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: GroupPose
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. End-to-end transformer, ResNet-50 backbone, 60 epochs, test with the short side 800 and the long side at most 1333.
+  protocol_id: null
+  metric: ap
+  value: 72.0
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: GroupPose
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. End-to-end transformer, Swin-L backbone, 60 epochs, test with the short side 800 and the long side at most 1333.
+  protocol_id: null
+  metric: ap
+  value: 72.8
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: GroupPose
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. End-to-end transformer, Swin-T backbone, 60 epochs, test with the short side 800 and the long side at most 1333.
+  protocol_id: null
+  metric: ap
+  value: 72.1
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: GroupPose
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. End-to-end transformer, ResNet-50 backbone, 60 epochs, test with the short side 800 and the long side at most 1333.
+  protocol_id: null
+  metric: ap
+  value: 70.2
+  source: Table 2
+  checked: false
+- dataset: CrowdPose
+  method: GroupPose
+  protocol_stated: CrowdPose test set. Single-stage. No extra data stated. End-to-end transformer, Swin-L backbone, 80 epochs, test with the short side 800 and the long side at most 1333.
+  protocol_id: null
+  metric: ap
+  value: 74.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: ablation tables on COCO val2017 and a variant with an additional human detection decoder (Table 5), AP50, AP75, AP by size and by crowding level, and the inference speed. The paper does not state the pretraining of the backbones.'

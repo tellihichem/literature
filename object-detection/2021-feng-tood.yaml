@@ -1,0 +1,66 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TOOD: Task-aligned One-stage Object Detection'
+  authors:
+  - Chengjian Feng
+  - Yujie Zhong
+  - Yu Gao
+  - Matthew R. Scott
+  - Weilin Huang
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.00349
+  arxiv: '2108.07755'
+method: TOOD
+taxonomy:
+  task: object-detection
+code: https://github.com/fcjian/TOOD
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-101-64x4d-DCN backbone pretrained on ImageNet, 2x schedule (24 epochs), scale jitter from 480 to 800.
+  protocol_id: null
+  metric: ap
+  value: 51.1
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-DCN backbone pretrained on ImageNet, 2x schedule (24 epochs), scale jitter from 480 to 800.
+  protocol_id: null
+  metric: ap
+  value: 49.6
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-101-64x4d backbone pretrained on ImageNet, 2x schedule (24 epochs), scale jitter from 480 to 800.
+  protocol_id: null
+  metric: ap
+  value: 48.3
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101 backbone pretrained on ImageNet, 2x schedule (24 epochs), scale jitter from 480 to 800.
+  protocol_id: null
+  metric: ap
+  value: 46.7
+  source: Table 5
+  checked: false
+- dataset: COCO-Detection
+  method: TOOD (anchor-free)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. The paper writes minival, ResNet-50 backbone pretrained on ImageNet, 12 epochs, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 42.5
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: TOOD (anchor-based)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. The paper writes minival, ResNet-50 backbone pretrained on ImageNet, 12 epochs, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 42.4
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the T-head alone in other detectors (Table 1), the sample assignment alone (Table 2), the parameter study (Table 4), the analysis of the task alignment (Table 6), AP50, AP75 and AP by object size. The models of Table 5 are anchor-free, the default of the paper.'

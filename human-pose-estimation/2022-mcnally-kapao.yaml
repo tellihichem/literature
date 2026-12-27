@@ -1,0 +1,101 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Rethinking Keypoint Representations: Modeling Keypoints and Poses as Objects for Multi-Person Human Pose Estimation'
+  authors:
+  - William McNally
+  - Kanav Vats
+  - Alexander Wong
+  - John McPhee
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-20068-7_3
+  arxiv: '2111.08557'
+method: KAPAO
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/wmcnally/kapao
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: KAPAO-L
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. Input 1024, 1280 and 1536, multi-scale and flip test.
+  protocol_id: null
+  metric: ap
+  value: 71.6
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: KAPAO-L
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. Input 1280, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 70.6
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: KAPAO-M
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. Input 1024, 1280 and 1536, multi-scale and flip test.
+  protocol_id: null
+  metric: ap
+  value: 69.9
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: KAPAO-M
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. Input 1280, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 68.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Keypoints
+  method: KAPAO-L
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. Test-time augmentation with multi-scale and flip test.
+  protocol_id: null
+  metric: ap
+  value: 70.3
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: KAPAO-M
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. Test-time augmentation with multi-scale and flip test.
+  protocol_id: null
+  metric: ap
+  value: 68.8
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: KAPAO-S
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. Test-time augmentation with multi-scale and flip test.
+  protocol_id: null
+  metric: ap
+  value: 63.8
+  source: Table 2
+  checked: false
+- dataset: CrowdPose
+  method: KAPAO-L
+  protocol_stated: CrowdPose test set. Single-stage. No extra data stated. Trained on trainval, test-time augmentation with multi-scale and flip test.
+  protocol_id: null
+  metric: ap
+  value: 68.9
+  source: Table 3
+  checked: false
+- dataset: CrowdPose
+  method: KAPAO-M
+  protocol_stated: CrowdPose test set. Single-stage. No extra data stated. Trained on trainval, test-time augmentation with multi-scale and flip test.
+  protocol_id: null
+  metric: ap
+  value: 67.1
+  source: Table 3
+  checked: false
+- dataset: CrowdPose
+  method: KAPAO-S
+  protocol_stated: CrowdPose test set. Single-stage. No extra data stated. Trained on trainval, test-time augmentation with multi-scale and flip test.
+  protocol_id: null
+  metric: ap
+  value: 63.8
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v4. On val2017 the two largest models are recorded with and without test-time augmentation; KAPAO-S (63.0 without, 64.4 with) is left out. Also reported and not recorded: AP50, AP75, AP by person size and by crowding level, average recall, latency, and the gain from the keypoint object fusion (Table 4). The pretraining of the network is not stated.'

@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: Real-time Instance Segmentation with Discriminative Orientation Maps
+  authors:
+  - Wentao Du
+  - Zhiyu Xiang
+  - Shuya Chen
+  - Chengyu Qiao
+  - Yiman Chen
+  - Tingming Bai
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.00722
+  arxiv: '2106.12204'
+method: OrienMask
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/duwt/OrienMask
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Darknet-53 backbone initialized with a pretrained detector (data not named), 100 epochs, input 544 x 544 without test-time augmentation, trained on train2017.
+  protocol_id: null
+  metric: ap
+  value: 34.8
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Darknet-53 backbone initialized with a pretrained detector (data not named), 100 epochs, input 544 x 544 without test-time augmentation, trained on train2017.
+  protocol_id: null
+  metric: ap
+  value: 34.5
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the ablation rows (Tables 1 to 4), whose best value is 34.1 mask AP, the box AP in Tables 1 and 2, AP50, AP75, AP by object size and speed. The speed of the same model is 42.7 frames per second in Table 5 and 41.9 in Table 6. The backbone starts from a pretrained detector, and the paper does not name its training data.'

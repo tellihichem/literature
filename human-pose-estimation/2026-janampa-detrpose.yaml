@@ -1,0 +1,115 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DETRPose: Real-Time End-to-End Multi-Person Pose Estimation via Modified Transformer Decoder and Novel Denoising Keypoints'
+  authors:
+  - Sebastian Janampa
+  - Marios Pattichis
+  year: 2026
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-032-37624-4_19
+  arxiv: '2506.13027'
+method: DETRPose
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/SebastianJanampa/DETRPose
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: DETRPose-X
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B5 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 48 epochs.
+  protocol_id: null
+  metric: ap
+  value: 73.3
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: DETRPose-L
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B4 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 48 epochs.
+  protocol_id: null
+  metric: ap
+  value: 72.7
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: DETRPose-M
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B2 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 60 epochs.
+  protocol_id: null
+  metric: ap
+  value: 69.4
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: DETRPose-S
+  protocol_stated: COCO val2017. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B0 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 96 epochs.
+  protocol_id: null
+  metric: ap
+  value: 67.0
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: DETRPose-X
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B5 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 48 epochs.
+  protocol_id: null
+  metric: ap
+  value: 72.2
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: DETRPose-L
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B4 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 48 epochs.
+  protocol_id: null
+  metric: ap
+  value: 71.2
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: DETRPose-L†
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. End-to-end transformer, ResNet-50 backbone, input 640 x 640, trained without transfer learning, 48 epochs.
+  protocol_id: null
+  metric: ap
+  value: 68.7
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: DETRPose-M
+  protocol_stated: COCO test-dev. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B2 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 60 epochs.
+  protocol_id: null
+  metric: ap
+  value: 68.5
+  source: Table 2
+  checked: false
+- dataset: CrowdPose
+  method: DETRPose-X
+  protocol_stated: CrowdPose test set. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B5 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 48 epochs.
+  protocol_id: null
+  metric: ap
+  value: 75.1
+  source: Table 4
+  checked: false
+- dataset: CrowdPose
+  method: DETRPose-L
+  protocol_stated: CrowdPose test set. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B4 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 48 epochs.
+  protocol_id: null
+  metric: ap
+  value: 73.3
+  source: Table 4
+  checked: false
+- dataset: CrowdPose
+  method: DETRPose-M
+  protocol_stated: CrowdPose test set. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B2 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 72 epochs.
+  protocol_id: null
+  metric: ap
+  value: 72.0
+  source: Table 4
+  checked: false
+- dataset: CrowdPose
+  method: DETRPose-S
+  protocol_stated: CrowdPose test set. Single-stage. No extra data stated. End-to-end transformer, HGNetv2-B0 backbone, input 640 x 640, backbone and encoder initialized with D-FINE Object365 weights, 156 epochs.
+  protocol_id: null
+  metric: ap
+  value: 67.4
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: DETRPose-S on test-dev, which is the fifth model there, the nano model and the variants with fewer queries or decoder layers in the supplementary Table 11, the ablations and OCHuman. The text compares DETRPose-M with 69.2 and 69.5 AP for the largest YOLOv8 and YOLO11 models, while Table 3 prints 67.3 and 67.2 for them. In Table 11 the reduced small model has the same AP as the reduced nano model.'

@@ -1,0 +1,30 @@
+schema: literature/1
+paper:
+  type: method
+  title: Integral Human Pose Regression
+  authors:
+  - Xiao Sun
+  - Bin Xiao
+  - Fangyin Wei
+  - Shuang Liang
+  - Yichen Wei
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01231-1_33
+  arxiv: '1711.08229'
+  coverage: partial
+method: Integral Human Pose Regression
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/JimmySuen/integral-human-pose
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. Integral regression I1, ResNet-101 backbone, input 256 x 256, detected boxes, Faster R-CNN person detector with 0.49 box AP on test-dev, pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 67.8
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v4. The part on COCO (Section 5.2) is about this task and has one table; most of the paper is on 3D pose on Human3.6M and on MPII. Also reported and not recorded: the heat map baseline H1 on COCO test-dev, PCKh on MPII, the 3D joint errors on Human3.6M, AP50, AP75 and AP by size.'

@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation
+  authors:
+  - Liang-Chieh Chen
+  - Yukun Zhu
+  - George Papandreou
+  - Florian Schroff
+  - Hartwig Adam
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01234-2_49
+  arxiv: '1802.02611'
+method: DeepLabv3+
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/tensorflow/models/tree/master/research/deeplab
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-1K. Xception X-71 backbone with decoder and ASPP, trained on the train_fine set.
+  protocol_id: null
+  metric: miou
+  value: 79.55
+  source: Table 7 (a)
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet-1K. Best variant of the validation set (Xception X-71), further fine-tuned on the coarse annotations.
+  protocol_id: null
+  metric: miou
+  value: 82.1
+  source: Table 7 (b)
+  checked: false
+notes: 'Read arXiv v3. The three X-65 rows of Table 7 (a) are steps towards the final model and are not recorded. Also reported and not recorded: PASCAL VOC 2012 on the validation and test sets, with models pretrained on MS-COCO and JFT, and the mean IoU near object boundaries. The Cityscapes section does not state the test scale.'

@@ -1,0 +1,59 @@
+schema: literature/1
+paper:
+  type: method
+  title: Learning Structure-Guided Diffusion Model for 2D Human Pose Estimation
+  authors:
+  - Zhongwei Qiu
+  - Qiansheng Yang
+  - Jian Wang
+  - Xiyu Wang
+  - Chang Xu
+  - Dongmei Fu
+  - Kun Yao
+  - Junyu Han
+  - Errui Ding
+  - Jingdong Wang
+  year: 2023
+  venue: null
+  doi: null
+  arxiv: '2306.17074'
+method: DiffusionPose
+taxonomy:
+  task: human-pose-estimation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: DiffusionPose
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W48, input 384 x 288, detected boxes from a person detector with 56.4 mAP, flip test, pretrained on ImageNet, 210 epochs.
+  protocol_id: null
+  metric: ap
+  value: 77.6
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: DiffusionPose
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W32, input 384 x 288, detected boxes from a person detector with 56.4 mAP, flip test, pretrained on ImageNet, 210 epochs.
+  protocol_id: null
+  metric: ap
+  value: 77.1
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: DiffusionPose
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W48, input 256 x 192, detected boxes from a person detector with 56.4 mAP, flip test, pretrained on ImageNet, 210 epochs.
+  protocol_id: null
+  metric: ap
+  value: 76.7
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: DiffusionPose
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W32, input 256 x 192, detected boxes from a person detector with 56.4 mAP, flip test, pretrained on ImageNet, 210 epochs.
+  protocol_id: null
+  metric: ap
+  value: 75.9
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The CrowdPose values in Table 3 are not recorded because they use ground-truth person boxes. Also reported and not recorded: AI Challenger, which also uses ground-truth boxes, and the ablation rows. Table 2 gives a feature scale of 1/4 for all four models, while the ablation on the resolution gives the HRNet-W32 model at 256 x 192 75.4 AP at this scale and 75.9 AP at scale 1/2.'

@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Pix2seq: A Language Modeling Framework for Object Detection'
+  authors:
+  - Ting Chen
+  - Saurabh Saxena
+  - Lala Li
+  - David J. Fleet
+  - Geoffrey Hinton
+  year: 2022
+  venue: International Conference on Learning Representations (ICLR)
+  doi: null
+  arxiv: '2109.10852'
+method: Pix2Seq
+taxonomy:
+  task: object-detection
+code: https://github.com/google-research/pix2seq
+weights: https://github.com/google-research/pix2seq
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. ViT-L, image size 1333 x 1333, pretrained on Objects365 at 640 x 640, fine-tuned on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 50.0
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. ViT-L, image size 1024 x 1024, pretrained on Objects365 at 640 x 640, fine-tuned on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 49.0
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. ViT-L, image size 640 x 640, pretrained on Objects365 at 640 x 640, fine-tuned on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 47.6
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. R50-C4, image size 1333 x 1333, pretrained on Objects365 at 640 x 640, fine-tuned on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 47.3
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Table 2 has more backbones and image sizes with lower AP, and Table 1 has four models trained from scratch on COCO without Objects365 (R50, R101, R50-DC5, R101-DC5, the best with 45.0 AP); they are not recorded because of the limit of four. Also reported and not recorded: AP50, AP75, AP by object size, average recall and the ablation studies.'

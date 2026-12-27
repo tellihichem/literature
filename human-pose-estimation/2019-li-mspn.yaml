@@ -1,0 +1,59 @@
+schema: literature/1
+paper:
+  type: method
+  title: Rethinking on Multi-Stage Networks for Human Pose Estimation
+  authors:
+  - Wenbo Li
+  - Zhicheng Wang
+  - Binyi Yin
+  - Qixiang Peng
+  - Yuming Du
+  - Tianzi Xiao
+  - Gang Yu
+  - Hongtao Lu
+  - Yichen Wei
+  - Jian Sun
+  year: 2019
+  venue: null
+  doi: null
+  arxiv: '1901.00148'
+method: MSPN
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/megvii-detection/MSPN
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: MSPN
+  protocol_stated: COCO val2017. Top-down. No extra data stated. 4 x Res-50, input 256 x 192, detected boxes from MegDet with 49.4 AP on minival, flip test.
+  protocol_id: null
+  metric: ap
+  value: 75.9
+  source: Table 6
+  checked: false
+- dataset: COCO-Keypoints
+  method: MSPN
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. 4 x Res-50, input 384 x 288, detected boxes from MegDet, flip test, single model.
+  protocol_id: null
+  metric: ap
+  value: 76.1
+  source: Table 7
+  checked: false
+- dataset: COCO-Keypoints
+  method: MSPN*
+  protocol_stated: 'COCO test-dev. Top-down. Extra data: not named in the paper. 4 x Res-50, input 384 x 288, detected boxes from MegDet, flip test, single model.'
+  protocol_id: null
+  metric: ap
+  value: 77.1
+  source: Table 7
+  checked: false
+- dataset: COCO-Keypoints
+  method: MSPN+*
+  protocol_stated: 'COCO test-dev. Top-down. Extra data: not named in the paper. 4 x Res-50, input 384 x 288, detected boxes from MegDet, flip test, ensemble.'
+  protocol_id: null
+  metric: ap
+  value: 78.1
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v4. The paper calls the 5k validation images minival, and its value there comes from the detector study because no comparison table covers this split. Also reported and not recorded: the test-challenge set, MPII, the ablation rows with fewer stages or other backbones, and the rows with the CPN detector and with ground-truth boxes. The external data of the starred models are not named.'

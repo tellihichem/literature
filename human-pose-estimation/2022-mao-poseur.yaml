@@ -1,0 +1,72 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Poseur: Direct Human Pose Regression with Transformers'
+  authors:
+  - Weian Mao
+  - Yongtao Ge
+  - Chunhua Shen
+  - Zhi Tian
+  - Xinlong Wang
+  - Zhibin Wang
+  - Anton van den Hengel
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-20068-7_5
+  arxiv: '2201.07412'
+method: Poseur
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/aim-uofa/Poseur
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: Poseur (HRFormer-B)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRFormer-B backbone, input 384 x 288, person detector of SimpleBaseline, regression with a transformer decoder of 6 layers, 325 epochs.
+  protocol_id: null
+  metric: ap
+  value: 79.6
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: Poseur (HRFormer-B)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRFormer-B backbone, input 256 x 192, person detector of SimpleBaseline, regression with a transformer decoder of 6 layers, 325 epochs.
+  protocol_id: null
+  metric: ap
+  value: 78.9
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: Poseur (HRNet-W48)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W48 backbone, input 384 x 288, person detector of SimpleBaseline, regression with a transformer decoder of 6 layers, 325 epochs.
+  protocol_id: null
+  metric: ap
+  value: 78.8
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: Poseur (HRNet-W32)
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-W32 backbone, input 256 x 192, person detector of SimpleBaseline, regression with a transformer decoder of 6 layers, 325 epochs.
+  protocol_id: null
+  metric: ap
+  value: 76.9
+  source: Table 5
+  checked: false
+- dataset: COCO-Keypoints
+  method: Poseur (HRFormer-B)
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRFormer-B backbone, input 384 x 288, person detector of SimpleBaseline, regression with a transformer decoder of 6 layers, 325 epochs.
+  protocol_id: null
+  metric: ap
+  value: 78.3
+  source: Table 6
+  checked: false
+- dataset: COCO-Keypoints
+  method: Poseur (HRNet-W48)
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRNet-W48 backbone, input 384 x 288, person detector of SimpleBaseline, regression with a transformer decoder of 6 layers, 325 epochs.
+  protocol_id: null
+  metric: ap
+  value: 77.6
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: five other backbones on COCO val in Table 5, Poseur as the keypoint head of Mask R-CNN on COCO val (Table 3, 68.6 to 70.8 AP), the ablations, and PCKh on MPII. The paper states ImageNet pretraining only for the ResNet backbones.'

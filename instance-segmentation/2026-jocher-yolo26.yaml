@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Ultralytics YOLO26: Unified Real-Time End-to-End Vision Models'
+  authors:
+  - Glenn Jocher
+  - Jing Qiu
+  - Mengyu Liu
+  - Shuai Lyu
+  - Fatih Cagatay Akyon
+  - Muhammet Esat Kalfaoglu
+  year: 2026
+  venue: null
+  doi: null
+  arxiv: '2606.03748'
+  coverage: partial
+method: YOLO26
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/ultralytics/ultralytics
+weights: https://github.com/ultralytics/ultralytics
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: YOLO26x-seg (Non-E2E)
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Input size 640, one-to-many branch with NMS, Objects365-v1 pretrained weights, then fine-tuned on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 47.5
+  source: Table S9
+  checked: false
+- dataset: COCO-Instance
+  method: YOLO26x-seg (E2E)
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Input size 640, one-to-one branch without NMS, Objects365-v1 pretrained weights, then fine-tuned on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 47.0
+  source: Table S9
+  checked: false
+- dataset: COCO-Instance
+  method: YOLO26l-seg (Non-E2E)
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Input size 640, one-to-many branch with NMS, Objects365-v1 pretrained weights, then fine-tuned on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 46.0
+  source: Table S9
+  checked: false
+- dataset: COCO-Instance
+  method: YOLO26l-seg (E2E)
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Input size 640, one-to-one branch without NMS, Objects365-v1 pretrained weights, then fine-tuned on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 45.5
+  source: Table S9
+  checked: false
+notes: 'Read arXiv v1. The part on this task is Section 4.5.1 and Table S9; the rest covers detection, pose estimation, oriented boxes, classification and open-vocabulary models. Also reported and not recorded: the n, s and m sizes of the segmentation models, the box AP, latency, the ablation of the segmentation head on YOLO11s (Table 8), and zero-shot segmentation on LVIS (Table S13). Table S9 calls the split the COCO validation set; Figure 1 and Table S8 name it val2017.'

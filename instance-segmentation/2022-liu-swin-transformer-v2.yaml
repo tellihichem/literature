@@ -1,0 +1,78 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Swin Transformer V2: Scaling Up Capacity and Resolution'
+  authors:
+  - Ze Liu
+  - Han Hu
+  - Yutong Lin
+  - Zhuliang Yao
+  - Zhenda Xie
+  - Yixuan Wei
+  - Jia Ning
+  - Yue Cao
+  - Zheng Zhang
+  - Li Dong
+  - Furu Wei
+  - Baining Guo
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01170
+  arxiv: '2111.09883'
+  coverage: partial
+method: Swin Transformer V2
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/microsoft/Swin-Transformer
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: SwinV2-G
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. HTC++, backbone pretrained on ImageNet-22K-ext (70 million images), detection pre-training on Objects365 v2, trained at 1536 (window 32), tested at 1100 (window 48).'
+  protocol_id: null
+  metric: ap
+  value: 53.4
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: SwinV2-G
+  protocol_stated: 'COCO val2017. Multi-scale test. Extra data: Objects365. HTC++, backbone pretrained on ImageNet-22K-ext (70 million images), detection pre-training on Objects365 v2, trained at 1536 (window 32), tested with window 48.'
+  protocol_id: null
+  metric: ap
+  value: 53.7
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: SwinV2-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. HTC++, backbone pretrained on ImageNet-22K, 3x schedule, trained at 1536 (window 32), tested at 1100 (window 48).
+  protocol_id: null
+  metric: ap
+  value: 51.2
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: SwinV2-L
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. HTC++, backbone pretrained on ImageNet-22K, 3x schedule, trained at 1536 (window 32), tested with window 48.
+  protocol_id: null
+  metric: ap
+  value: 52.1
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: SwinV2-G
+  protocol_stated: 'COCO test-dev. Multi-scale test. Extra data: Objects365. HTC++, backbone pretrained on ImageNet-22K-ext (70 million images), detection pre-training on Objects365 v2, trained at 1536 (window 32), tested with window 48.'
+  protocol_id: null
+  metric: ap
+  value: 54.4
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: SwinV2-L
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. HTC++, backbone pretrained on ImageNet-22K, 3x schedule, trained at 1536 (window 32), tested with window 48.
+  protocol_id: null
+  metric: ap
+  value: 52.7
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. The paper presents a general backbone; the part on this task is the mask AP in Table 3. Also reported and not recorded: the single-scale values with test window 32 (53.3 for SwinV2-G and 51.1 for SwinV2-L), the box AP, ImageNet classification, ADE20K semantic segmentation and Kinetics-400. Table 3 names the validation split mini-val.'

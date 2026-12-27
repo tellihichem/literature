@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: Large Kernel Matters -- Improve Semantic Segmentation by Global Convolutional Network
+  authors:
+  - Chao Peng
+  - Xiangyu Zhang
+  - Gang Yu
+  - Guiming Luo
+  - Jian Sun
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.189
+  arxiv: '1703.02719'
+method: GCN
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. ResNet 152 base model, GCN + BR, trained on coarse and fine data, then finetuned on the training set.
+  protocol_id: null
+  metric: miou
+  value: 76.9
+  source: Table 9
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ResNet 152 base model, GCN + BR, trained on coarse and fine data, then finetuned on the training set.
+  protocol_id: null
+  metric: miou
+  value: 77.2
+  source: Table 9
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. ResNet 152 base model, GCN + BR, trained on coarse and fine data, then finetuned on the training set, with CRF post-processing.
+  protocol_id: null
+  metric: miou
+  value: 77.4
+  source: Table 9
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. ResNet 152 base model, best model of the authors.
+  protocol_id: null
+  metric: miou
+  value: 76.9
+  source: Table 10
+  checked: false
+notes: 'Read arXiv v1. The value of the first training stage on Cityscapes (73.0) is not recorded because it is a step towards the final model. Also reported and not recorded: PASCAL VOC 2012 on the validation and test sets, with ablations and a model pretrained on Microsoft COCO. The paper submits its best model to the Cityscapes test server and does not say if this includes multi-scale test and CRF.'

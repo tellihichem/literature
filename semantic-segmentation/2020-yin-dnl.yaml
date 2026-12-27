@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: Disentangled Non-Local Neural Networks
+  authors:
+  - Minghao Yin
+  - Zhuliang Yao
+  - Yue Cao
+  - Xiu Li
+  - Zheng Zhang
+  - Stephen Lin
+  - Han Hu
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58555-6_12
+  arxiv: '2006.06668'
+  coverage: partial
+method: DNL
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/yinmh17/DNL-Semantic-Segmentation
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: DNL (ResNet-101)
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ResNet-101 backbone, dilated FCN, crop 520 x 520, 150K iterations.
+  protocol_id: null
+  metric: miou
+  value: 45.97
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: DNL (HRNetV2-W48)
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. HRNetV2-W48 backbone, crop 520 x 520, 150K iterations.
+  protocol_id: null
+  metric: miou
+  value: 45.82
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: DNL (ResNet-101)
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. ResNet-101 backbone, dilated FCN, 769 x 769 windows at test time, 60K iterations, trained with coarse data.
+  protocol_id: null
+  metric: miou
+  value: 82.0
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: DNL (HRNetV2-W48)
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. HRNetV2-W48 backbone, 769 x 769 windows at test time, 60K iterations, trained with coarse data.
+  protocol_id: null
+  metric: miou
+  value: 83.0
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. The part on semantic segmentation is Section 5.1; the paper also covers object detection, instance segmentation and action recognition. Table 4 also has an ADE20K test column headed mIoU (56.23 and 55.98); it is not recorded because its value for EncNet is the final score that the EncNet paper reports, not a mean IoU. Also reported and not recorded: the ablation on the Cityscapes validation set (Table 2) and PASCAL-Context.'

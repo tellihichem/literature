@@ -1,0 +1,63 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SOLOv2: Dynamic and Fast Instance Segmentation'
+  authors:
+  - Xinlong Wang
+  - Rufeng Zhang
+  - Tao Kong
+  - Lei Li
+  - Chunhua Shen
+  year: 2020
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2003.10152'
+method: SOLOv2
+taxonomy:
+  task: instance-segmentation
+code: https://git.io/AdelaiDet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: SOLOv2 Res-DCN-101-FPN
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Res-DCN-101-FPN backbone, 36 epochs, scale jitter 640 to 800.
+  protocol_id: null
+  metric: ap
+  value: 41.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: SOLOv2 Res-101-FPN
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Res-101-FPN backbone, 36 epochs, scale jitter 640 to 800.
+  protocol_id: null
+  metric: ap
+  value: 39.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: SOLOv2 Res-50-FPN
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Res-50-FPN backbone, 36 epochs, scale jitter 640 to 800.
+  protocol_id: null
+  metric: ap
+  value: 38.8
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: SOLOv2-512
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Light-weight real-time model, shorter side 512, deformable convolution in the backbone, 3x schedule.
+  protocol_id: null
+  metric: ap
+  value: 37.1
+  source: Table 3 (f)
+  checked: false
+- dataset: COCO-Instance
+  method: SOLOv2
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. 36 epochs, multi-scale training, backbone not named in the table.
+  protocol_id: null
+  metric: ap
+  value: 37.8
+  source: Table 3 (e)
+  checked: false
+  notes: Row of the ablation study with the default setting; the paper has no comparison of the mask AP with other methods on val2017.
+notes: 'Read arXiv v3. The SOLOv2-448 model on test-dev is not recorded, because of the limit of four. The other ablation rows on val2017 are not recorded. Also reported and not recorded: the box AP on test-dev, computed from the boxes of the masks, the mask AP on LVIS, and panoptic results on COCO val2017.'

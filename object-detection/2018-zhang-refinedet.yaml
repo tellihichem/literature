@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: Single-Shot Refinement Neural Network for Object Detection
+  authors:
+  - Shifeng Zhang
+  - Longyin Wen
+  - Xiao Bian
+  - Zhen Lei
+  - Stan Z. Li
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00442
+  arxiv: '1711.06897'
+method: RefineDet
+taxonomy:
+  task: object-detection
+code: https://github.com/sfzhang15/RefineDet
+weights: https://github.com/sfzhang15/RefineDet
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: RefineDet320
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101 pretrained on ILSVRC CLS-LOC, trained on trainval35k, input 320 x 320.
+  protocol_id: null
+  metric: ap
+  value: 32.0
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: RefineDet512
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101 pretrained on ILSVRC CLS-LOC, trained on trainval35k, input 512 x 512.
+  protocol_id: null
+  metric: ap
+  value: 36.4
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: RefineDet320+
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. ResNet-101 pretrained on ILSVRC CLS-LOC, trained on trainval35k, input 320 x 320.
+  protocol_id: null
+  metric: ap
+  value: 38.6
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: RefineDet512+
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. ResNet-101 pretrained on ILSVRC CLS-LOC, trained on trainval35k, input 512 x 512.
+  protocol_id: null
+  metric: ap
+  value: 41.8
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v3. The two ResNet-101 models are recorded with both test scales; the four values with VGG-16 (input 320 and 512, single and multi-scale) are left out because of the limit of four. Also not recorded: AP50, AP75, AP and recall by object size, and the results on PASCAL VOC 2007 and 2012. Table 7 repeats the AP values of Table 2.'

@@ -1,0 +1,77 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TransPose: Keypoint Localization via Transformer'
+  authors:
+  - Sen Yang
+  - Zhibin Quan
+  - Mu Nie
+  - Wankou Yang
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01159
+  arxiv: '2012.14214'
+method: TransPose
+taxonomy:
+  task: human-pose-estimation
+code: https://github.com/yangsenius/TransPose
+weights: https://github.com/yangsenius/TransPose
+tysirai_model: null
+results:
+- dataset: COCO-Keypoints
+  method: TransPose-H-A6
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-Small-W48 backbone from an ImageNet pretrained CNN, input 256 x 192, detected boxes.
+  protocol_id: null
+  metric: ap
+  value: 75.8
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: TransPose-H-A4
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-Small-W48 backbone from an ImageNet pretrained CNN, input 256 x 192, detected boxes.
+  protocol_id: null
+  metric: ap
+  value: 75.3
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: TransPose-H-S
+  protocol_stated: COCO val2017. Top-down. No extra data stated. HRNet-Small-W32 backbone from an ImageNet pretrained CNN, input 256 x 192, detected boxes.
+  protocol_id: null
+  metric: ap
+  value: 74.2
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: TransPose-R-A4
+  protocol_stated: COCO val2017. Top-down. No extra data stated. ResNet-Small backbone from an ImageNet pretrained CNN, input 256 x 192, detected boxes.
+  protocol_id: null
+  metric: ap
+  value: 72.6
+  source: Table 2
+  checked: false
+- dataset: COCO-Keypoints
+  method: TransPose-H-A6
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRNet-Small-W48 backbone from an ImageNet pretrained CNN, input 256 x 192, detected boxes.
+  protocol_id: null
+  metric: ap
+  value: 75.0
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: TransPose-H-A4
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRNet-Small-W48 backbone from an ImageNet pretrained CNN, input 256 x 192, detected boxes.
+  protocol_id: null
+  metric: ap
+  value: 74.7
+  source: Table 3
+  checked: false
+- dataset: COCO-Keypoints
+  method: TransPose-H-S
+  protocol_stated: COCO test-dev. Top-down. No extra data stated. HRNet-Small-W32 backbone from an ImageNet pretrained CNN, input 256 x 192, detected boxes.
+  protocol_id: null
+  metric: ap
+  value: 73.4
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v5. On val2017 the smaller models TransPose-R-A3 and TransPose-R-A3* of Table 2 are left out, as are the ablations of the encoder size (Table 7) and of the position embedding (Table 4). Also reported and not recorded: MPII with PCKh, AP50, AP75, AP by person size, average recall and speed.'

@@ -1,0 +1,24 @@
+schema: literature/1
+paper:
+  type: method
+  title: Masked Autoencoders Are Scalable Vision Learners
+  authors:
+  - Kaiming He
+  - Xinlei Chen
+  - Saining Xie
+  - Yanghao Li
+  - Piotr Dollár
+  - Ross Girshick
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01553
+  arxiv: '2111.06377'
+  coverage: partial
+method: MAE
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v3. The part about this task is Tables 5 and 7 and Appendix A.4, which give the mIoU on ADE20K of UperNet with ViT-B and ViT-L backbones pretrained with MAE on ImageNet-1K. The paper does not name the split of these results, so none is recorded. Also reported and not recorded: ImageNet-1K classification, COCO object detection and instance segmentation, and transfer to other classification datasets.'
