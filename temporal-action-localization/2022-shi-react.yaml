@@ -1,0 +1,24 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ReAct: Temporal Action Detection with Relational Queries'
+  authors:
+  - Dingfeng Shi
+  - Yujie Zhong
+  - Qiong Cao
+  - Jing Zhang
+  - Lin Ma
+  - Jia Li
+  - Dacheng Tao
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-20080-9_7
+  arxiv: '2207.07097'
+method: ReAct
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/sssste/React
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v1. The paper reports mAP on THUMOS14 (57.1 at tIoU 0.5, average 55.0, Table 1) and ActivityNet-1.3 (49.6 at tIoU 0.5, average 32.6, Table 2) with TSN features. These values are not recorded because no caption, table or sentence on these experiments names the split. The supplementary material mentions a loss curve on the test set of ActivityNet-1.3, and a figure shows a test video of THUMOS14.

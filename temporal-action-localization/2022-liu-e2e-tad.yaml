@@ -1,0 +1,49 @@
+schema: literature/1
+paper:
+  type: method
+  title: An Empirical Study of End-to-End Temporal Action Detection
+  authors:
+  - Xiaolong Liu
+  - Song Bai
+  - Xiang Bai
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01938
+  arxiv: '2204.02932'
+method: E2E-TAD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/xlliu7/E2E-TAD
+weights: https://github.com/xlliu7/E2E-TAD
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: SlowFast R50. RGB only. TadTR head, 96 x 96 input, encoder initialized on Kinetics-400.'
+  protocol_id: null
+  metric: map
+  value: 56.0
+  source: Table 7
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: SlowFast R50. RGB only. TadTR head, 96 x 96 input, encoder initialized on Kinetics-400.'
+  protocol_id: null
+  metric: map
+  value: 54.2
+  source: Table 7
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: SlowFast R50. RGB only. Class scores of the CUHK & ETHZ & SIAT submission to ActivityNet Challenge 2017. TadTR head, 96 x 96 input, encoder initialized on Kinetics-400.'
+  protocol_id: null
+  metric: map
+  value: 50.47
+  source: Table 7
+  checked: false
+  notes: Value of the comparison with other methods. Table 6 prints 50.13 for the same encoder, head and average mAP.
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. End-to-end training: SlowFast R50. RGB only. Class scores of the CUHK & ETHZ & SIAT submission to ActivityNet Challenge 2017. TadTR head, 96 x 96 input, encoder initialized on Kinetics-400.'
+  protocol_id: null
+  metric: map
+  value: 35.1
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v1. The paper calls its model only a baseline detector (SlowFast R50 encoder with the TadTR head), so the name comes from the printed code link. Also reported and not recorded: the other encoders (TSM, TSN, I3D) and heads (AFSD, G-TAD) of the study, head-only training, the other thresholds, HACS Segments and the computation cost. The mAP at tIoU 0.5 on ActivityNet differs between Table 6 and Table 7 while the average mAP is the same.'

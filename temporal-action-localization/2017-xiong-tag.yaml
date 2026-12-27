@@ -1,0 +1,67 @@
+schema: literature/1
+paper:
+  type: method
+  title: A Pursuit of Temporal Accuracy in General Activity Detection
+  authors:
+  - Yuanjun Xiong
+  - Yue Zhao
+  - Limin Wang
+  - Dahua Lin
+  - Xiaoou Tang
+  year: 2017
+  venue: null
+  doi: null
+  arxiv: '1703.02716'
+method: TAG
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/yjxiong/action-detection
+weights: https://github.com/yjxiong/action-detection
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: TAG (Inception V3)
+  protocol_stated: 'Test set. tIoU 0.5. Features: TSN. RGB and optical flow. Activity classifiers with Inception V3, initialized on ImageNet and trained on the proposals.'
+  protocol_id: null
+  metric: map
+  value: 28.2
+  source: Table 6
+  checked: false
+  notes: The paper calls this model Ours. Tables 3 and 5 give the same model with two decimals, 28.25.
+- dataset: ActivityNet-1.3
+  method: TAG (Inception V3)
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSN. RGB and optical flow. Activity classifiers with Inception V3, initialized on ImageNet and trained on the proposals.'
+  protocol_id: null
+  metric: map
+  value: 39.12
+  source: Table 8
+  checked: false
+  notes: The paper calls this model Ours.
+- dataset: ActivityNet-1.3
+  method: TAG (Inception V3)
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: TSN. RGB and optical flow. Activity classifiers with Inception V3, initialized on ImageNet and trained on the proposals.'
+  protocol_id: null
+  metric: map
+  value: 23.98
+  source: Table 8
+  checked: false
+  notes: The paper calls this model Ours.
+- dataset: ActivityNet-1.3
+  method: TAG (BN-Inception)
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSN. RGB and optical flow. Activity classifiers with BN-Inception, initialized on ImageNet and trained on the proposals.'
+  protocol_id: null
+  metric: map
+  value: 37.17
+  source: Table 8
+  checked: false
+  notes: The paper calls this model Ours-B.
+- dataset: ActivityNet-1.3
+  method: TAG (BN-Inception)
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: TSN. RGB and optical flow. Activity classifiers with BN-Inception, initialized on ImageNet and trained on the proposals.'
+  protocol_id: null
+  metric: map
+  value: 22.67
+  source: Table 8
+  checked: false
+  notes: The paper calls this model Ours-B.
+notes: 'Read arXiv v1. The paper gives no name to the whole detector; TAG is its name for the proposal method, which is followed by activity classifiers and completeness filters. Also reported and not recorded: ActivityNet v1.3 on the test server, ActivityNet v1.2, the other single thresholds, the average recall of the proposals and the ablations. No mean over the thresholds is printed for THUMOS14.'

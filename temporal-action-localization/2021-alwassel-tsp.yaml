@@ -1,0 +1,75 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TSP: Temporally-Sensitive Pretraining of Video Encoders for Localization Tasks'
+  authors:
+  - Humam Alwassel
+  - Silvio Giancola
+  - Bernard Ghanem
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+  doi: 10.1109/iccvw54120.2021.00356
+  arxiv: '2011.11479'
+  coverage: partial
+method: TSP
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ActivityNet-1.3
+  method: G-TAD + TSP
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSP. RGB only. R(2+1)D-34 encoder pretrained with TSP on ActivityNet.'
+  protocol_id: null
+  metric: map
+  value: 51.26
+  source: Table 6 (a)
+  checked: false
+  notes: The best of five runs. The appendix also gives the mean and the standard deviation of the runs.
+- dataset: ActivityNet-1.3
+  method: G-TAD + TSP
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: TSP. RGB only. R(2+1)D-34 encoder pretrained with TSP on ActivityNet.'
+  protocol_id: null
+  metric: map
+  value: 35.81
+  source: Table 6 (a)
+  checked: false
+  notes: The best of five runs. The appendix also gives the mean and the standard deviation of the runs.
+- dataset: ActivityNet-1.3
+  method: BMN + TSP
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSP. RGB only. R(2+1)D-34 encoder pretrained with TSP on ActivityNet.'
+  protocol_id: null
+  metric: map
+  value: 51.23
+  source: Table 4
+  checked: false
+  notes: The best of five runs. The main paper describes the encoder as R(2+1)D-34, the title of the matching appendix table (Table 13) says R(2+1)D-18.
+- dataset: ActivityNet-1.3
+  method: BMN + TSP
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: TSP. RGB only. R(2+1)D-34 encoder pretrained with TSP on ActivityNet.'
+  protocol_id: null
+  metric: map
+  value: 35.67
+  source: Table 4
+  checked: false
+  notes: The best of five runs. The main paper describes the encoder as R(2+1)D-34, the title of the matching appendix table (Table 13) says R(2+1)D-18.
+- dataset: THUMOS14
+  method: P-GCN + TSP
+  protocol_stated: 'Test set. tIoU 0.5. Features: TSP and I3D. RGB and optical flow. TSP features for the RGB model, unchanged I3D flow model, results of both models combined. R(2+1)D-34 encoder pretrained with TSP on THUMOS14.'
+  protocol_id: null
+  metric: map
+  value: 53.5
+  source: Table 6 (b)
+  checked: false
+  notes: The best of five runs. The appendix also gives the mean and the standard deviation of the runs.
+- dataset: THUMOS14
+  method: G-TAD + TSP
+  protocol_stated: 'Test set. tIoU 0.5. Features: TSP. RGB only. R(2+1)D-34 encoder pretrained with TSP on THUMOS14.'
+  protocol_id: null
+  metric: map
+  value: 43.2
+  source: Table 5 (b)
+  checked: false
+  notes: The best of five runs. The appendix also gives the mean and the standard deviation of the runs.
+notes: 'Read arXiv v3. The work is a pretraining of video encoders for three tasks; only the part on temporal action localization is recorded, with the existing detectors trained on the TSP features. Also reported and not recorded: the smaller encoders, the P-GCN model with RGB alone, features pretrained on the other dataset, the other single thresholds, proposal generation and dense captioning on ActivityNet Captions. No mean over the thresholds is printed for THUMOS14.'

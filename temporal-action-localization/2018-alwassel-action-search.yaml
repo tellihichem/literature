@@ -1,0 +1,27 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Action Search: Spotting Actions in Videos and Its Application to Temporal Action Localization'
+  authors:
+  - Humam Alwassel
+  - Fabian Caba Heilbron
+  - Bernard Ghanem
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01240-3_16
+  arxiv: '1706.04269'
+method: Action Search
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: ResNet-152. Fixed ImageNet features for the search model, trained on human search sequences, class scores of the Res3D + S-CNN classifier, fixed action lengths for each class.'
+  protocol_id: null
+  metric: map
+  value: 30.8
+  source: Table 1 (a)
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the other single thresholds, the share of observed frames, the variant with a C3D encoder and classifier and the smaller training sets (ablations), and action spotting on AVA and THUMOS14. The text names an experiment on ActivityNet 1.2 in the supplementary material. No mean over thresholds is printed.'

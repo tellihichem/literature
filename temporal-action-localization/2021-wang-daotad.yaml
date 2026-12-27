@@ -1,0 +1,28 @@
+schema: literature/1
+paper:
+  type: method
+  title: RGB Stream Is Enough for Temporal Action Detection
+  authors:
+  - Chenhao Wang
+  - Hongxiang Cai
+  - Yuxin Zou
+  - Yichao Xiong
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2107.04362'
+method: DaoTAD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/Media-Smart/vedatad
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: ResNet-50 I3D. RGB only. Backbone pretrained on Kinetics, its first two stages frozen.'
+  protocol_id: null
+  metric: map
+  value: 53.8
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. The caption of Table 3 speaks of an average mAP over 0.3 to 0.7, but the table has no such column. The ablation tables print an average (42.5) next to columns for 0.5, 0.6 and 0.7 only and do not say which thresholds it covers, so no mean is recorded. Also reported and not recorded: the other thresholds, the ablation rows and the inference speed.'

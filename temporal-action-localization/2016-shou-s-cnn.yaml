@@ -1,0 +1,27 @@
+schema: literature/1
+paper:
+  type: method
+  title: Temporal Action Localization in Untrimmed Videos via Multi-stage CNNs
+  authors:
+  - Zheng Shou
+  - Dongang Wang
+  - Shih-Fu Chang
+  year: 2016
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2016.119
+  arxiv: '1601.02129'
+method: S-CNN
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/zhengshou/scnn/
+weights: https://github.com/zhengshou/scnn/
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: C3D. No frozen features, three C3D networks for proposal, classification and localization, trained one after the other.'
+  protocol_id: null
+  metric: map
+  value: 19.0
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. No mean over several thresholds is printed. Also reported and not recorded: THUMOS14 at tIoU 0.1 to 0.4, the variants without one of the networks (Table 3 and Figure 7), and MEXaction2. The trimmed training videos of UCF101 and the validation videos with temporal annotations are used for training.'

@@ -1,0 +1,118 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'BasicTAD: an Astounding RGB-Only Baseline for Temporal Action Detection'
+  authors:
+  - Min Yang
+  - Guo Chen
+  - Yin-Dong Zheng
+  - Tong Lu
+  - Limin Wang
+  year: 2023
+  venue: Computer Vision and Image Understanding
+  doi: 10.1016/j.cviu.2023.103692
+  arxiv: '2205.02717'
+method: BasicTAD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/MCG-NJU/BasicTAD
+weights: https://github.com/MCG-NJU/BasicTAD
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: PlusTAD (Anchor-based)
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: R50-SlowOnly. RGB only, 96 frames at 3 FPS, 112 x 112.'
+  protocol_id: null
+  metric: map
+  value: 58.6
+  source: Table 13
+  checked: false
+- dataset: THUMOS14
+  method: PlusTAD (Anchor-based)
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: R50-SlowOnly. RGB only, 96 frames at 3 FPS, 112 x 112.'
+  protocol_id: null
+  metric: map
+  value: 54.9
+  source: Table 13
+  checked: false
+- dataset: THUMOS14
+  method: PlusTAD (Anchor-free)
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: R50-SlowOnly. RGB only, 96 frames at 3 FPS, 112 x 112.'
+  protocol_id: null
+  metric: map
+  value: 57.6
+  source: Table 13
+  checked: false
+- dataset: THUMOS14
+  method: PlusTAD (Anchor-free)
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: R50-SlowOnly. RGB only, 96 frames at 3 FPS, 112 x 112.'
+  protocol_id: null
+  metric: map
+  value: 54.5
+  source: Table 13
+  checked: false
+- dataset: THUMOS14
+  method: PlusTAD (Anchor-based)
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: R50-SlowOnly. RGB only, 192 frames at 6 FPS, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 62.0
+  source: Table 13
+  checked: false
+- dataset: THUMOS14
+  method: PlusTAD (Anchor-based)
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: R50-SlowOnly. RGB only, 192 frames at 6 FPS, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 58.4
+  source: Table 13
+  checked: false
+- dataset: THUMOS14
+  method: PlusTAD (Anchor-free)
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: R50-SlowOnly. RGB only, 192 frames at 6 FPS, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 63.5
+  source: Table 13
+  checked: false
+- dataset: THUMOS14
+  method: PlusTAD (Anchor-free)
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: R50-SlowOnly. RGB only, 192 frames at 6 FPS, 160 x 160.'
+  protocol_id: null
+  metric: map
+  value: 59.6
+  source: Table 13
+  checked: false
+- dataset: ActivityNet-1.3
+  method: PlusTAD (Anchor-based)
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: R50-SlowOnly. RGB only, 96 frames for the whole video, 224 x 224, class scores of video-level action classifiers that are not named.'
+  protocol_id: null
+  metric: map
+  value: 50.04
+  source: Table 15
+  checked: false
+- dataset: ActivityNet-1.3
+  method: PlusTAD (Anchor-based)
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. End-to-end training: R50-SlowOnly. RGB only, 96 frames for the whole video, 224 x 224, class scores of video-level action classifiers that are not named.'
+  protocol_id: null
+  metric: map
+  value: 32.13
+  source: Table 15
+  checked: false
+- dataset: ActivityNet-1.3
+  method: PlusTAD (Anchor-free)
+  protocol_stated: 'Validation set. tIoU 0.5. End-to-end training: R50-SlowOnly. RGB only, 96 frames for the whole video, 224 x 224, class scores of video-level action classifiers that are not named.'
+  protocol_id: null
+  metric: map
+  value: 51.2
+  source: Table 15
+  checked: false
+- dataset: ActivityNet-1.3
+  method: PlusTAD (Anchor-free)
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. End-to-end training: R50-SlowOnly. RGB only, 96 frames for the whole video, 224 x 224, class scores of video-level action classifiers that are not named.'
+  protocol_id: null
+  metric: map
+  value: 33.12
+  source: Table 15
+  checked: false
+notes: 'Read arXiv v3. The paper builds BasicTAD and improves it to PlusTAD; only the four PlusTAD rows of the comparison table are recorded on THUMOS14. Also reported and not recorded: BasicTAD on THUMOS14 with C3D, I3D, R50-I3D and SlowOnly (Tables 1 and 3), the ablations, the other thresholds, FineAction and the inference speed. Tables 9 and 11 print slightly different values at tIoU 0.4, 0.6 and 0.7 for the anchor-free model with 96 frames and 160 x 160.'

@@ -1,0 +1,62 @@
+schema: literature/1
+paper:
+  type: method
+  title: Enriching Local and Global Contexts for Temporal Action Localization
+  authors:
+  - Zixin Zhu
+  - Wei Tang
+  - Le Wang
+  - Nanning Zheng
+  - Gang Hua
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01326
+  arxiv: '2107.12960'
+method: ContextLoc
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/buxiangzhiren/ContextLoc
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: ContextLoc
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. RGB and optical flow, proposals of BSN.'
+  protocol_id: null
+  metric: map
+  value: 54.3
+  source: Table 6
+  checked: false
+- dataset: ActivityNet-1.3
+  method: ContextLoc
+  protocol_stated: 'Validation set. tIoU 0.5. Features: I3D. RGB and optical flow, proposals of BSN.'
+  protocol_id: null
+  metric: map
+  value: 51.24
+  source: Table 7
+  checked: false
+- dataset: ActivityNet-1.3
+  method: ContextLoc
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: I3D. RGB and optical flow, proposals of BSN.'
+  protocol_id: null
+  metric: map
+  value: 30.59
+  source: Table 7
+  checked: false
+- dataset: ActivityNet-1.3
+  method: ContextLoc*
+  protocol_stated: 'Validation set. tIoU 0.5. Features: I3D. RGB and optical flow, proposals of BSN, external video-level class predictions.'
+  protocol_id: null
+  metric: map
+  value: 56.01
+  source: Table 7
+  checked: false
+- dataset: ActivityNet-1.3
+  method: ContextLoc*
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: I3D. RGB and optical flow, proposals of BSN, external video-level class predictions.'
+  protocol_id: null
+  metric: map
+  value: 34.23
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v2. No mean over tIoU 0.3 to 0.7 is printed on THUMOS14; the ablation tables print a mean over 0.1 to 0.9, which is not recorded. Also reported and not recorded: the other thresholds, the variant with a non-local network as P-Net and a lighter variant (ablations on THUMOS14).'

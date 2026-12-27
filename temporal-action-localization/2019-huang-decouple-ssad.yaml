@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Decoupling Localization and Classification in Single Shot Temporal Action Detection
+  authors:
+  - Yupan Huang
+  - Qi Dai
+  - Yutong Lu
+  year: 2019
+  venue: IEEE International Conference on Multimedia and Expo (ICME)
+  doi: 10.1109/icme.2019.00224
+  arxiv: '1904.07442'
+method: Decouple-SSAD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/hypjudy/Decouple-SSAD
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: Decouple-SSAD (Kinetics)
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream network. Two-stream networks pre-trained on Kinetics.'
+  protocol_id: null
+  metric: map
+  value: 44.2
+  source: Table 2
+  checked: false
+- dataset: THUMOS14
+  method: Decouple-SSAD (UCF101)
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream network. Two-stream networks pre-trained on UCF101.'
+  protocol_id: null
+  metric: map
+  value: 35.8
+  source: Table 2
+  checked: false
+notes: Read arXiv v1. The table has the thresholds 0.3 to 0.7 and no mean. Its two own rows are called Ours-UCF101 and Ours-Kinetics, after the pretraining data of the feature extractor. The ablation of the branches is not recorded. THUMOS14 is the only dataset.

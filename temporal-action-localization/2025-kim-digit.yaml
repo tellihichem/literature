@@ -1,0 +1,149 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DiGIT: Multi-Dilated Gated Encoder and Central-Adjacent Region Integrated Decoder for Temporal Action Detection Transformer'
+  authors:
+  - Ho-Joong Kim
+  - Yearang Lee
+  - Jung-Ho Hong
+  - Seong-Whan Lee
+  year: 2025
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52734.2025.02262
+  arxiv: '2505.05711'
+method: DiGIT
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/Dotori-HJ/DiGIT
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: DiGIT
+  protocol_stated: 'Test set. tIoU 0.5. Features: InternVideo2.'
+  protocol_id: null
+  metric: map
+  value: 77.6
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: DiGIT
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: InternVideo2.'
+  protocol_id: null
+  metric: map
+  value: 73.8
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: DiGIT†
+  protocol_stated: 'Test set. tIoU 0.5. Features: InternVideo2. Without NMS.'
+  protocol_id: null
+  metric: map
+  value: 75.6
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: DiGIT†
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: InternVideo2. Without NMS.'
+  protocol_id: null
+  metric: map
+  value: 72.1
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: TadTR + Ours
+  protocol_stated: 'Test set. tIoU 0.5. Features: InternVideo2. MDGE and CAID of DiGIT added to TadTR.'
+  protocol_id: null
+  metric: map
+  value: 73.7
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: TadTR + Ours
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: InternVideo2. MDGE and CAID of DiGIT added to TadTR.'
+  protocol_id: null
+  metric: map
+  value: 69.9
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: DiGIT
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D.'
+  protocol_id: null
+  metric: map
+  value: 71.9
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: DiGIT
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D.'
+  protocol_id: null
+  metric: map
+  value: 69.0
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: DiGIT
+  protocol_stated: 'Validation set. tIoU 0.5. Features: InternVideo2. Class scores of InternVideo2.'
+  protocol_id: null
+  metric: map
+  value: 62.0
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: DiGIT
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: InternVideo2. Class scores of InternVideo2.'
+  protocol_id: null
+  metric: map
+  value: 42.0
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: DiGIT†
+  protocol_stated: 'Validation set. tIoU 0.5. Features: InternVideo2. Class scores of InternVideo2, without NMS.'
+  protocol_id: null
+  metric: map
+  value: 58.9
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: DiGIT†
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: InternVideo2. Class scores of InternVideo2, without NMS.'
+  protocol_id: null
+  metric: map
+  value: 41.3
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: TadTR + Ours
+  protocol_stated: 'Validation set. tIoU 0.5. Features: InternVideo2. MDGE and CAID of DiGIT added to TadTR, class scores of InternVideo2.'
+  protocol_id: null
+  metric: map
+  value: 60.2
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: TadTR + Ours
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: InternVideo2. MDGE and CAID of DiGIT added to TadTR, class scores of InternVideo2.'
+  protocol_id: null
+  metric: map
+  value: 40.5
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: DiGIT
+  protocol_stated: 'Validation set. tIoU 0.5. Features: R(2+1)D. Class scores of the CUHK classifier.'
+  protocol_id: null
+  metric: map
+  value: 54.4
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: DiGIT
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: R(2+1)D. Class scores of the CUHK classifier.'
+  protocol_id: null
+  metric: map
+  value: 37.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Table 1 has five own rows; the four with the best averages are recorded, and DiGIT without NMS on I3D and R(2+1)D features is left out on both datasets. Also reported and not recorded: the other single thresholds, HACS-Segment, and ablations on THUMOS14. The dagger in the table marks the model without NMS.'

@@ -1,0 +1,76 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ActionFormer: Localizing Moments of Actions with Transformers'
+  authors:
+  - Chenlin Zhang
+  - Jianxin Wu
+  - Yin Li
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-19772-7_29
+  arxiv: '2202.07925'
+method: ActionFormer
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/happyharrycn/actionformer_release
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. Two-stream I3D pretrained on Kinetics, without score fusion.'
+  protocol_id: null
+  metric: map
+  value: 71.0
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. Two-stream I3D pretrained on Kinetics, without score fusion.'
+  protocol_id: null
+  metric: map
+  value: 66.8
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: TSP. R(2+1)D network.'
+  protocol_id: null
+  metric: map
+  value: 59.1
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: TSP. R(2+1)D network.'
+  protocol_id: null
+  metric: map
+  value: 55.6
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. Features: I3D. Two-stream I3D, class scores of the CUHK & ETHZ & SIAT classifier (2017).'
+  protocol_id: null
+  metric: map
+  value: 53.5
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: I3D. Two-stream I3D, class scores of the CUHK & ETHZ & SIAT classifier (2017).'
+  protocol_id: null
+  metric: map
+  value: 35.6
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSP. R(2+1)D network, class scores of the CUHK & ETHZ & SIAT classifier (2017).'
+  protocol_id: null
+  metric: map
+  value: 54.7
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: TSP. R(2+1)D network, class scores of the CUHK & ETHZ & SIAT classifier (2017).'
+  protocol_id: null
+  metric: map
+  value: 36.6
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the other single thresholds, EPIC-Kitchens 100, and ablations on THUMOS14. The ablation table lists the THUMOS14 model with I3D features without the fusion of external classification scores, while the appendix says that the ablations there use score fusion and prints the same values for the default model.'

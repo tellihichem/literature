@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'G-TAD: Sub-Graph Localization for Temporal Action Detection'
+  authors:
+  - Mengmeng Xu
+  - Chen Zhao
+  - David S. Rojas
+  - Ali Thabet
+  - Bernard Ghanem
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.01017
+  arxiv: '1911.11462'
+method: G-TAD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/frostinassiky/gtad
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: G-TAD
+  protocol_stated: 'Test set. tIoU 0.5. Features: TSN. Video classification scores of UntrimmedNets and Xiong et al. Features pretrained on Kinetics.'
+  protocol_id: null
+  metric: map
+  value: 40.2
+  source: Table 2
+  checked: false
+- dataset: THUMOS14
+  method: G-TAD+P-GCN
+  protocol_stated: 'Test set. tIoU 0.5. Features: TSN. Video classification scores of UntrimmedNets and Xiong et al. Proposals post-processed with P-GCN, whose features are not named, features pretrained on Kinetics.'
+  protocol_id: null
+  metric: map
+  value: 51.6
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. Features: two-stream network. RGB and optical flow. Video classification scores of UntrimmedNets and Xiong et al.'
+  protocol_id: null
+  metric: map
+  value: 50.36
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: two-stream network. RGB and optical flow. Video classification scores of UntrimmedNets and Xiong et al.'
+  protocol_id: null
+  metric: map
+  value: 34.09
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. No mean over the thresholds is printed for THUMOS14. The paper names two sources of video classification scores and does not say which one is used on which dataset. Table 5 gives the THUMOS14 values of the final model with two decimals (40.16 at tIoU 0.5) under a head that says validation, while Table 2 says testing set. Also reported and not recorded: the other thresholds and the ablation rows.'

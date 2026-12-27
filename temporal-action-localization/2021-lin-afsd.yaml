@@ -1,0 +1,40 @@
+schema: literature/1
+paper:
+  type: method
+  title: Learning Salient Boundary Feature for Anchor-free Temporal Action Localization
+  authors:
+  - Chuming Lin
+  - Chengming Xu
+  - Donghao Luo
+  - Yabiao Wang
+  - Ying Tai
+  - Chengjie Wang
+  - Jilin Li
+  - Feiyue Huang
+  - Yanwei Fu
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00333
+  arxiv: '2103.13137'
+method: AFSD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/TencentYoutuResearch/ActionDetection-AFSD
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. End-to-end training: I3D. RGB and optical flow, results of the two streams averaged, I3D pre-trained on Kinetics.'
+  protocol_id: null
+  metric: map
+  value: 55.5
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. End-to-end training: I3D. RGB and optical flow, results of the two streams averaged, I3D pre-trained on Kinetics.'
+  protocol_id: null
+  metric: map
+  value: 52.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Table 1 also has values on ActivityNet 1.3; they are not recorded, because the paper lists the training, validation and testing subsets and does not say on which one it evaluates. Also reported and not recorded: the other single thresholds, ablations of the RGB model on THUMOS14, and the inference speed.'

@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TE-TAD: Towards Full End-to-End Temporal Action Detection via Time-Aligned Coordinate Expression'
+  authors:
+  - Ho-Joong Kim
+  - Jung-Ho Hong
+  - Heejo Kong
+  - Seong-Whan Lee
+  year: 2024
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52733.2024.01782
+  arxiv: '2404.02405'
+method: TE-TAD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/Dotori-HJ/TE-TAD
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: TE-TAD
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. Without NMS.'
+  protocol_id: null
+  metric: map
+  value: 69.5
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: TE-TAD
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. Without NMS.'
+  protocol_id: null
+  metric: map
+  value: 66.4
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: TE-TAD w/ NMS
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. With NMS.'
+  protocol_id: null
+  metric: map
+  value: 71.3
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: TE-TAD w/ NMS
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. With NMS.'
+  protocol_id: null
+  metric: map
+  value: 67.9
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  method: TE-TAD
+  protocol_stated: 'Validation set. tIoU 0.5. Features: R(2+1)D. Class scores of an external classifier, not named. Without NMS.'
+  protocol_id: null
+  metric: map
+  value: 54.0
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  method: TE-TAD
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: R(2+1)D. Class scores of an external classifier, not named. Without NMS.'
+  protocol_id: null
+  metric: map
+  value: 37.0
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  method: TE-TAD w/ NMS
+  protocol_stated: 'Validation set. tIoU 0.5. Features: R(2+1)D. Class scores of an external classifier, not named. With NMS.'
+  protocol_id: null
+  metric: map
+  value: 54.2
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  method: TE-TAD w/ NMS
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: R(2+1)D. Class scores of an external classifier, not named. With NMS.'
+  protocol_id: null
+  metric: map
+  value: 37.1
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: mAP at the other single thresholds and the results on EPIC-Kitchens. End-to-end in this paper means a detector without sliding window and NMS; the video features come from a pretrained backbone. The implementation details are in a supplement that is not part of the arXiv PDF.'

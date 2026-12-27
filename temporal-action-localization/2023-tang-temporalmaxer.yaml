@@ -1,0 +1,34 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TemporalMaxer: Maximize Temporal Context with only Max Pooling for Temporal Action Localization'
+  authors:
+  - Tuan N. Tang
+  - Kwonyoung Kim
+  - Kwanghoon Sohn
+  year: 2023
+  venue: null
+  doi: null
+  arxiv: '2303.09055'
+method: TemporalMaxer
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/TuanTNG/TemporalMaxer
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. Two-stream features pretrained on Kinetics.'
+  protocol_id: null
+  metric: map
+  value: 71.8
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. Two-stream features pretrained on Kinetics.'
+  protocol_id: null
+  metric: map
+  value: 67.7
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. ActivityNet is not used. Also reported and not recorded: the other thresholds, the results on EPIC-Kitchens 100, MUSES and MultiTHUMOS, the ablation on pooling blocks and kernel sizes, and the inference time.'

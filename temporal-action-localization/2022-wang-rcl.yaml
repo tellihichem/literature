@@ -1,0 +1,70 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'RCL: Recurrent Continuous Localization for Temporal Action Detection'
+  authors:
+  - Qiang Wang
+  - Yanhao Zhang
+  - Yun Zheng
+  - Pan Pan
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01320
+  arxiv: '2203.07112'
+method: RCL
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. Two-stream features pretrained on Kinetics. Fused with video-level class scores of UntrimmedNets and TSN.'
+  protocol_id: null
+  metric: map
+  value: 52.9
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSP. Fused with video-level class scores of UntrimmedNets and TSN.'
+  protocol_id: null
+  metric: map
+  value: 55.15
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: TSP. Fused with video-level class scores of UntrimmedNets and TSN.'
+  protocol_id: null
+  metric: map
+  value: 37.65
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. Features: TSN. Fused with video-level class scores of UntrimmedNets and TSN.'
+  protocol_id: null
+  metric: map
+  value: 54.19
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: TSN. Fused with video-level class scores of UntrimmedNets and TSN.'
+  protocol_id: null
+  metric: map
+  value: 35.98
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. Features: I3D. Two-stream features pretrained on Kinetics. Fused with video-level class scores of UntrimmedNets and TSN.'
+  protocol_id: null
+  metric: map
+  value: 51.74
+  source: Table 2
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: I3D. Two-stream features pretrained on Kinetics. Fused with video-level class scores of UntrimmedNets and TSN.'
+  protocol_id: null
+  metric: map
+  value: 34.39
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the other single thresholds, the values for short actions and the ablation tables. No mean over the thresholds is printed for THUMOS14. In Table 6 the gain printed next to the mean with TSP features does not match the two means of the table.'

@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'CTAP: Complementary Temporal Action Proposal Generation'
+  authors:
+  - Jiyang Gao
+  - Kan Chen
+  - Ram Nevatia
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01216-8_5
+  arxiv: '1807.04821'
+method: CTAP
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/jiyanggao/CTAP
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: CTAP-F16
+  protocol_stated: 'Test set. tIoU 0.5. Features: denseflow CNN. Optical flow only, unit size 16. Proposals of CTAP with the SCNN action detector.'
+  protocol_id: null
+  metric: map
+  value: 27.9
+  source: Table 3
+  checked: false
+- dataset: THUMOS14
+  method: CTAP-TS6
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream network. RGB and optical flow, unit size 6. Proposals of CTAP with the SCNN action detector.'
+  protocol_id: null
+  metric: map
+  value: 29.9
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. CTAP makes proposals, and the detection results come from the proposals with the SCNN detector. Only the mAP at tIoU 0.5 is printed for THUMOS14. No detection mAP is reported for ActivityNet v1.3. Also reported and not recorded: the average recall and AUC of the proposals on both datasets.'

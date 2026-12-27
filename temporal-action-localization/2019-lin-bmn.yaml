@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'BMN: Boundary-Matching Network for Temporal Action Proposal Generation'
+  authors:
+  - Tianwei Lin
+  - Xiao Liu
+  - Xin Li
+  - Errui Ding
+  - Shilei Wen
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00399
+  arxiv: '1907.09702'
+method: BMN
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: BMN + UntrimmedNet
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream network. RGB and optical flow. Class scores of UntrimmedNet. Features pretrained on ActivityNet-1.3.'
+  protocol_id: null
+  metric: map
+  value: 38.8
+  source: Table 7
+  checked: false
+- dataset: THUMOS14
+  method: BMN + SCNN-classifier
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream network. RGB and optical flow. Class scores of the SCNN-classifier. Features pretrained on ActivityNet-1.3.'
+  protocol_id: null
+  metric: map
+  value: 32.2
+  source: Table 7
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. Features: two-stream network. RGB and optical flow. Class scores of the CUHK & ETHZ & SIAT submission to ActivityNet Challenge 2017. Features pretrained on ActivityNet-1.3.'
+  protocol_id: null
+  metric: map
+  value: 50.07
+  source: Table 6
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: two-stream network. RGB and optical flow. Class scores of the CUHK & ETHZ & SIAT submission to ActivityNet Challenge 2017. Features pretrained on ActivityNet-1.3.'
+  protocol_id: null
+  metric: map
+  value: 33.85
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v1. No mean over the thresholds is printed for THUMOS14. Also reported and not recorded: the average recall and AUC of the proposals, the other thresholds, the average mAP on the ActivityNet-1.3 testing set (Table 6), the ablation against BSN and the test on unseen classes. The columns of Table 7 run from 0.7 to 0.3.'

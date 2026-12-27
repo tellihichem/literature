@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TURN TAP: Temporal Unit Regression Network for Temporal Action Proposals'
+  authors:
+  - Jiyang Gao
+  - Zhenheng Yang
+  - Chen Sun
+  - Kan Chen
+  - Ram Nevatia
+  year: 2017
+  venue: IEEE International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2017.392
+  arxiv: '1703.06189'
+method: TURN
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/jiyanggao/TURN-TAP
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: TURN-C3D-16 + SVM
+  protocol_stated: 'Test set. tIoU 0.5. Features: C3D. C3D pretrained on Sports1m. One-vs-all linear SVM classifiers on C3D fc6 features.'
+  protocol_id: null
+  metric: map
+  value: 16.4
+  source: Table 3
+  checked: false
+- dataset: THUMOS14
+  method: TURN-FL-16 + SVM
+  protocol_stated: 'Test set. tIoU 0.5. Features: dense flow CNN. Optical flow for the proposals, BN-Inception pretrained on ActivityNet v1.3. One-vs-all linear SVM classifiers on C3D fc6 features.'
+  protocol_id: null
+  metric: map
+  value: 17.8
+  source: Table 3
+  checked: false
+- dataset: THUMOS14
+  method: TURN-C3D-16 + S-CNN
+  protocol_stated: 'Test set. tIoU 0.5. Features: C3D. C3D pretrained on Sports1m. Pretrained localization network of S-CNN as the localizer.'
+  protocol_id: null
+  metric: map
+  value: 22.5
+  source: Table 3
+  checked: false
+- dataset: THUMOS14
+  method: TURN-FL-16 + S-CNN
+  protocol_stated: 'Test set. tIoU 0.5. Features: dense flow CNN. Optical flow for the proposals, BN-Inception pretrained on ActivityNet v1.3. Pretrained localization network of S-CNN as the localizer.'
+  protocol_id: null
+  metric: map
+  value: 25.6
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: mAP at tIoU 0.1 to 0.4 on THUMOS14, average recall of the proposals, mAP on two subsets of ActivityNet 1.1, and proposal recall on ActivityNet 1.2 and 1.3. The paper prints no mean over the thresholds.'

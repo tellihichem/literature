@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: Gaussian Temporal Awareness Networks for Action Localization
+  authors:
+  - Fuchen Long
+  - Ting Yao
+  - Zhaofan Qiu
+  - Xinmei Tian
+  - Jiebo Luo
+  - Tao Mei
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00043
+  arxiv: '1909.03877'
+method: GTAN
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: GTAN
+  protocol_stated: 'Test set. tIoU 0.5. Features: P3D. The paper says that the whole network is trained end-to-end.'
+  protocol_id: null
+  metric: map
+  value: 38.8
+  source: Table 5
+  checked: false
+- dataset: THUMOS14
+  method: GTAN (C3D)
+  protocol_stated: 'Test set. tIoU 0.5. Features: C3D. The paper says that the whole network is trained end-to-end.'
+  protocol_id: null
+  metric: map
+  value: 37.9
+  source: Table 5
+  checked: false
+- dataset: ActivityNet-1.3
+  method: GTAN
+  protocol_stated: 'Validation set. tIoU 0.5. Features: P3D. The paper says that the whole network is trained end-to-end.'
+  protocol_id: null
+  metric: map
+  value: 52.61
+  source: Table 6
+  checked: false
+- dataset: ActivityNet-1.3
+  method: GTAN
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: P3D. The paper says that the whole network is trained end-to-end.'
+  protocol_id: null
+  metric: map
+  value: 34.31
+  source: Table 6
+  checked: false
+notes: Read arXiv v1. No mean is printed for THUMOS14; its columns are the tIoU thresholds 0.1 to 0.5. The average mAP on the ActivityNet v1.3 test server and the proposal results (AR and AUC) are reported and not recorded. The ablation in Tables 3 and 4 gives 38.2 for the full model on THUMOS14, while the comparison in Table 5 gives 38.8; the value of Table 5 is recorded.

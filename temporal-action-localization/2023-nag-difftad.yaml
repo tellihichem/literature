@@ -1,0 +1,70 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DiffTAD: Temporal Action Detection with Proposal Denoising Diffusion'
+  authors:
+  - Sauradip Nag
+  - Xiatian Zhu
+  - Jiankang Deng
+  - Yi-Zhe Song
+  - Tao Xiang
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.00951
+  arxiv: '2303.14863'
+method: DiffTAD
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/sauradip/DiffusionTAD
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: DiffTAD (1-step)
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. RGB and optical flow. I3D pretrained on Kinetics. Late fusion of the RGB and flow proposals. 1 sampling step.'
+  protocol_id: null
+  metric: map
+  value: 64.7
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: DiffTAD (1-step)
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. RGB and optical flow. I3D pretrained on Kinetics. Late fusion of the RGB and flow proposals. 1 sampling step.'
+  protocol_id: null
+  metric: map
+  value: 63.8
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: DiffTAD (5-step)
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. RGB and optical flow. I3D pretrained on Kinetics. Late fusion of the RGB and flow proposals. 5 sampling steps.'
+  protocol_id: null
+  metric: map
+  value: 69.9
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: DiffTAD (5-step)
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. RGB and optical flow. I3D pretrained on Kinetics. Late fusion of the RGB and flow proposals. 5 sampling steps.'
+  protocol_id: null
+  metric: map
+  value: 67.2
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: DiffTAD (10-step)
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. RGB and optical flow. I3D pretrained on Kinetics. Late fusion of the RGB and flow proposals. 10 sampling steps.'
+  protocol_id: null
+  metric: map
+  value: 71.2
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  method: DiffTAD (10-step)
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. RGB and optical flow. I3D pretrained on Kinetics. Late fusion of the RGB and flow proposals. 10 sampling steps.'
+  protocol_id: null
+  metric: map
+  value: 68.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Table 1 also has mAP values on ActivityNet v1.3; they are not recorded because the paper names a training, a validation and a testing subset and does not say which one is used for the evaluation. Also not recorded: the generative baseline adapted from DiffusionDet, AR@AN, and the ablations. Table 5 gives for 30 proposals and 5 steps the values that Table 1 gives for 10 steps.'

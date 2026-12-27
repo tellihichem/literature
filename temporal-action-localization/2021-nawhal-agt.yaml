@@ -1,0 +1,26 @@
+schema: literature/1
+paper:
+  type: method
+  title: Activity Graph Transformer for Temporal Action Localization
+  authors:
+  - Megha Nawhal
+  - Greg Mori
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2101.08540'
+method: AGT
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. RGB and optical flow, I3D pre-trained on Kinetics and not fine-tuned.'
+  protocol_id: null
+  metric: map
+  value: 50.2
+  source: Table 1
+  checked: false
+notes: Read arXiv v2. The comparison table for THUMOS14 has the thresholds 0.1 to 0.5 and no mean. The ablation tables print a mean over these thresholds (63.0), which is another mean and is not recorded. Charades and EPIC-Kitchens100 are not recorded. The paper calls the model end-to-end, but the appendix says that the I3D network is not fine-tuned.

@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: Learning to Refactor Action and Co-occurrence Features for Temporal Action Localization
+  authors:
+  - Kun Xia
+  - Le Wang
+  - Sanping Zhou
+  - Nanning Zheng
+  - Wei Tang
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01351
+  arxiv: '2206.11493'
+method: RefactorNet
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  protocol_stated: 'Test set. tIoU 0.5. Features: I3D. RGB and optical flow. Proposals of BSN.'
+  protocol_id: null
+  metric: map
+  value: 58.6
+  source: Table 1
+  checked: false
+- dataset: THUMOS14
+  protocol_stated: 'Test set. Mean over tIoU 0.3 to 0.7. Features: I3D. RGB and optical flow. Proposals of BSN.'
+  protocol_id: null
+  metric: map
+  value: 54.8
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. tIoU 0.5. Features: I3D. RGB and optical flow. Video-level classification results of Xiong et al. (CUHK & ETHZ & SIAT submission). Proposals of BSN.'
+  protocol_id: null
+  metric: map
+  value: 56.6
+  source: Table 1
+  checked: false
+- dataset: ActivityNet-1.3
+  protocol_stated: 'Validation set. Mean over tIoU 0.5 to 0.95. Features: I3D. RGB and optical flow. Video-level classification results of Xiong et al. (CUHK & ETHZ & SIAT submission). Proposals of BSN.'
+  protocol_id: null
+  metric: map
+  value: 38.6
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the mAP at the other single thresholds, the ablation rows on THUMOS14, and the classification accuracy and the mean tIoU of high-quality proposals.'

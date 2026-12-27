@@ -1,0 +1,28 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Video Mamba Suite: State Space Model as a Versatile Alternative for Video Understanding'
+  authors:
+  - Guo Chen
+  - Yifei Huang
+  - Jilan Xu
+  - Baoqi Pei
+  - Zhe Chen
+  - Zhiqi Li
+  - Jiahao Wang
+  - Kunchang Li
+  - Tong Lu
+  - Limin Wang
+  year: 2026
+  venue: International Journal of Computer Vision
+  doi: 10.1007/s11263-025-02597-y
+  arxiv: '2403.09626'
+  coverage: partial
+method: ActionMamba
+taxonomy:
+  task: temporal-action-localization
+code: https://github.com/OpenGVLab/video-mamba-suite
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v1. The paper is a study of Mamba on many video tasks; the part on this task is ActionMamba in Section 4.1 and Appendix A7.1. Tables A12 and A13 print the mAP on THUMOS-14 and ActivityNet for ActionMamba with ViM and DBM blocks, but the paper names neither the split nor the features, and not the version of ActivityNet, so nothing is recorded. HACS Segment and FineAction are also reported. The ActionFormer rows of Table 1 (HACS Segment) and Table A13 (ActivityNet) print the same values at tIoU 0.75 and 0.95.

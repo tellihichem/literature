@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Cascaded Boundary Regression for Temporal Action Detection
+  authors:
+  - Jiyang Gao
+  - Zhenheng Yang
+  - Ram Nevatia
+  year: 2017
+  venue: British Machine Vision Conference (BMVC)
+  doi: 10.5244/c.31.52
+  arxiv: '1705.01180'
+method: CBR
+taxonomy:
+  task: temporal-action-localization
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: THUMOS14
+  method: CBR-C3D
+  protocol_stated: 'Test set. tIoU 0.5. Features: C3D. C3D pretrained on Sports1M.'
+  protocol_id: null
+  metric: map
+  value: 22.7
+  source: Table 5
+  checked: false
+- dataset: THUMOS14
+  method: CBR-TS
+  protocol_stated: 'Test set. tIoU 0.5. Features: two-stream CNN. RGB and optical flow, two-stream model pretrained on ActivityNet v1.3.'
+  protocol_id: null
+  metric: map
+  value: 31.0
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. No mean over several thresholds is printed. Also reported and not recorded: THUMOS14 at tIoU 0.1 to 0.4, 0.6 and 0.7, the recall of the proposals, the ablations on the offsets and the cascade steps, and TVSeries.'
