@@ -1,0 +1,40 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'High-Order Information Matters: Learning Relation and Topology for Occluded Person Re-Identification'
+  authors:
+  - Guan'an Wang
+  - Shuo Yang
+  - Huanyu Liu
+  - Zhicheng Wang
+  - Yang Yang
+  - Shuliang Wang
+  - Gang Yu
+  - Erjin Zhou
+  - Jian Sun
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00648
+  arxiv: '2003.08177'
+method: HOReID
+taxonomy:
+  task: person-re-identification
+code: https://github.com/wangguanan/HOReID
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, input 256 x 128, 120 epochs, key-points model HR-Net pretrained on COCO, top n neighbors refined with the topology similarity.
+  protocol_id: null
+  metric: map
+  value: 84.9
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. ResNet50 backbone, input 256 x 128, 120 epochs, key-points model HR-Net pretrained on COCO, top n neighbors refined with the topology similarity.
+  protocol_id: null
+  metric: accuracy
+  value: 94.2
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v4. The paper is on occluded person re-identification; its result on the holistic dataset Market-1501 is recorded. It states the COCO pretraining of the key-points model and no pretraining of the ResNet50 backbone. Also reported and not recorded: DukeMTMC-reID, Occluded-Duke, Occluded-REID, Partial-REID and Partial-iLIDS.'

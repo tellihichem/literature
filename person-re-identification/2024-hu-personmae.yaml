@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PersonMAE: Person Re-Identification Pre-Training with Masked AutoEncoders'
+  authors:
+  - Hezhen Hu
+  - Xiaoyi Dong
+  - Jianmin Bao
+  - Dongdong Chen
+  - Lu Yuan
+  - Dong Chen
+  - Houqiang Li
+  year: 2024
+  venue: IEEE Transactions on Multimedia
+  doi: 10.1109/tmm.2024.3405649
+  arxiv: '2311.04496'
+method: PersonMAE
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: PersonMAE (ViT-B)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. ViT-B backbone, MGN head, 60 epochs.
+  protocol_id: null
+  metric: map
+  value: 93.6
+  source: Table I
+  checked: false
+- dataset: Market-1501
+  method: PersonMAE (ViT-B)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. ViT-B backbone, MGN head, 60 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 97.1
+  source: Table I
+  checked: false
+- dataset: Market-1501
+  method: PersonMAE (ViT-S)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. ViT-S backbone, MGN head, 60 epochs.
+  protocol_id: null
+  metric: map
+  value: 92.5
+  source: Table I
+  checked: false
+- dataset: Market-1501
+  method: PersonMAE (ViT-S)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. ViT-S backbone, MGN head, 60 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 96.7
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: PersonMAE (ViT-B)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. ViT-B backbone, MGN head, 60 epochs.
+  protocol_id: null
+  metric: map
+  value: 79.8
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: PersonMAE (ViT-B)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. ViT-B backbone, MGN head, 60 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 91.4
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: PersonMAE (ViT-S)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. ViT-S backbone, MGN head, 60 epochs.
+  protocol_id: null
+  metric: map
+  value: 75.2
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: PersonMAE (ViT-S)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. ViT-S backbone, MGN head, 60 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 89.1
+  source: Table I
+  checked: false
+notes: 'Read arXiv v1. The pretraining is self-supervised on LUPerson, and the values are for supervised fine-tuning. Also reported and not recorded: Occluded-Duke, the results with unsupervised domain adaptation and with unsupervised learning, the ablation studies with a pretraining of 50 epochs, and a combination of DINO and MAE that the authors use as a comparison.'

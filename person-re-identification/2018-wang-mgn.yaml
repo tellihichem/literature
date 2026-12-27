@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: Learning Discriminative Features with Multiple Granularities for Person Re-Identification
+  authors:
+  - Guanshuo Wang
+  - Yufeng Yuan
+  - Xiong Chen
+  - Jiwei Li
+  - Xi Zhou
+  year: 2018
+  venue: Proceedings of the 26th ACM international conference on Multimedia
+  doi: 10.1145/3240508.3240552
+  arxiv: '1804.01438'
+method: MGN
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50, input 384 x 128, global and part features, 80 epochs, features averaged with the flipped image.
+  protocol_id: null
+  metric: map
+  value: 86.9
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50, input 384 x 128, global and part features, 80 epochs, features averaged with the flipped image.
+  protocol_id: null
+  metric: accuracy
+  value: 95.7
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. ResNet-50, input 384 x 128, global and part features, 80 epochs, features averaged with the flipped image.
+  protocol_id: null
+  metric: map
+  value: 94.2
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. ResNet-50, input 384 x 128, global and part features, 80 epochs, features averaged with the flipped image.
+  protocol_id: null
+  metric: accuracy
+  value: 96.6
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: multi-query values on Market-1501, DukeMTMC-reID, CUHK03, and ablations on the branches and the losses.'

@@ -1,0 +1,121 @@
+schema: literature/1
+paper:
+  type: method
+  title: Self-Supervised Pre-Training for Transformer-Based Person Re-Identification
+  authors:
+  - Hao Luo
+  - Pichao Wang
+  - Yi Xu
+  - Feng Ding
+  - Yanxin Zhou
+  - Fan Wang
+  - Hao Li
+  - Rong Jin
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2111.12084'
+method: TransReID-SSL
+taxonomy:
+  task: person-re-identification
+code: https://github.com/michuanhaohao/TransReID-SSL
+weights: https://github.com/michuanhaohao/TransReID-SSL
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: TransReID-SSL (ViT_I-S)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-S backbone with IBN-based convolution stem, input 256 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: map
+  value: 91.3
+  source: Table 7
+  checked: false
+- dataset: Market-1501
+  method: TransReID-SSL (ViT_I-S)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-S backbone with IBN-based convolution stem, input 256 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: accuracy
+  value: 96.2
+  source: Table 7
+  checked: false
+- dataset: MSMT17
+  method: TransReID-SSL (ViT_I-S)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-S backbone with IBN-based convolution stem, input 256 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: map
+  value: 68.1
+  source: Table 7
+  checked: false
+- dataset: MSMT17
+  method: TransReID-SSL (ViT_I-S)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-S backbone with IBN-based convolution stem, input 256 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: accuracy
+  value: 86.1
+  source: Table 7
+  checked: false
+- dataset: Market-1501
+  method: TransReID-SSL (ViT_I-S↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-S backbone with IBN-based convolution stem, input 384 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: map
+  value: 91.7
+  source: Table 7
+  checked: false
+- dataset: Market-1501
+  method: TransReID-SSL (ViT_I-S↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-S backbone with IBN-based convolution stem, input 384 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: accuracy
+  value: 96.3
+  source: Table 7
+  checked: false
+- dataset: MSMT17
+  method: TransReID-SSL (ViT_I-S↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-S backbone with IBN-based convolution stem, input 384 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: map
+  value: 70.5
+  source: Table 7
+  checked: false
+- dataset: MSMT17
+  method: TransReID-SSL (ViT_I-S↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-S backbone with IBN-based convolution stem, input 384 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: accuracy
+  value: 87.8
+  source: Table 7
+  checked: false
+- dataset: Market-1501
+  method: TransReID-SSL (ViT_I-B↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-B backbone with IBN-based convolution stem, input 384 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: map
+  value: 93.2
+  source: Table 7
+  checked: false
+- dataset: Market-1501
+  method: TransReID-SSL (ViT_I-B↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-B backbone with IBN-based convolution stem, input 384 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: accuracy
+  value: 96.7
+  source: Table 7
+  checked: false
+- dataset: MSMT17
+  method: TransReID-SSL (ViT_I-B↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-B backbone with IBN-based convolution stem, input 384 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: map
+  value: 75.0
+  source: Table 7
+  checked: false
+- dataset: MSMT17
+  method: TransReID-SSL (ViT_I-B↑384)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on LUPerson. ViT_I-B backbone with IBN-based convolution stem, input 384 x 128, DINO pretraining on the 50% of LUPerson selected by CFS, no side information.
+  protocol_id: null
+  metric: accuracy
+  value: 89.5
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: unsupervised and domain-adaptive results, the comparison of pretraining methods, data selection and patch embeddings (Tables 1, 4, 5, 6, 10 and 12), and MGN and BOT pretrained on LUPerson as compared methods. The paper gives its models no name of their own, so the method is named after the code link that it prints; the paper says that code and models will be released there. The running text calls the models of Table 7 ViT-S↑384 and ViT-B↑384, while the table prints them with the IBN-based convolution stem (ViT_I).'

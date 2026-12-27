@@ -1,0 +1,117 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'CLIP-ReID: Exploiting Vision-Language Model for Image Re-Identification without Concrete Text Labels'
+  authors:
+  - Siyuan Li
+  - Li Sun
+  - Qingli Li
+  year: 2023
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v37i1.25225
+  arxiv: '2211.13977'
+  coverage: partial
+method: CLIP-ReID
+taxonomy:
+  task: person-re-identification
+code: https://github.com/Syliz517/CLIP-ReID
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: CLIP-ReID (CNN)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ResNet-50 backbone.
+  protocol_id: null
+  metric: map
+  value: 89.8
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: CLIP-ReID (CNN)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ResNet-50 backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 95.7
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: CLIP-ReID (ViT)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ViT-B/16 backbone.
+  protocol_id: null
+  metric: map
+  value: 89.6
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: CLIP-ReID (ViT)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ViT-B/16 backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 95.5
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: CLIP-ReID+SIE+OLP
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ViT-B/16 backbone, camera information (SIE), overlapping patches (OLP).
+  protocol_id: null
+  metric: map
+  value: 90.5
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: CLIP-ReID+SIE+OLP
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ViT-B/16 backbone, camera information (SIE), overlapping patches (OLP).
+  protocol_id: null
+  metric: accuracy
+  value: 95.4
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: CLIP-ReID (CNN)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ResNet-50 backbone.
+  protocol_id: null
+  metric: map
+  value: 63.0
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: CLIP-ReID (CNN)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ResNet-50 backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 84.4
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: CLIP-ReID (ViT)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ViT-B/16 backbone.
+  protocol_id: null
+  metric: map
+  value: 73.4
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: CLIP-ReID (ViT)
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ViT-B/16 backbone.
+  protocol_id: null
+  metric: accuracy
+  value: 88.7
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: CLIP-ReID+SIE+OLP
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ViT-B/16 backbone, camera information (SIE), overlapping patches (OLP).
+  protocol_id: null
+  metric: map
+  value: 75.8
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: CLIP-ReID+SIE+OLP
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on CLIP data. ViT-B/16 backbone, camera information (SIE), overlapping patches (OLP).
+  protocol_id: null
+  metric: accuracy
+  value: 89.7
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v4. The paper is on person and vehicle re-identification, and only the person part is recorded. Also reported and not recorded: the baselines, the ablations on MSMT17 and Market-1501, DukeMTMC-reID, Occluded-Duke, and the vehicle datasets VeRi-776 and VehicleID. The input size is given only indirectly: a star in Table 2 marks inputs larger than 256 x 128, and the rows of the paper have no star. Table 8 of the supplementary material prints a rank-1 of 88.6 for the ViT model on MSMT17, where Table 2 has 88.7.'

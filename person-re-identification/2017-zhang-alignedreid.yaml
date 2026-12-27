@@ -1,0 +1,58 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'AlignedReID: Surpassing Human-Level Performance in Person Re-Identification'
+  authors:
+  - Xuan Zhang
+  - Hao Luo
+  - Xing Fan
+  - Weilai Xiang
+  - Yixiao Sun
+  - Qiqi Xiao
+  - Wei Jiang
+  - Chi Zhang
+  - Jian Sun
+  year: 2017
+  venue: null
+  doi: null
+  arxiv: '1711.08184'
+method: AlignedReID
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: AlignedReID
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. Resnet50 base model, input 224 x 224, mutual learning, global feature, one model trained on Market1501, CUHK03 and CUHK-SYSU together.
+  protocol_id: null
+  metric: map
+  value: 79.3
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: AlignedReID
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. Resnet50 base model, input 224 x 224, mutual learning, global feature, one model trained on Market1501, CUHK03 and CUHK-SYSU together.
+  protocol_id: null
+  metric: accuracy
+  value: 91.8
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: AlignedReID (RK)
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. Resnet50 base model, input 224 x 224, mutual learning, global feature, one model trained on Market1501, CUHK03 and CUHK-SYSU together.
+  protocol_id: null
+  metric: map
+  value: 90.7
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: AlignedReID (RK)
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. Resnet50 base model, input 224 x 224, mutual learning, global feature, one model trained on Market1501, CUHK03 and CUHK-SYSU together.
+  protocol_id: null
+  metric: accuracy
+  value: 94.4
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: CUHK03, CUHK-SYSU, the models without mutual learning, the Resnet50-Xception model, and the accuracy of human annotators. Table 3 does not name the base model; its values without re-ranking are those of the Resnet50 row with both mutual losses in Table 2.'

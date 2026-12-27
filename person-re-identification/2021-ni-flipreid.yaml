@@ -1,0 +1,147 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'FlipReID: Closing the Gap between Training and Inference in Person Re-Identification'
+  authors:
+  - Xingyang Ni
+  - Esa Rahtu
+  year: 2021
+  venue: 9th European Workshop on Visual Information Processing (EUVIP)
+  doi: 10.1109/euvip50544.2021.9484010
+  arxiv: '2105.05639'
+method: FlipReID
+taxonomy:
+  task: person-re-identification
+code: https://github.com/nixingyang/FlipReID
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: FlipReID, ResNeSt50
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNeSt50 backbone, with flipping loss, mean feature of the original and the flipped image.
+  protocol_id: null
+  metric: map
+  value: 89.6
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FlipReID, ResNeSt50
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNeSt50 backbone, with flipping loss, mean feature of the original and the flipped image.
+  protocol_id: null
+  metric: accuracy
+  value: 95.5
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FlipReID, ResNeSt50
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNeSt50 backbone, with flipping loss, mean feature of the original and the flipped image, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: map
+  value: 94.7
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FlipReID, ResNeSt50
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNeSt50 backbone, with flipping loss, mean feature of the original and the flipped image, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: accuracy
+  value: 95.8
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FlipReID, IBN-ResNet50
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. IBN-ResNet50 backbone, with flipping loss, mean feature of the original and the flipped image.
+  protocol_id: null
+  metric: map
+  value: 88.6
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FlipReID, IBN-ResNet50
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. IBN-ResNet50 backbone, with flipping loss, mean feature of the original and the flipped image.
+  protocol_id: null
+  metric: accuracy
+  value: 95.0
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FlipReID, IBN-ResNet50
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. IBN-ResNet50 backbone, with flipping loss, mean feature of the original and the flipped image, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: map
+  value: 94.1
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  method: FlipReID, IBN-ResNet50
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. IBN-ResNet50 backbone, with flipping loss, mean feature of the original and the flipped image, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: accuracy
+  value: 95.4
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FlipReID, ResNeSt50
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNeSt50 backbone, with flipping loss, mean feature of the original and the flipped image.
+  protocol_id: null
+  metric: map
+  value: 68.0
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FlipReID, ResNeSt50
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNeSt50 backbone, with flipping loss, mean feature of the original and the flipped image.
+  protocol_id: null
+  metric: accuracy
+  value: 85.6
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FlipReID, ResNeSt50
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNeSt50 backbone, with flipping loss, mean feature of the original and the flipped image, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: map
+  value: 81.3
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FlipReID, ResNeSt50
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. ResNeSt50 backbone, with flipping loss, mean feature of the original and the flipped image, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: accuracy
+  value: 87.5
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FlipReID, IBN-ResNet50
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. IBN-ResNet50 backbone, with flipping loss, mean feature of the original and the flipped image.
+  protocol_id: null
+  metric: map
+  value: 65.9
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FlipReID, IBN-ResNet50
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. IBN-ResNet50 backbone, with flipping loss, mean feature of the original and the flipped image.
+  protocol_id: null
+  metric: accuracy
+  value: 84.5
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FlipReID, IBN-ResNet50
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. IBN-ResNet50 backbone, with flipping loss, mean feature of the original and the flipped image, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: map
+  value: 80.2
+  source: Table 1
+  checked: false
+- dataset: MSMT17
+  method: FlipReID, IBN-ResNet50
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. IBN-ResNet50 backbone, with flipping loss, mean feature of the original and the flipped image, k-reciprocal re-ranking.
+  protocol_id: null
+  metric: accuracy
+  value: 87.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. The complete method, with the flipping loss and inference on two images, is recorded for the two best backbones without re-ranking, each with and without re-ranking. The ResNet50 rows are left out; with re-ranking ResNet50 is above IBN-ResNet50 on Market-1501. The rows without the flipping loss, with inference on one image and of the baseline are not recorded. Also reported and not recorded: DukeMTMC-reID.'

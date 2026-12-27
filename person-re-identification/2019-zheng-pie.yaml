@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: method
+  title: Pose Invariant Embedding for Deep Person Re-identification
+  authors:
+  - Liang Zheng
+  - Yujia Huang
+  - Huchuan Lu
+  - Yi Yang
+  year: 2019
+  venue: IEEE Transactions on Image Processing
+  doi: 10.1109/tip.2019.2910414
+  arxiv: '1701.07732'
+method: PIE
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: PIE (Alex)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. AlexNet backbone, crops 227 x 227, FC8 feature, Euclidean distance, original image and PoseBox streams with pose confidence.
+  protocol_id: null
+  metric: map
+  value: 41.12
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PIE (Alex)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. AlexNet backbone, crops 227 x 227, FC8 feature, Euclidean distance, original image and PoseBox streams with pose confidence.
+  protocol_id: null
+  metric: accuracy
+  value: 65.68
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PIE (Res50)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, input 224 x 224, Pool5 feature, Euclidean distance, original image and PoseBox streams with pose confidence.
+  protocol_id: null
+  metric: map
+  value: 53.87
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PIE (Res50)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, input 224 x 224, Pool5 feature, Euclidean distance, original image and PoseBox streams with pose confidence.
+  protocol_id: null
+  metric: accuracy
+  value: 78.65
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PIE (Res50) + Kissme
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, input 224 x 224, Pool5 feature, Kissme metric learning, original image and PoseBox streams with pose confidence.
+  protocol_id: null
+  metric: map
+  value: 55.95
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: PIE (Res50) + Kissme
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, input 224 x 224, Pool5 feature, Kissme metric learning, original image and PoseBox streams with pose confidence.
+  protocol_id: null
+  metric: accuracy
+  value: 79.33
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The text of Section 4.3 on the comparison gives rank-1 77.97 and mAP 52.76 for Market-1501, while Table 2, Table 1 and an earlier paragraph give 78.65 and 53.87; the table is recorded. Also reported and not recorded: CUHK03, VIPeR with a model trained on Market-1501, the two baselines, and the other two descriptors of Table 1 (FC7 for AlexNet, FC for ResNet-50).'

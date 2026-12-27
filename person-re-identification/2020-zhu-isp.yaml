@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Identity-Guided Human Semantic Parsing for Person Re-Identification
+  authors:
+  - Kuan Zhu
+  - Haiyun Guo
+  - Zhiwei Liu
+  - Ming Tang
+  - Jinqiao Wang
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58580-8_21
+  arxiv: '2007.13467'
+method: ISP
+taxonomy:
+  task: person-re-identification
+code: https://github.com/CASIA-IVA-Lab/ISP-reID
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. HRNet-W32 backbone, input 256 x 128, 120 epochs.
+  protocol_id: null
+  metric: map
+  value: 88.6
+  source: Table 1
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. HRNet-W32 backbone, input 256 x 128, 120 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 95.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: DukeMTMC-reID, CUHK03-NP, Occluded-DukeMTMC, the rank-5 accuracy, the ablation on the number of parts on Market-1501, and the quality of the learned human parsing.'

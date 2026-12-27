@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: method
+  title: A Pose-Sensitive Embedding for Person Re-Identification with Expanded Cross Neighborhood Re-Ranking
+  authors:
+  - M. Saquib Sarfraz
+  - Arne Schumann
+  - Andreas Eberle
+  - Rainer Stiefelhagen
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00051
+  arxiv: '1711.10378'
+method: PSE
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: PSE
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, body pose maps and a view predictor fine-tuned on RAP.
+  protocol_id: null
+  metric: map
+  value: 69.0
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: PSE
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, body pose maps and a view predictor fine-tuned on RAP.
+  protocol_id: null
+  metric: accuracy
+  value: 87.7
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: PSE+ECN (rank-dist)
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. ResNet-50 backbone, body pose maps and a view predictor fine-tuned on RAP, expanded cross neighborhood re-ranking with the rank list distance.
+  protocol_id: null
+  metric: map
+  value: 84.0
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: PSE+ECN (rank-dist)
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. ResNet-50 backbone, body pose maps and a view predictor fine-tuned on RAP, expanded cross neighborhood re-ranking with the rank list distance.
+  protocol_id: null
+  metric: accuracy
+  value: 90.3
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: PSE+ECN (orig-dist)
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. ResNet-50 backbone, body pose maps and a view predictor fine-tuned on RAP, expanded cross neighborhood re-ranking with the original distance.
+  protocol_id: null
+  metric: map
+  value: 80.5
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: PSE+ECN (orig-dist)
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet. ResNet-50 backbone, body pose maps and a view predictor fine-tuned on RAP, expanded cross neighborhood re-ranking with the original distance.
+  protocol_id: null
+  metric: accuracy
+  value: 90.4
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: PSE with k-reciprocal re-ranking and with the plain rank list distance, an Inception-v4 version, models with only views or only pose, the ECN re-ranking on the IDE features of another paper, Market-1501 with added distractors, DukeMTMC-reID, MARS, CUHK03 and PRW. The abstract says that code is available, but the printed link is the page of an organization, so no code link is given.'

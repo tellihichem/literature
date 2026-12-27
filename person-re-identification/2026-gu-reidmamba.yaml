@@ -1,0 +1,150 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ReIDMamba: Learning Discriminative Features with Visual State Space Model for Person Re-Identification'
+  authors:
+  - Hongyang Gu
+  - Qisong Yang
+  - Lei Pu
+  - Siming Han
+  - Yao Ding
+  year: 2026
+  venue: IEEE Transactions on Multimedia
+  doi: 10.1109/tmm.2026.3668499
+  arxiv: '2511.07948'
+method: ReIDMamba
+taxonomy:
+  task: person-re-identification
+code: https://github.com/GuHY777/ReIDMamba
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: ReIDMamba
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 256 x 128, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: map
+  value: 89.1
+  source: Table I
+  checked: false
+- dataset: Market-1501
+  method: ReIDMamba
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 256 x 128, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 95.3
+  source: Table I
+  checked: false
+- dataset: Market-1501
+  method: ReIDMamba ↑384
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 384 x 128, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: map
+  value: 89.6
+  source: Table I
+  checked: false
+- dataset: Market-1501
+  method: ReIDMamba ↑384
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 384 x 128, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 95.4
+  source: Table I
+  checked: false
+- dataset: Market-1501
+  method: ReIDMamba*
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 256 x 128, sliding window, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: map
+  value: 90.2
+  source: Table I
+  checked: false
+- dataset: Market-1501
+  method: ReIDMamba*
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 256 x 128, sliding window, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 95.5
+  source: Table I
+  checked: false
+- dataset: Market-1501
+  method: ReIDMamba* ↑384
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 384 x 128, sliding window, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: map
+  value: 90.4
+  source: Table I
+  checked: false
+- dataset: Market-1501
+  method: ReIDMamba* ↑384
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 384 x 128, sliding window, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 95.7
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: ReIDMamba
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 256 x 128, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: map
+  value: 66.4
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: ReIDMamba
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 256 x 128, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 83.9
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: ReIDMamba ↑384
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 384 x 128, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: map
+  value: 68.6
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: ReIDMamba ↑384
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 384 x 128, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 85.7
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: ReIDMamba*
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 256 x 128, sliding window, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: map
+  value: 69.4
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: ReIDMamba*
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 256 x 128, sliding window, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 86.4
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: ReIDMamba* ↑384
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 384 x 128, sliding window, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: map
+  value: 70.6
+  source: Table I
+  checked: false
+- dataset: MSMT17
+  method: ReIDMamba* ↑384
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. Mamba®-S/16 backbone, input 384 x 128, sliding window, camera ID embedding, test-time flipping, 160 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 87.0
+  source: Table I
+  checked: false
+notes: 'Read arXiv v1. Table I has four rows of the method: two input sizes, each with and without a sliding window for the patches (marked with a star). Also reported and not recorded: DukeMTMC-reID, CUHK03, Occluded-Duke, and the ablations with the Mamba-based baseline on MSMT17. The stride of the sliding window is not given.'

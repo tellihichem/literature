@@ -1,0 +1,39 @@
+schema: literature/1
+paper:
+  type: method
+  title: Horizontal Pyramid Matching for Person Re-identification
+  authors:
+  - Yang Fu
+  - Yunchao Wei
+  - Yuqian Zhou
+  - Honghui Shi
+  - Gao Huang
+  - Xinchao Wang
+  - Zhiqiang Yao
+  - Thomas Huang
+  year: 2019
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v33i01.33018295
+  arxiv: '1804.05275'
+method: HPM
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, four pyramid scales, average and max pooling, features of the image and its horizontal flip added.
+  protocol_id: null
+  metric: map
+  value: 82.7
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, four pyramid scales, average and max pooling, features of the image and its horizontal flip added.
+  protocol_id: null
+  metric: accuracy
+  value: 94.2
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v4. The abstract and the text give mAP 83.1 on Market-1501, while Tables 2, 3 and 4 give 82.7; the tables are recorded. Also reported and not recorded: DukeMTMC-reID, CUHK03, and the ablation rows with other pyramid scales and pooling. The abstract says that code is available, with the address only behind a word, so no link is recorded. The row without the pyramid in Table 3 and the text about it have different values.'

@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'FD-GAN: Pose-guided Feature Distilling GAN for Robust Person Re-identification'
+  authors:
+  - Yixiao Ge
+  - Zhuowan Li
+  - Haiyu Zhao
+  - Guojun Yin
+  - Shuai Yi
+  - Xiaogang Wang
+  - Hongsheng Li
+  year: 2018
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '1810.02936'
+method: FD-GAN
+taxonomy:
+  task: person-re-identification
+code: https://github.com/yxgeee/FD-GAN
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, input 256 x 128.
+  protocol_id: null
+  metric: map
+  value: 77.7
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. ResNet-50 backbone, input 256 x 128.
+  protocol_id: null
+  metric: accuracy
+  value: 90.5
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: DukeMTMC-reID, CUHK03, the component analysis (Table 1) and the generated images. MSMT17 is not used.'

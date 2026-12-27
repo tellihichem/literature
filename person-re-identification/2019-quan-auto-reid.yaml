@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Auto-ReID: Searching for a Part-aware ConvNet for Person Re-Identification'
+  authors:
+  - Ruijie Quan
+  - Xuanyi Dong
+  - Yu Wu
+  - Linchao Zhu
+  - Yi Yang
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00385
+  arxiv: '1903.09776'
+method: Auto-ReID
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. Searched architecture with 13.1M parameters, input 384 x 128, 240 epochs.
+  protocol_id: null
+  metric: map
+  value: 85.1
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. Searched architecture with 13.1M parameters, input 384 x 128, 240 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 94.5
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. Searched architecture with 13.1M parameters, input 384 x 128, 240 epochs.
+  protocol_id: null
+  metric: map
+  value: 94.2
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking. Pretrained on ImageNet. Searched architecture with 13.1M parameters, input 384 x 128, 240 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 95.4
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v4. Also reported and not recorded: MSMT17 and CUHK03, the searched network without ImageNet pretraining on Market-1501, other search runs and configurations, and the authors'' own search baseline. The MSMT17 values are left out because the text says that the model is trained on Market-1501 and then evaluated on three benchmarks, and it does not say clearly that it is trained on MSMT17.'

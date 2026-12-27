@@ -1,0 +1,48 @@
+schema: literature/1
+paper:
+  type: method
+  title: Exploring Stronger Transformer Representation Learning for Occluded Person Re-Identification
+  authors:
+  - Zhangjian Ji
+  - Donglin Cheng
+  - Kai Feng
+  year: 2025
+  venue: Multimedia Systems
+  doi: 10.1007/s00530-025-01986-0
+  arxiv: '2410.15613'
+method: SSSC-TransReID
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet-21K and ImageNet-1K. ViT, input 256 x 128, sliding window with a small step, with side information embedding.
+  protocol_id: null
+  metric: map
+  value: 89.8
+  source: Table III
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet-21K and ImageNet-1K. ViT, input 256 x 128, sliding window with a small step, with side information embedding.
+  protocol_id: null
+  metric: accuracy
+  value: 95.8
+  source: Table III
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet-21K and ImageNet-1K. ViT, input 256 x 128, sliding window with a small step, with side information embedding.
+  protocol_id: null
+  metric: map
+  value: 68.9
+  source: Table III
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet-21K and ImageNet-1K. ViT, input 256 x 128, sliding window with a small step, with side information embedding.
+  protocol_id: null
+  metric: accuracy
+  value: 85.7
+  source: Table III
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: DukeMTMC-reID, Occluded-Duke and Occluded-Market, and ablations on Occluded-Duke. The dataset table lists the query and gallery images of Market-1501 in the opposite order from the other datasets.'

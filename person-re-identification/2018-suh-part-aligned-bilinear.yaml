@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: Part-Aligned Bilinear Representations for Person Re-identification
+  authors:
+  - Yumin Suh
+  - Jingdong Wang
+  - Siyu Tang
+  - Tao Mei
+  - Kyoung Mu Lee
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01264-9_25
+  arxiv: '1804.07094'
+method: Part-Aligned Bilinear Representations
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: Part-Aligned Bilinear Representations (Inception-V1, OpenPose, dilation)
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet and COCO. Inception-V1 with OpenPose as the pose network, dilated filters, input 160 x 80.
+  protocol_id: null
+  metric: map
+  value: 89.9
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: Part-Aligned Bilinear Representations (Inception-V1, OpenPose, dilation)
+  protocol_stated: Single query. Re-ranking. Pretrained on ImageNet and COCO. Inception-V1 with OpenPose as the pose network, dilated filters, input 160 x 80.
+  protocol_id: null
+  metric: accuracy
+  value: 93.4
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: Part-Aligned Bilinear Representations (Inception-V1, OpenPose, dilation)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet and COCO. Inception-V1 with OpenPose as the pose network, dilated filters, input 160 x 80.
+  protocol_id: null
+  metric: map
+  value: 79.6
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: Part-Aligned Bilinear Representations (Inception-V1, OpenPose, dilation)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet and COCO. Inception-V1 with OpenPose as the pose network, dilated filters, input 160 x 80.
+  protocol_id: null
+  metric: accuracy
+  value: 91.7
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: Part-Aligned Bilinear Representations (Inception-V1, OpenPose)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet and COCO. Inception-V1 with OpenPose as the pose network, input 160 x 80.
+  protocol_id: null
+  metric: map
+  value: 76.0
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: Part-Aligned Bilinear Representations (Inception-V1, OpenPose)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet and COCO. Inception-V1 with OpenPose as the pose network, input 160 x 80.
+  protocol_id: null
+  metric: accuracy
+  value: 90.2
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: Part-Aligned Bilinear Representations (Inception-V1, R-CPM)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. Inception-V1 with R-CPM as the pose network, input 160 x 80, pretraining data of R-CPM not named.
+  protocol_id: null
+  metric: map
+  value: 74.5
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: Part-Aligned Bilinear Representations (Inception-V1, R-CPM)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. Inception-V1 with R-CPM as the pose network, input 160 x 80, pretraining data of R-CPM not named.
+  protocol_id: null
+  metric: accuracy
+  value: 88.8
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The appearance network is pretrained on ImageNet and the OpenPose network on COCO. Also reported and not recorded: the multi-query values, Market-1501 with 500k more images in the gallery, CUHK03, CUHK01, DukeMTMC-reID, MARS, and the ablation studies, among them a variant with non-negative part descriptors in the appendix.'

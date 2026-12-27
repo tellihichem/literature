@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: SVDNet for Pedestrian Retrieval
+  authors:
+  - Yifan Sun
+  - Liang Zheng
+  - Weijian Deng
+  - Shengjin Wang
+  year: 2017
+  venue: IEEE International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2017.410
+  arxiv: '1703.05693'
+method: SVDNet
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: SVDNet(C)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. CaffeNet backbone, FC6 feature, 1024-dim Eigenlayer.
+  protocol_id: null
+  metric: map
+  value: 55.9
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: SVDNet(C)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. CaffeNet backbone, FC6 feature, 1024-dim Eigenlayer.
+  protocol_id: null
+  metric: accuracy
+  value: 80.5
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: SVDNet(R,1024-dim)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, Pool5 feature, 1024-dim Eigenlayer.
+  protocol_id: null
+  metric: map
+  value: 62.1
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: SVDNet(R,1024-dim)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, Pool5 feature, 1024-dim Eigenlayer.
+  protocol_id: null
+  metric: accuracy
+  value: 82.3
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v4. Also reported and not recorded: DukeMTMC-reID, CUHK03, the lower values of the features after the Eigenlayer on Market-1501, rank-1 alone for VGGNet and a small CaffeNet, and ablations on the output dimension and the decorrelation method. Table 3 labels the ResNet-50 row with 1024-dim, and Table 2 gives the same values for the 2048-dim Pool5 feature of the model with a 1024-dim Eigenlayer.'

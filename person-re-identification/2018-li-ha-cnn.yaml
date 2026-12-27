@@ -1,0 +1,34 @@
+schema: literature/1
+paper:
+  type: method
+  title: Harmonious Attention Network for Person Re-Identification
+  authors:
+  - Wei Li
+  - Xiatian Zhu
+  - Shaogang Gong
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00243
+  arxiv: '1802.08122'
+method: HA-CNN
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. No pretraining. Own network of Inception units, input 160 x 64, no data augmentation, global and local features, 150 epochs.
+  protocol_id: null
+  metric: map
+  value: 75.7
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. No pretraining. Own network of Inception units, input 160 x 64, no data augmentation, global and local features, 150 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 91.2
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the multi-query values on Market-1501, DukeMTMC-reID, CUHK03, and the ablations on the types of attention, the interaction learning, and the global and local features.'

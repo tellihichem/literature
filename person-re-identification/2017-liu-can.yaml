@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: End-to-End Comparative Attention Networks for Person Re-identification
+  authors:
+  - Hao Liu
+  - Jiashi Feng
+  - Meibin Qi
+  - Jianguo Jiang
+  - Shuicheng Yan
+  year: 2017
+  venue: IEEE Transactions on Image Processing
+  doi: 10.1109/tip.2017.2700762
+  arxiv: '1606.04404'
+method: CAN
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: end-to-end CAN (VGG-16)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. VGG-16 backbone, input 224 x 224.
+  protocol_id: null
+  metric: map
+  value: 35.9
+  source: Table VI
+  checked: false
+- dataset: Market-1501
+  method: end-to-end CAN (VGG-16)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. VGG-16 backbone, input 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 60.3
+  source: Table VI
+  checked: false
+- dataset: Market-1501
+  method: end-to-end CAN (AlexNet)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. AlexNet backbone, input 227 x 227.
+  protocol_id: null
+  metric: map
+  value: 30.3
+  source: Table VI
+  checked: false
+- dataset: Market-1501
+  method: end-to-end CAN (AlexNet)
+  protocol_stated: Single query. Re-ranking not stated. Pretrained on ImageNet. AlexNet backbone, input 227 x 227.
+  protocol_id: null
+  metric: accuracy
+  value: 55.1
+  source: Table VI
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: multi-query results on Market-1501, and results on CUHK01, CUHK03 and VIPeR. The CNN part starts from ImageNet weights and is first trained as a classifier on the training set of the same dataset, then the whole network is trained end to end.'

@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: dataset
+  title: Person Transfer GAN to Bridge Domain Gap for Person Re-Identification
+  authors:
+  - Longhui Wei
+  - Shiliang Zhang
+  - Wen Gao
+  - Qi Tian
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00016
+  arxiv: '1711.08565'
+method: null
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: MSMT17
+  method: GLAD
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Run with the code and models of its authors, 11,659 query and 82,161 gallery boxes.
+  protocol_id: null
+  metric: map
+  value: 34.0
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: GLAD
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Run with the code and models of its authors, 11,659 query and 82,161 gallery boxes.
+  protocol_id: null
+  metric: accuracy
+  value: 61.4
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: PDC
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Run with the code and models of its authors, 11,659 query and 82,161 gallery boxes.
+  protocol_id: null
+  metric: map
+  value: 29.7
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: PDC
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Run with the code and models of its authors, 11,659 query and 82,161 gallery boxes.
+  protocol_id: null
+  metric: accuracy
+  value: 58.0
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: GoogLeNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Baseline network of the paper, 11,659 query and 82,161 gallery boxes.
+  protocol_id: null
+  metric: map
+  value: 23.0
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  method: GoogLeNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Baseline network of the paper, 11,659 query and 82,161 gallery boxes.
+  protocol_id: null
+  metric: accuracy
+  value: 47.6
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The paper introduces the MSMT17 dataset and PTGAN, a method that transfers persons between datasets. Also reported and not recorded: rank-5, rank-10 and rank-20, results with transferred or partly labeled training data on PRID, CUHK03, Market-1501, DukeMTMC-reID and MSMT17 (Tables 3 to 5 and Figure 8). The paper does not name a version of MSMT17 and does not describe how the three networks were trained on it.'

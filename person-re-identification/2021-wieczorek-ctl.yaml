@@ -1,0 +1,21 @@
+schema: literature/1
+paper:
+  type: method
+  title: On the Unreasonable Effectiveness of Centroids in Image Retrieval
+  authors:
+  - Mikolaj Wieczorek
+  - Barbara Rychalska
+  - Jacek Dabrowski
+  year: 2021
+  venue: Lecture Notes in Computer Science
+  doi: 10.1007/978-3-030-92273-3_18
+  arxiv: '2104.13643'
+  coverage: partial
+method: CTL
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v1. The part on person re-identification is Section 3.4 with Table 3; the rest is fashion retrieval on DeepFashion and Street2Shop. The paper reports mAP and rank-1 accuracy on Market-1501 only for a gallery that has one mean feature for each person in place of the single images. This gallery is not the standard one, so no value is recorded. It also reports DukeMTMC-reID. MSMT17 is not used.

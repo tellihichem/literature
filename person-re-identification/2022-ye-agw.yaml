@@ -1,0 +1,51 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Deep Learning for Person Re-identification: A Survey and Outlook'
+  authors:
+  - Mang Ye
+  - Jianbing Shen
+  - Gaojie Lin
+  - Tao Xiang
+  - Ling Shao
+  - Steven C. H. Hoi
+  year: 2022
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2021.3054775
+  arxiv: '2001.04193'
+method: AGW
+taxonomy:
+  task: person-re-identification
+code: https://github.com/mangye16/ReID-Survey
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet50 backbone, input 256 x 128, 120 epochs.
+  protocol_id: null
+  metric: map
+  value: 87.8
+  source: Table 4
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet50 backbone, input 256 x 128, 120 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 95.1
+  source: Table 4
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet50 backbone, input 256 x 128, 120 epochs.
+  protocol_id: null
+  metric: map
+  value: 49.3
+  source: Table 5
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ResNet50 backbone, input 256 x 128, 120 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 68.3
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. The paper is a survey of person re-identification that also proposes the AGW baseline, and only the values of AGW are recorded. Also reported and not recorded: the mINP metric, the rows with only a part of the AGW components, DukeMTMC-reID, CUHK03, partial, video-based and visible-infrared re-identification, and the values of other methods that the survey collects. The single query setting is named only for the figure that collects the values of other papers, not for the tables of AGW.'

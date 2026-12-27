@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: Relation-Aware Global Attention for Person Re-identification
+  authors:
+  - Zhizheng Zhang
+  - Cuiling Lan
+  - Wenjun Zeng
+  - Xin Jin
+  - Zhibo Chen
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00325
+  arxiv: '1904.02998'
+method: RGA-SC
+taxonomy:
+  task: person-re-identification
+code: https://github.com/microsoft/Relation-Aware-Global-Attention-Networks
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 256 x 128, 600 epochs.
+  protocol_id: null
+  metric: map
+  value: 88.4
+  source: Table 5
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 256 x 128, 600 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 96.1
+  source: Table 5
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 256 x 128, 600 epochs.
+  protocol_id: null
+  metric: map
+  value: 57.5
+  source: Table 5
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 256 x 128, 600 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 80.3
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. The final model RGA-SC, with spatial and then channel attention, is recorded from the comparison with other methods. The variants RGA-S, RGA-C and their other combinations are ablations on Market-1501 and are not recorded. Also reported and not recorded: CUHK03 with labeled and detected boxes.'

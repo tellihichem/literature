@@ -1,0 +1,60 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'UniHCP: A Unified Model for Human-Centric Perceptions'
+  authors:
+  - Yuanzheng Ci
+  - Yizhou Wang
+  - Meilin Chen
+  - Shixiang Tang
+  - Lei Bai
+  - Feng Zhu
+  - Rui Zhao
+  - Fengwei Yu
+  - Donglian Qi
+  - Wanli Ouyang
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.01711
+  arxiv: '2303.02936'
+  coverage: partial
+method: UniHCP
+taxonomy:
+  task: person-re-identification
+code: https://github.com/OpenGVLab/UniHCP
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: UniHCP (finetune)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on 33 human-centric datasets. Finetuned on the training split of the tested dataset, ViT-B encoder, MAE initialization, without camera IDs.
+  protocol_id: null
+  metric: map
+  value: 90.3
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: UniHCP (direct eval)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Direct evaluation of one model trained at the same time on 33 human-centric datasets, the tested one included, ViT-B encoder initialized with MAE weights, data not named, input 256 x 128, without camera IDs.
+  protocol_id: null
+  metric: map
+  value: 80.7
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: UniHCP (finetune)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on 33 human-centric datasets. Finetuned on the training split of the tested dataset, ViT-B encoder, MAE initialization, without camera IDs.
+  protocol_id: null
+  metric: map
+  value: 67.3
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: UniHCP (direct eval)
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretraining not stated. Direct evaluation of one model trained at the same time on 33 human-centric datasets, the tested one included, ViT-B encoder initialized with MAE weights, data not named, input 256 x 128, without camera IDs.
+  protocol_id: null
+  metric: map
+  value: 55.2
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v4. Only the part on person re-identification is recorded: Section 4.2.1 and Table 3, which print the mean average precision and no rank-1 accuracy. The abstract says that the code and the pretrained model are available at the link, while the ethics section says that the model is released case by case and without the query tokens for re-identification, so no weights are recorded. Also reported and not recorded: CUHK03, SenseReID, ablations of the shared parts, and results on pose estimation, human parsing, attribute recognition and pedestrian detection.'

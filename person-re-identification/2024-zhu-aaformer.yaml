@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'AAformer: Auto-Aligned Transformer for Person Re-Identification'
+  authors:
+  - Kuan Zhu
+  - Haiyun Guo
+  - Shiliang Zhang
+  - Yaowei Wang
+  - Jing Liu
+  - Jinqiao Wang
+  - Ming Tang
+  year: 2024
+  venue: IEEE Transactions on Neural Networks and Learning Systems
+  doi: 10.1109/tnnls.2023.3301856
+  arxiv: '2104.00921'
+method: AAformer
+taxonomy:
+  task: person-re-identification
+code: https://gitee.com/typhoonai/AAformer
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, patch 16 x 16, input 256 x 128, 120 epochs, without camera labels.
+  protocol_id: null
+  metric: map
+  value: 88.0
+  source: Table II
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, patch 16 x 16, input 256 x 128, 120 epochs, without camera labels.
+  protocol_id: null
+  metric: accuracy
+  value: 95.4
+  source: Table II
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, patch 16 x 16, input 256 x 128, 120 epochs, without camera labels.
+  protocol_id: null
+  metric: map
+  value: 65.6
+  source: Table II
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. ViT-Base backbone, patch 16 x 16, input 256 x 128, 120 epochs, without camera labels.
+  protocol_id: null
+  metric: accuracy
+  value: 84.4
+  source: Table II
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: DukeMTMC-reID, CUHK03 (labeled and detected), Occluded-DukeMTMC, the ViT-baseline and the ablations on MSMT17. The paper prints a link for the MindSpore code and says that the code will be released there.'

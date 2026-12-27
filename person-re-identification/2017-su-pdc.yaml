@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: Pose-driven Deep Convolutional Model for Person Re-identification
+  authors:
+  - Chi Su
+  - Jianing Li
+  - Shiliang Zhang
+  - Junliang Xing
+  - Wen Gao
+  - Qi Tian
+  year: 2017
+  venue: IEEE International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2017.427
+  arxiv: '1709.08325'
+method: PDC
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. GoogLeNet-based network, input 512 x 256, global and pose-driven part features, initialized from a body-based model trained on the training set of the same dataset.
+  protocol_id: null
+  metric: map
+  value: 63.41
+  source: Table 5
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Single query. Re-ranking not stated. Pretraining not stated. GoogLeNet-based network, input 512 x 256, global and pose-driven part features, initialized from a body-based model trained on the training set of the same dataset.
+  protocol_id: null
+  metric: accuracy
+  value: 84.14
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: rank-5, rank-10 and rank-20, CUHK03 and VIPeR, and the variants of the network and of the feature weighting (Tables 2 and 7). The paper says that networks pretrained on ImageNet are not suited to be used directly and that it designs a modified GoogLeNet; it does not say if ImageNet weights are loaded.'

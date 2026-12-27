@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: Re-ranking Person Re-identification with k-reciprocal Encoding
+  authors:
+  - Zhun Zhong
+  - Liang Zheng
+  - Donglin Cao
+  - Shaozi Li
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.389
+  arxiv: '1701.08398'
+method: k-reciprocal encoding
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: IDE (R) + KISSME + k-reciprocal encoding
+  protocol_stated: Single query. Re-ranking. Pretraining not stated. IDE feature trained on ResNet-50, KISSME metric, k-reciprocal encoding with k1 = 20, k2 = 6, lambda = 0.3.
+  protocol_id: null
+  metric: map
+  value: 63.63
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: IDE (R) + KISSME + k-reciprocal encoding
+  protocol_stated: Single query. Re-ranking. Pretraining not stated. IDE feature trained on ResNet-50, KISSME metric, k-reciprocal encoding with k1 = 20, k2 = 6, lambda = 0.3.
+  protocol_id: null
+  metric: accuracy
+  value: 77.11
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: IDE (R) + XQDA + k-reciprocal encoding
+  protocol_stated: Single query. Re-ranking. Pretraining not stated. IDE feature trained on ResNet-50, XQDA metric, k-reciprocal encoding with k1 = 20, k2 = 6, lambda = 0.3.
+  protocol_id: null
+  metric: map
+  value: 61.87
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: IDE (R) + XQDA + k-reciprocal encoding
+  protocol_stated: Single query. Re-ranking. Pretraining not stated. IDE feature trained on ResNet-50, XQDA metric, k-reciprocal encoding with k1 = 20, k2 = 6, lambda = 0.3.
+  protocol_id: null
+  metric: accuracy
+  value: 75.14
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: IDE (R) + k-reciprocal encoding
+  protocol_stated: Single query. Re-ranking. Pretraining not stated. IDE feature trained on ResNet-50, no learned metric, k-reciprocal encoding with k1 = 20, k2 = 6, lambda = 0.3.
+  protocol_id: null
+  metric: map
+  value: 59.87
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: IDE (R) + k-reciprocal encoding
+  protocol_stated: Single query. Re-ranking. Pretraining not stated. IDE feature trained on ResNet-50, no learned metric, k-reciprocal encoding with k1 = 20, k2 = 6, lambda = 0.3.
+  protocol_id: null
+  metric: accuracy
+  value: 74.85
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: IDE (C) + KISSME + k-reciprocal encoding
+  protocol_stated: Single query. Re-ranking. Pretraining not stated. IDE feature trained on CaffeNet, KISSME metric, k-reciprocal encoding with k1 = 20, k2 = 6, lambda = 0.3.
+  protocol_id: null
+  metric: map
+  value: 46.81
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  method: IDE (C) + KISSME + k-reciprocal encoding
+  protocol_stated: Single query. Re-ranking. Pretraining not stated. IDE feature trained on CaffeNet, KISSME metric, k-reciprocal encoding with k1 = 20, k2 = 6, lambda = 0.3.
+  protocol_id: null
+  metric: accuracy
+  value: 61.82
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v4. The method is a re-ranking step that is added to existing features and metrics; the four rows with the best mAP on Market-1501 are recorded, the seven other rows with the method (BOW, LOMO and IDE on CaffeNet) are not. The comparison with other works in Table 3 repeats the best row. Also reported and not recorded: CUHK03, MARS and PRW.'

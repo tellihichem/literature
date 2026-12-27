@@ -1,0 +1,51 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DRFormer: A Dual-Regularized Bidirectional Transformer for Person Re-identification'
+  authors:
+  - Ying Shu
+  - Pujian Zhan
+  - Huiqi Yang
+  - Hehe Fan
+  - Youfang Lin
+  - Kai Lv
+  year: 2026
+  venue: null
+  doi: null
+  arxiv: '2602.01059'
+method: DRFormer
+taxonomy:
+  task: person-re-identification
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on CLIP data. DINOv2 ViT-B/14 and CLIP ViT-B/16 encoders, pretraining data of DINOv2 not named, input 252 x 126 and 256 x 128, with camera labels.
+  protocol_id: null
+  metric: map
+  value: 92.9
+  source: Table 2
+  checked: false
+- dataset: Market-1501
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on CLIP data. DINOv2 ViT-B/14 and CLIP ViT-B/16 encoders, pretraining data of DINOv2 not named, input 252 x 126 and 256 x 128, with camera labels.
+  protocol_id: null
+  metric: accuracy
+  value: 97.0
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on CLIP data. DINOv2 ViT-B/14 and CLIP ViT-B/16 encoders, pretraining data of DINOv2 not named, input 252 x 126 and 256 x 128, with camera labels.
+  protocol_id: null
+  metric: map
+  value: 78.7
+  source: Table 2
+  checked: false
+- dataset: MSMT17
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on CLIP data. DINOv2 ViT-B/14 and CLIP ViT-B/16 encoders, pretraining data of DINOv2 not named, input 252 x 126 and 256 x 128, with camera labels.
+  protocol_id: null
+  metric: accuracy
+  value: 91.3
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: DukeMTMC-reID, CUHK03-NP and Occluded-Duke, the baseline on CLIP alone, and the ablation rows on Market-1501. The text gives a gain of 2.3 points over the fine-tuned DINO on Market-1501, which does not fit the mAP values of Table 5.'

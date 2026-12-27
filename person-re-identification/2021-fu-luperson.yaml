@@ -1,0 +1,121 @@
+schema: literature/1
+paper:
+  type: method
+  title: Unsupervised Pre-training for Person Re-identification
+  authors:
+  - Dengpan Fu
+  - Dongdong Chen
+  - Jianmin Bao
+  - Hao Yang
+  - Lu Yuan
+  - Lei Zhang
+  - Houqiang Li
+  - Dong Chen
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.01451
+  arxiv: '2012.03753'
+method: LUPerson
+taxonomy:
+  task: person-re-identification
+code: https://github.com/DengpanFu/LUPerson
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: LUPerson (R101)+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet101 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 92.0
+  source: Table 9
+  checked: false
+- dataset: Market-1501
+  method: LUPerson (R101)+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet101 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 97.0
+  source: Table 9
+  checked: false
+- dataset: Market-1501
+  method: LUPerson (R50)+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet50 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 91.0
+  source: Table 9
+  checked: false
+- dataset: Market-1501
+  method: LUPerson (R50)+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet50 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 96.4
+  source: Table 9
+  checked: false
+- dataset: Market-1501
+  method: LUPerson (R50)+BDB
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet50 backbone, BDB as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 88.1
+  source: Table 9
+  checked: false
+- dataset: Market-1501
+  method: LUPerson (R50)+BDB
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet50 backbone, BDB as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 95.3
+  source: Table 9
+  checked: false
+- dataset: MSMT17
+  method: LUPerson (R101)+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet101 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 68.8
+  source: Table 9
+  checked: false
+- dataset: MSMT17
+  method: LUPerson (R101)+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet101 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 86.6
+  source: Table 9
+  checked: false
+- dataset: MSMT17
+  method: LUPerson (R50)+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet50 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 65.7
+  source: Table 9
+  checked: false
+- dataset: MSMT17
+  method: LUPerson (R50)+MGN
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet50 backbone, MGN as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 85.5
+  source: Table 9
+  checked: false
+- dataset: MSMT17
+  method: LUPerson (R50)+BDB
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet50 backbone, BDB as the supervised method.
+  protocol_id: null
+  metric: map
+  value: 52.5
+  source: Table 9
+  checked: false
+- dataset: MSMT17
+  method: LUPerson (R50)+BDB
+  protocol_stated: Query setting not stated. No re-ranking. Pretrained on LUPerson. Unsupervised pretraining, ResNet50 backbone, BDB as the supervised method.
+  protocol_id: null
+  metric: accuracy
+  value: 79.1
+  source: Table 9
+  checked: false
+notes: 'Read arXiv v2. The paper introduces the unlabelled dataset LUPerson and an unsupervised pretraining on it, and the rows are existing supervised methods that start from it. Table 5 also has the simpler methods Trip and IDE with this pretraining; they are not in the comparison table and are not recorded, and the printed cmc1 of Trip on Market1501 is lower than its mAP. Also reported and not recorded: DukeMTMC-reID, CUHK03, training with a part of the identities or images (Table 6), a part of the pretraining data (Table 7), and unsupervised and domain-adaptive training (Table 8).'

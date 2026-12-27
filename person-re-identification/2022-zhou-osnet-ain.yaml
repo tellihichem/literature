@@ -1,0 +1,101 @@
+schema: literature/1
+paper:
+  type: method
+  title: Learning Generalisable Omni-Scale Representations for Person Re-Identification
+  authors:
+  - Kaiyang Zhou
+  - Yongxin Yang
+  - Andrea Cavallaro
+  - Tao Xiang
+  year: 2022
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2021.3069237
+  arxiv: '1910.06827'
+method: OSNet
+taxonomy:
+  task: person-re-identification
+code: https://github.com/KaiyangZhou/deep-person-reid
+weights: https://github.com/KaiyangZhou/deep-person-reid
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: OSNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. Trained from scratch, OSNet backbone, input 256 x 128, 350 epochs.
+  protocol_id: null
+  metric: map
+  value: 81.0
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: OSNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. Trained from scratch, OSNet backbone, input 256 x 128, 350 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 93.6
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: OSNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. OSNet backbone, input 256 x 128, 250 epochs.
+  protocol_id: null
+  metric: map
+  value: 86.7
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: OSNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. OSNet backbone, input 256 x 128, 250 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 94.8
+  source: Table 3
+  checked: false
+- dataset: Market-1501
+  method: OSNet-AIN
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. OSNet-AIN backbone with instance normalisation, input 256 x 128.
+  protocol_id: null
+  metric: map
+  value: 84.4
+  source: Table 8
+  checked: false
+- dataset: Market-1501
+  method: OSNet-AIN
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. OSNet-AIN backbone with instance normalisation, input 256 x 128.
+  protocol_id: null
+  metric: accuracy
+  value: 94.2
+  source: Table 8
+  checked: false
+- dataset: MSMT17
+  method: OSNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. MSMT17_V1, trained from scratch, OSNet backbone, input 256 x 128, 350 epochs.
+  protocol_id: null
+  metric: map
+  value: 43.3
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: OSNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. No pretraining. MSMT17_V1, trained from scratch, OSNet backbone, input 256 x 128, 350 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 71.0
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: OSNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. MSMT17_V1, OSNet backbone, input 256 x 128, 250 epochs.
+  protocol_id: null
+  metric: map
+  value: 55.1
+  source: Table 3
+  checked: false
+- dataset: MSMT17
+  method: OSNet
+  protocol_stated: Query setting not stated. Re-ranking not stated. Pretrained on ImageNet. MSMT17_V1, OSNet backbone, input 256 x 128, 250 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 79.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v5. Also reported and not recorded: DukeMTMC-reID, CUHK03, VIPeR, GRID and CUHK01, the ablations, the smaller models with other width and resolution multipliers on Market-1501 (Table 6), and all cross-domain and multi-source results of OSNet-AIN. OSNet-AIN has no same-domain result on MSMT17. The DukeMTMC-reID values of OSNet differ slightly between Table 3 and Table 8.'

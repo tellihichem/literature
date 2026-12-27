@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Beyond Human Parts: Dual Part-Aligned Representations for Person Re-Identification'
+  authors:
+  - Jianyuan Guo
+  - Yuhui Yuan
+  - Lang Huang
+  - Chao Zhang
+  - Jinge Yao
+  - Kai Han
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00374
+  arxiv: '1910.10111'
+method: P2-Net
+taxonomy:
+  task: person-re-identification
+code: https://github.com/ggjy/P2Net.pytorch
+weights: null
+tysirai_model: null
+results:
+- dataset: Market-1501
+  method: P2-Net
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, human parsing model trained on LIP, softmax loss, 60 epochs.
+  protocol_id: null
+  metric: map
+  value: 83.4
+  source: Table 5
+  checked: false
+- dataset: Market-1501
+  method: P2-Net
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, human parsing model trained on LIP, softmax loss, 60 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 94.0
+  source: Table 5
+  checked: false
+- dataset: Market-1501
+  method: P2-Net (+ triplet loss)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, human parsing model trained on LIP, softmax and triplet loss, 60 epochs.
+  protocol_id: null
+  metric: map
+  value: 85.6
+  source: Table 5
+  checked: false
+- dataset: Market-1501
+  method: P2-Net (+ triplet loss)
+  protocol_stated: Single query. No re-ranking. Pretrained on ImageNet. ResNet-50 backbone, input 384 x 128, human parsing model trained on LIP, softmax and triplet loss, 60 epochs.
+  protocol_id: null
+  metric: accuracy
+  value: 95.2
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. The paper writes the name with a superscript 2. Also reported and not recorded: rank-5 and rank-10, ablations on Market-1501, DukeMTMC-reID and CUHK03. MSMT17 is not used. The paper counts 16,364 gallery images for Market-1501.'
