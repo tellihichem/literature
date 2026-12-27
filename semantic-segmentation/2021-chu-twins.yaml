@@ -1,0 +1,58 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Twins: Revisiting the Design of Spatial Attention in Vision Transformers'
+  authors:
+  - Xiangxiang Chu
+  - Zhi Tian
+  - Yuqing Wang
+  - Bo Zhang
+  - Haibing Ren
+  - Xiaolin Wei
+  - Huaxia Xia
+  - Chunhua Shen
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2104.13840'
+  coverage: partial
+method: Twins
+taxonomy:
+  task: semantic-segmentation
+code: https://git.io/Twins
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: Twins-SVT-L
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. UperNet, Twins-SVT-L backbone, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 48.8
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: Twins-SVT-L
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. UperNet, Twins-SVT-L backbone, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 50.2
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: Twins-PCPVT-L
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. UperNet, Twins-PCPVT-L backbone, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 48.6
+  source: Table 2
+  checked: false
+- dataset: ADE20K
+  method: Twins-PCPVT-L
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. UperNet, Twins-PCPVT-L backbone, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 49.8
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v4. A general backbone; only Section 4.2 is about semantic segmentation. Also reported and not recorded: the small and base models of Twins-PCPVT and Twins-SVT with UperNet, all six models with Semantic FPN and 80k iterations (Table 2), ImageNet classification, and COCO detection and instance segmentation.'

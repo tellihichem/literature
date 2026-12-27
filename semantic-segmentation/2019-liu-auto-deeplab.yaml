@@ -1,0 +1,104 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Auto-DeepLab: Hierarchical Neural Architecture Search for Semantic Image Segmentation'
+  authors:
+  - Chenxi Liu
+  - Liang-Chieh Chen
+  - Florian Schroff
+  - Hartwig Adam
+  - Wei Hua
+  - Alan Yuille
+  - Li Fei-Fei
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00017
+  arxiv: '1901.02985'
+method: Auto-DeepLab
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/tensorflow/models/tree/master/research/deeplab
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: Auto-DeepLab-S
+  protocol_stated: Validation set. Single scale. No pretraining. Filter multiplier F = 20, crop 769 x 769, 1.5M iterations.
+  protocol_id: null
+  metric: miou
+  value: 79.74
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: Auto-DeepLab-M
+  protocol_stated: Validation set. Single scale. No pretraining. Filter multiplier F = 32, crop 769 x 769, 1.5M iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.04
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: Auto-DeepLab-L
+  protocol_stated: Validation set. Single scale. No pretraining. Filter multiplier F = 48, crop 769 x 769, 1.5M iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.33
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: Auto-DeepLab-S
+  protocol_stated: Test set. Multi-scale test. No pretraining. Crop 769 x 769, 1.5M iterations, without coarse annotations.
+  protocol_id: null
+  metric: miou
+  value: 79.9
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: Auto-DeepLab-L
+  protocol_stated: Test set. Multi-scale test. No pretraining. Crop 769 x 769, 1.5M iterations, without coarse annotations.
+  protocol_id: null
+  metric: miou
+  value: 80.4
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: Auto-DeepLab-S
+  protocol_stated: Test set. Multi-scale test. No pretraining. Crop 769 x 769, 1.5M iterations, with extra coarse annotations.
+  protocol_id: null
+  metric: miou
+  value: 80.9
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: Auto-DeepLab-L
+  protocol_stated: Test set. Multi-scale test. No pretraining. Crop 769 x 769, 1.5M iterations, with extra coarse annotations.
+  protocol_id: null
+  metric: miou
+  value: 82.1
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: Auto-DeepLab-S
+  protocol_stated: Validation set. Multi-scale test. No pretraining. Crop 513 x 513, 4M iterations, training images resized to a longer side of 513.
+  protocol_id: null
+  metric: miou
+  value: 40.69
+  source: Table 7
+  checked: false
+- dataset: ADE20K
+  method: Auto-DeepLab-M
+  protocol_stated: Validation set. Multi-scale test. No pretraining. Crop 513 x 513, 4M iterations, training images resized to a longer side of 513.
+  protocol_id: null
+  metric: miou
+  value: 42.19
+  source: Table 7
+  checked: false
+- dataset: ADE20K
+  method: Auto-DeepLab-L
+  protocol_stated: Validation set. Multi-scale test. No pretraining. Crop 513 x 513, 4M iterations, training images resized to a longer side of 513.
+  protocol_id: null
+  metric: miou
+  value: 43.98
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v2. The architecture is searched on Cityscapes crops and then trained from scratch on each dataset. Not recorded: the study of the training iterations and of Scheduled Drop Path (Table 3), pixel accuracy and the average of mean IoU and pixel accuracy on ADE20K, and PASCAL VOC 2012.'

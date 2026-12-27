@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: Exploring Plain Vision Transformer Backbones for Object Detection
+  authors:
+  - Yanghao Li
+  - Hanzi Mao
+  - Ross Girshick
+  - Kaiming He
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-20077-9_17
+  arxiv: '2203.16527'
+  coverage: partial
+method: ViTDet
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/facebookresearch/detectron2/tree/main/projects/ViTDet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: ViTDet, ViT-H
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ViT-H backbone pretrained with MAE on ImageNet-1K, Cascade Mask R-CNN, input size 1280, soft-nms.
+  protocol_id: null
+  metric: ap
+  value: 52.0
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: ViTDet, ViT-H
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. ViT-H backbone pretrained with MAE on ImageNet-1K, Cascade Mask R-CNN, input size 1280, soft-nms.
+  protocol_id: null
+  metric: ap
+  value: 53.1
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: ViTDet, ViT-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ViT-L backbone pretrained with MAE on ImageNet-1K, Cascade Mask R-CNN, input size 1280, soft-nms.
+  protocol_id: null
+  metric: ap
+  value: 51.1
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: ViTDet, ViT-L
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. ViT-L backbone pretrained with MAE on ImageNet-1K, Cascade Mask R-CNN, input size 1280, soft-nms.
+  protocol_id: null
+  metric: ap
+  value: 52.2
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. The paper is about object detection; the part on this task is the mask AP of the Mask R-CNN and Cascade Mask R-CNN heads. The ViT-B rows of Table 6 and the rows of Table 5 (input size 1024, without soft-nms) are not recorded, because of the limit of four. Also reported and not recorded: the box AP on COCO, results on LVIS, RetinaNet results, and the Swin and MViTv2 backbones that the authors trained for comparison.'

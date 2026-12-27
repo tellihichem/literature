@@ -1,0 +1,40 @@
+schema: literature/1
+paper:
+  type: method
+  title: Unleashing Vanilla Vision Transformer with Masked Image Modeling for Object Detection
+  authors:
+  - Yuxin Fang
+  - Shusheng Yang
+  - Shijie Wang
+  - Yixiao Ge
+  - Ying Shan
+  - Xinggang Wang
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.00574
+  arxiv: '2204.02964'
+  coverage: partial
+method: MIMDet
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/hustvl/MIMDet
+weights: https://github.com/hustvl/MIMDet
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: MIMDet-Large
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ViT-Large pretrained with MAE on ImageNet-1K, Mask R-CNN, 36 epochs with multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 48.2
+  source: Table 9 (b)
+  checked: false
+- dataset: COCO-Instance
+  method: MIMDet-Base
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ViT-Base pretrained with MAE on ImageNet-1K, Mask R-CNN, 36 epochs with multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 46.1
+  source: Table 9 (a)
+  checked: false
+notes: 'Read arXiv v2. The recorded part is the mask AP of a detector that adapts a pretrained ViT for object detection and instance segmentation. Also reported and not recorded: the box AP and the ablation rows of the base model on sampling ratio, decoder depth and inference strategy. The paper gives the image size for training only.'

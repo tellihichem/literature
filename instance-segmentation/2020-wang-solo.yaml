@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SOLO: Segmenting Objects by Locations'
+  authors:
+  - Xinlong Wang
+  - Tao Kong
+  - Chunhua Shen
+  - Yuning Jiang
+  - Lei Li
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58523-5_38
+  arxiv: '1912.04488'
+method: SOLO
+taxonomy:
+  task: instance-segmentation
+code: https://git.io/AdelaiDet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: SOLO
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101-FPN, shorter side 800, 6x schedule of 72 epochs, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 37.1
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: SOLO
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50-FPN, shorter side 800, 6x schedule of 72 epochs, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 36.0
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: SOLO-512
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101-FPN, shorter side 512, 6x schedule of 72 epochs, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 35.0
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: SOLO-512
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50-FPN, shorter side 512, 6x schedule of 72 epochs, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 34.2
+  source: Table 6
+  checked: false
+- dataset: COCO-Instance
+  method: D-SOLO
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Res-DCN-101-FPN, shorter side 800, 6x schedule of 72 epochs, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 40.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: D-SOLO
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Res-101-FPN, shorter side 800, 6x schedule of 72 epochs, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 38.4
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: SOLO
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Res-101-FPN, shorter side 800, 6x schedule of 72 epochs, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 37.8
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: SOLO
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Res-50-FPN, shorter side 800, 6x schedule of 72 epochs, backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: ap
+  value: 36.8
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. D-SOLO is the short name of the paper for Decoupled SOLO. Also reported and not recorded: the ablations on val2017 with shorter schedules (Tables 2 to 5 and 9), an error analysis with ground-truth masks (Table 7), and the speed. The paper trains Mask R-CNN again with a longer schedule; that row is not recorded.'

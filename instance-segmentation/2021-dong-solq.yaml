@@ -1,0 +1,46 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SOLQ: Segmenting Objects by Learning Queries'
+  authors:
+  - Bin Dong
+  - Fangao Zeng
+  - Tiancai Wang
+  - Xiangyu Zhang
+  - Yichen Wei
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2106.02351'
+method: SOLQ
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/megvii-research/SOLQ
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: SOLQ
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. COCO 2017, Swin-L backbone, 50 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 46.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: SOLQ
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. COCO 2017, ResNet-101 backbone pretrained on ImageNet, 50 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 40.9
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: SOLQ
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. COCO 2017, ResNet-50 backbone pretrained on ImageNet, 50 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 39.7
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the box AP, the AP by object size, the Boundary AP on COCO val2017, and the ablations on COCO val2017. One of these ablations (Table 2) has Deformable DETR with the unified query representation of SOLQ, trained with a batch size of 16 in place of 32. The pretraining of the Swin-L backbone is not named.'

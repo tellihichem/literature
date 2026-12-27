@@ -1,0 +1,42 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'OneFormer: One Transformer to Rule Universal Image Segmentation'
+  authors:
+  - Jitesh Jain
+  - Jiachen Li
+  - MangTik Chiu
+  - Ali Hassani
+  - Nikita Orlov
+  - Humphrey Shi
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.00292
+  arxiv: '2211.06220'
+  coverage: partial
+method: OneFormer
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/SHI-Labs/OneFormer
+weights: https://github.com/SHI-Labs/OneFormer
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: OneFormer (DiNAT-L)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. DiNAT-L backbone pretrained on ImageNet-22K, 150 queries, 100 epochs, joint training with panoptic annotations, evaluated on the original instance annotations.
+  protocol_id: null
+  metric: ap
+  value: 49.2
+  source: Table 3
+  checked: false
+  notes: Column AP^instance. The column AP, on instance ground truth derived from the panoptic annotations, also prints 49.2.
+- dataset: COCO-Instance
+  method: OneFormer (Swin-L)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Swin-L backbone pretrained on ImageNet-22K, 150 queries, 100 epochs, joint training with panoptic annotations, evaluated on the original instance annotations.
+  protocol_id: null
+  metric: ap
+  value: 48.9
+  source: Table 3
+  checked: false
+  notes: Column AP^instance. The column AP, on instance ground truth derived from the panoptic annotations, prints 49.0.
+notes: 'Read arXiv v2. This file covers the instance segmentation part; one model is trained for panoptic, semantic and instance segmentation. Table 3 has two mask AP columns: one on the original instance annotations of COCO, recorded here, and one on instance ground truth that the authors derive from the panoptic annotations, named in the notes of each value. Also reported and not recorded: PQ, mIoU, the ablations with ResNet-50 on COCO, and the results on ADE20K and Cityscapes.'

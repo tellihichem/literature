@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: Exploring Plain Vision Transformer Backbones for Object Detection
+  authors:
+  - Yanghao Li
+  - Hanzi Mao
+  - Ross Girshick
+  - Kaiming He
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-20077-9_17
+  arxiv: '2203.16527'
+method: ViTDet
+taxonomy:
+  task: object-detection
+code: https://github.com/facebookresearch/detectron2/tree/main/projects/ViTDet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: ViTDet, ViT-H
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. ViT-H backbone pretrained with MAE on ImageNet-1K, Cascade Mask R-CNN, input 1280, soft-nms.
+  protocol_id: null
+  metric: ap
+  value: 61.3
+  source: Table 6
+  checked: false
+- dataset: COCO-Detection
+  method: ViTDet, ViT-H
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ViT-H backbone pretrained with MAE on ImageNet-1K, Cascade Mask R-CNN, input 1280, soft-nms.
+  protocol_id: null
+  metric: ap
+  value: 60.4
+  source: Table 6
+  checked: false
+- dataset: COCO-Detection
+  method: ViTDet, ViT-L
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. ViT-L backbone pretrained with MAE on ImageNet-1K, Cascade Mask R-CNN, input 1280, soft-nms.
+  protocol_id: null
+  metric: ap
+  value: 60.4
+  source: Table 6
+  checked: false
+- dataset: COCO-Detection
+  method: ViTDet, ViT-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ViT-L backbone pretrained with MAE on ImageNet-1K, Cascade Mask R-CNN, input 1280, soft-nms.
+  protocol_id: null
+  metric: ap
+  value: 59.6
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. The ViT-B row of Table 6 is left out because of the limit of four. Also reported and not recorded: the comparison of backbones with input 1024 and without soft-nms (Table 5), the mask AP, results on LVIS, RetinaNet results in a plot and ablations. The split val2017 is named at the start of the experiments and is not repeated in the caption of Table 6.'

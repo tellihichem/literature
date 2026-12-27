@@ -1,0 +1,73 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'BlendMask: Top-Down Meets Bottom-Up for Instance Segmentation'
+  authors:
+  - Hao Chen
+  - Kunyang Sun
+  - Zhi Tian
+  - Chunhua Shen
+  - Yongming Huang
+  - Youliang Yan
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00860
+  arxiv: '2001.00309'
+method: BlendMask
+taxonomy:
+  task: instance-segmentation
+code: https://git.io/AdelaiDet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: BlendMask* + deform convs (interval = 3)
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. R-101 backbone with deformable convolutions (interval 3), 60 epochs, multi-scale training, Detectron2.
+  protocol_id: null
+  metric: ap
+  value: 41.3
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: BlendMask*
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. R-101 backbone, 36 epochs, multi-scale training, Detectron2.
+  protocol_id: null
+  metric: ap
+  value: 39.6
+  source: Table 8
+  checked: false
+  notes: Implemented with Detectron2. The same table has 38.4 with maskrcnn_benchmark.
+- dataset: COCO-Instance
+  method: BlendMask
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. R-101 backbone, 36 epochs, multi-scale training, maskrcnn_benchmark.
+  protocol_id: null
+  metric: ap
+  value: 38.4
+  source: Table 8
+  checked: false
+  notes: Implemented with maskrcnn_benchmark. The same table has 39.6 with Detectron2.
+- dataset: COCO-Instance
+  method: BlendMask*
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. R-50 backbone pretrained on ImageNet, 36 epochs, multi-scale training, Detectron2.
+  protocol_id: null
+  metric: ap
+  value: 37.8
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: BlendMask-RT
+  protocol_stated: COCO val2017. Single scale. No extra data stated. R-101 backbone, shorter side 550, 3x schedule, Detectron2, real-time setting.
+  protocol_id: null
+  metric: ap
+  value: 36.8
+  source: Table 9
+  checked: false
+- dataset: COCO-Instance
+  method: BlendMask-RT
+  protocol_stated: COCO val2017. Single scale. No extra data stated. R-50 backbone pretrained on ImageNet, shorter side 550, 3x schedule, Detectron2, real-time setting.
+  protocol_id: null
+  metric: ap
+  value: 35.1
+  source: Table 9
+  checked: false
+notes: 'Read arXiv v3. The R-50 rows of Table 8 with maskrcnn_benchmark are not recorded, because of the limit of four, and the ablations on val2017 are not recorded. Table 11 gives 41.1 on COCO for the last model of Table 8 without naming the split, and Section 4.5 gives 39.5 for an R-101 model in the text about figures of the validation set; both are not recorded. Also reported and not recorded: the box AP, the AP on LVIS annotations, and panoptic results with their mask AP. The abstract gives 34.2 for a lightweight version, a value that Table 9 does not have.'

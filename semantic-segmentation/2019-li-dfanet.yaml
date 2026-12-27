@@ -1,0 +1,61 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DFANet: Deep Feature Aggregation for Real-Time Semantic Segmentation'
+  authors:
+  - Hanchao Li
+  - Pengfei Xiong
+  - Haoqiang Fan
+  - Jian Sun
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00975
+  arxiv: '1904.02216'
+method: DFANet
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: DFANet A
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. Row Backbone A x3+HL+LL, Xception A backbone, crop 1024 x 1024, fine annotations only, 40k iterations.
+  protocol_id: null
+  metric: miou
+  value: 71.9
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: DFANet B
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. Row Backbone B x3+HL+LL, Xception B backbone, crop 1024 x 1024, fine annotations only, 40k iterations.
+  protocol_id: null
+  metric: miou
+  value: 68.4
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: DFANet A
+  protocol_stated: Test set. Single scale. Pretrained on ImageNet-1K. Input 1024 x 1024, no test augmentation, fine annotations only.
+  protocol_id: null
+  metric: miou
+  value: 71.3
+  source: Table 5
+  checked: false
+- dataset: Cityscapes
+  method: DFANet B
+  protocol_stated: Test set. Single scale. Pretrained on ImageNet-1K. Input 1024 x 1024, no test augmentation, fine annotations only.
+  protocol_id: null
+  metric: miou
+  value: 67.1
+  source: Table 5
+  checked: false
+- dataset: Cityscapes
+  method: DFANet A'
+  protocol_stated: Test set. Single scale. Pretrained on ImageNet-1K. Input 512 x 1024, no test augmentation, fine annotations only.
+  protocol_id: null
+  metric: miou
+  value: 70.3
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. The validation values are the complete models in Table 4, which the text calls the final result; the other rows of Tables 2 to 4 are steps towards them and are not recorded. Also reported and not recorded: CamVid, speed and FLOPs. The parameters of the model with backbone B are 4.9M in Table 4 and 4.8M in Table 5.'

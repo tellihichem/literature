@@ -1,0 +1,44 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'InstaBoost: Boosting Instance Segmentation via Probability Map Guided Copy-Pasting'
+  authors:
+  - Hao-Shu Fang
+  - Jianhua Sun
+  - Runzhong Wang
+  - Minghao Gou
+  - Yong-Lu Li
+  - Cewu Lu
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00077
+  arxiv: '1908.07801'
+method: InstaBoost
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/GothicAi/InstaBoost
+weights: https://github.com/GothicAi/InstaBoost
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Cascade R-CNN with Res-101-FPN, map guided InstaBoost, 48 epochs.
+  protocol_id: null
+  metric: ap
+  value: 39.5
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Mask R-CNN with Res-101-FPN, map guided InstaBoost, 48 epochs.
+  protocol_id: null
+  metric: ap
+  value: 37.9
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Mask R-CNN with Res-50-FPN, map guided InstaBoost, 48 epochs.
+  protocol_id: null
+  metric: ap
+  value: 36.0
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The method is a data augmentation; the kept rows are existing models trained with its complete, map guided version. Also reported and not recorded: the random version of the augmentation (named jitter), the box AP, AP50, AP75, AP by object size, the results on Pascal VOC, and a study of hyper-parameters on a COCO val set whose year and size the paper does not give.'

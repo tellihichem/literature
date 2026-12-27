@@ -1,0 +1,45 @@
+schema: literature/1
+paper:
+  type: method
+  title: Dual Attention Network for Scene Segmentation
+  authors:
+  - Jun Fu
+  - Jing Liu
+  - Haijie Tian
+  - Yong Li
+  - Yongjun Bao
+  - Zhiwei Fang
+  - Hanqing Lu
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00326
+  arxiv: '1809.02983'
+method: DANet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/junfu1115/DANet
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Validation set. Single scale. Pretraining not stated. ResNet-101 backbone, random scaling and multi-grid, pretrained backbone, data not named.
+  protocol_id: null
+  metric: miou
+  value: 79.94
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ResNet-101 backbone, random scaling and multi-grid, 8 image scales from 0.5 to 2.2, pretrained backbone, data not named.
+  protocol_id: null
+  metric: miou
+  value: 81.5
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. ResNet-101 backbone, trained with only fine annotated data, pretrained backbone, data not named.
+  protocol_id: null
+  metric: miou
+  value: 81.5
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v4. The other rows of Tables 1 and 2 (ResNet-50, single attention modules, without random scaling or multi-grid) are ablations on the Cityscapes validation set and are not recorded. Also reported and not recorded: IoU per class on the Cityscapes test set, PASCAL VOC 2012, PASCAL Context and COCO Stuff. The test scale of the submission to the test server is not stated.'

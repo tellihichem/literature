@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DN-DETR: Accelerate DETR Training by Introducing Query DeNoising'
+  authors:
+  - Feng Li
+  - Hao Zhang
+  - Shilong Liu
+  - Jian Guo
+  - Lionel M. Ni
+  - Lei Zhang
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01325
+  arxiv: '2203.01305'
+method: DN-DETR
+taxonomy:
+  task: object-detection
+code: https://github.com/IDEA-Research/DN-DETR
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: DN-Deformable-DETR-R50++
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50, multi-scale features, deformable attention in encoder and decoder, backbone pretrained on ImageNet, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 49.5
+  source: Table 4
+  checked: false
+- dataset: COCO-Detection
+  method: DN-Deformable-DETR-R50
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50, multi-scale features, deformable encoder, backbone pretrained on ImageNet, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 48.6
+  source: Table 4
+  checked: false
+- dataset: COCO-Detection
+  method: DN-DETR-DC5-R101
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-101-DC5, backbone pretrained on ImageNet, 50 epochs, 300 queries.
+  protocol_id: null
+  metric: ap
+  value: 47.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: DN-DETR-DC5-R50
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50-DC5, backbone pretrained on ImageNet, 50 epochs, 300 queries.
+  protocol_id: null
+  metric: ap
+  value: 46.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3, the extended journal style version; its table numbers start again on page 11, and the Table 1 used here is the one on page 7. Not recorded: DN-DETR-R50 (44.1) and DN-DETR-R101 (45.2) of Table 1, the 12-epoch models of Table 2, the detectors with denoising in Table 3 (DINO-R50 with DN has 47.4, marked as taken from another paper), the 25-epoch models of the acceleration analysis (48.4 for DN-Deformable-DETR-R50++), segmentation and the known-object experiments. Section 5.5 calls 48.6 the best result with ResNet-50, while Table 4 and the abstract give 49.5 for the ++ model.'

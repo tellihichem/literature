@@ -1,0 +1,94 @@
+schema: literature/1
+paper:
+  type: comparative
+  title: Speed/accuracy trade-offs for modern convolutional object detectors
+  authors:
+  - Jonathan Huang
+  - Vivek Rathod
+  - Chen Sun
+  - Menglong Zhu
+  - Anoop Korattikara
+  - Alireza Fathi
+  - Ian Fischer
+  - Zbigniew Wojna
+  - Yang Song
+  - Sergio Guadarrama
+  - Kevin Murphy
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.351
+  arxiv: '1611.10012'
+method: null
+taxonomy:
+  task: object-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: SSD
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. MobileNet, low resolution, ImageNet-CLS pretraining, trained on COCO train plus part of the validation images.
+  protocol_id: null
+  metric: ap
+  value: 18.8
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: SSD
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Inception V2, low resolution, ImageNet-CLS pretraining, trained on COCO train plus part of the validation images.
+  protocol_id: null
+  metric: ap
+  value: 21.6
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: R-FCN
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101, 300 proposals, ImageNet-CLS pretraining, trained on COCO train plus part of the validation images.
+  protocol_id: null
+  metric: ap
+  value: 30.3
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: Faster R-CNN
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101, 100 proposals, ImageNet-CLS pretraining, trained on COCO train plus part of the validation images.
+  protocol_id: null
+  metric: ap
+  value: 31.9
+  source: Table 3
+  checked: false
+- dataset: COCO-Detection
+  method: Faster R-CNN
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Inception ResNet V2, 300 proposals, ImageNet-CLS pretraining, trained on COCO train plus part of the validation images.
+  protocol_id: null
+  metric: ap
+  value: 35.6
+  source: Table 3
+  checked: false
+  notes: The paper prints 35.6 (Table 3) and 34.7 (Table 6) on test-dev for Faster R-CNN with Inception ResNet v2; this row names 300 proposals.
+- dataset: COCO-Detection
+  method: Faster R-CNN
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Inception ResNet V2, single model of the ensemble study, ImageNet-CLS pretraining, trained on COCO train plus part of the validation images. Printed as 0.347.
+  protocol_id: null
+  metric: ap
+  value: 34.7
+  source: Table 6
+  checked: false
+  notes: The paper prints 35.6 (Table 3) and 34.7 (Table 6) on test-dev for Faster R-CNN with Inception ResNet v2; this row does not name the number of proposals or the output stride.
+- dataset: COCO-Detection
+  method: Faster R-CNN ensemble (hand selected)
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. Multicrop inference, 6 models with ResNet-101 and Inception ResNet v2, ImageNet-CLS pretraining, trained on COCO train plus part of the validation images. Printed as 0.41.
+  protocol_id: null
+  metric: ap
+  value: 41.0
+  source: Table 6
+  checked: false
+- dataset: COCO-Detection
+  method: Faster R-CNN ensemble (diverse)
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. Multicrop inference, 5 models with ResNet-101 and Inception ResNet v2, ImageNet-CLS pretraining, trained on COCO train plus part of the validation images. Printed as 0.416.
+  protocol_id: null
+  metric: ap
+  value: 41.6
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v3. The authors trained SSD, R-FCN and Faster R-CNN with several feature extractors in one code base. Also reported and not recorded: the minival column of Table 3 and the single models of Table 5, because the authors hold out their own 8,000 validation images, and the 41.3 of the ensemble on the 2016 test-challenge set (Table 4). The other configurations appear only in plots.'

@@ -1,0 +1,60 @@
+schema: literature/1
+paper:
+  type: method
+  title: Learning Equivariant Segmentation with Instance-Unique Querying
+  authors:
+  - Wenguan Wang
+  - James Liang
+  - Dongfang Liu
+  year: 2022
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/068431-0932
+  arxiv: '2210.00911'
+method: Instance-Unique Querying
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/JamesLiang819/Instance_Unique_Querying
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: Mask2Former + Ours
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Added to Mask2Former, Swin-L, 100 epochs, backbone pretrained on ImageNet-1K, input 1333 x 800, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 51.8
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: SOLQ + Ours
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Added to SOLQ, Swin-L, 50 epochs, backbone pretrained on ImageNet-1K, input 1333 x 800, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 48.7
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  method: Mask2Former + Ours
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Added to Mask2Former, Swin-B, 50 epochs, backbone pretrained on ImageNet-1K, input 1333 x 800, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 47.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: Mask2Former + Ours
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Added to Mask2Former, Swin-S, 50 epochs, backbone pretrained on ImageNet-1K, input 1333 x 800, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 46.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  method: CondInst + Ours
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Added to CondInst, ResNet-50, 12 epochs, backbone pretrained on ImageNet-1K, input 1333 x 800, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 38.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. The paper gives its training method no short name; the name used here comes from the title. Not recorded because of the limit of four variants on test-dev: the lower values with CondInst, SOLOv2, SOTR, SparseInst and SOLQ on ResNet backbones (Tables 1 and 5). The other ablations on val2017, LVIS and the panoptic quality on COCO are also not recorded. The text gives 50 epochs for all Swin models, while Table 1 prints 100 epochs for Swin-L.'

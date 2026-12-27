@@ -1,0 +1,60 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation'
+  authors:
+  - Longfei Liu
+  - Yongjie Hou
+  - Yang Li
+  - Qirui Wang
+  - Youyang Sha
+  - Yongjun Yu
+  - Yinzhi Wang
+  - Peizhe Ru
+  - Xuanlong Yu
+  - Xi Shen
+  year: 2026
+  venue: Transactions on Machine Learning Research
+  doi: null
+  arxiv: '2603.18739'
+  coverage: partial
+method: EdgeCrafter
+taxonomy:
+  task: instance-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: ECInsSeg-X
+  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. ECInsSeg-X, 49.9M parameters, distilled compact ViT backbone (DINOv3 teacher, ImageNet-1K and COCO images), Objects365 detection pretraining without pseudo masks. 640 x 640 is stated for the ECDet detector that it extends.'
+  protocol_id: null
+  metric: ap
+  value: 49.8
+  source: Table 4
+  checked: false
+- dataset: COCO-Instance
+  method: ECInsSeg-L
+  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. ECInsSeg-L, 33.6M parameters, distilled compact ViT backbone (DINOv3 teacher, ImageNet-1K and COCO images), Objects365 detection pretraining without pseudo masks. 640 x 640 is stated for the ECDet detector that it extends.'
+  protocol_id: null
+  metric: ap
+  value: 48.8
+  source: Table 4
+  checked: false
+- dataset: COCO-Instance
+  method: ECInsSeg-X
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ECInsSeg-X, 49.9M parameters, distilled compact ViT backbone (DINOv3 teacher, ImageNet-1K and COCO images), no task annotations beyond COCO. 640 x 640 is stated for the ECDet detector that it extends.
+  protocol_id: null
+  metric: ap
+  value: 48.4
+  source: Table 4
+  checked: false
+- dataset: COCO-Instance
+  method: ECInsSeg-L
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ECInsSeg-L, 33.6M parameters, distilled compact ViT backbone (DINOv3 teacher, ImageNet-1K and COCO images), no task annotations beyond COCO. 640 x 640 is stated for the ECDet detector that it extends.
+  protocol_id: null
+  metric: ap
+  value: 47.1
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v5. Only the ECInsSeg models are about this task; the paper also covers object detection (ECDet) and human pose estimation (ECPose). Also reported and not recorded: the M and S sizes of ECInsSeg with and without Objects365, the box AP, the keypoint AP and the latency. The code is announced on a project page, so no code link is recorded.'

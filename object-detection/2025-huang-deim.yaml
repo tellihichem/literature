@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DEIM: DETR with Improved Matching for Fast Convergence'
+  authors:
+  - Shihua Huang
+  - Zhichao Lu
+  - Xiaodong Cun
+  - Yongjun Yu
+  - Xiao Zhou
+  - Xi Shen
+  year: 2025
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52734.2025.01412
+  arxiv: '2412.04234'
+method: DEIM
+taxonomy:
+  task: object-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: DEIM-D-FINE-X
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. D-FINE-X trained with DEIM, backbone pretrained on ImageNet-1K, input 640 x 640, Objects365 weights taken from D-FINE, 24 epochs on COCO.'
+  protocol_id: null
+  metric: ap
+  value: 59.5
+  source: Table 8
+  checked: false
+- dataset: COCO-Detection
+  method: DEIM-D-FINE-X
+  protocol_stated: COCO val2017. Single scale. No extra data stated. D-FINE-X trained with DEIM, backbone pretrained on ImageNet-1K, input 640 x 640, 50 epochs.
+  protocol_id: null
+  metric: ap
+  value: 56.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: DEIM-RT-DETRv2-R101
+  protocol_stated: COCO val2017. Single scale. No extra data stated. RT-DETRv2 with ResNet-101 trained with DEIM, backbone pretrained on ImageNet-1K, input 640 x 640, 60 epochs.
+  protocol_id: null
+  metric: ap
+  value: 55.5
+  source: Table 2
+  checked: false
+- dataset: COCO-Detection
+  method: DEIM-RT-DETRv2-R101
+  protocol_stated: COCO val2017. Single scale. No extra data stated. RT-DETRv2 with ResNet-101 trained with DEIM, backbone pretrained on ImageNet-1K, input 640 x 640, 36 epochs.
+  protocol_id: null
+  metric: ap
+  value: 55.2
+  source: Table 2
+  checked: false
+notes: Read arXiv v3. DEIM-D-FINE-L (54.7, Table 1), DEIM-RT-DETRv2-R50 (53.9 and 54.3, Table 2) and the smaller models (43.0 to 53.2, Table 11) are not recorded because of the limit of four values. The CrowdHuman results are not recorded. The text speaks of training extended to 72 epochs, while Table 2 lists 60 epochs. The paper names the page https://www.shihuahuang.cn/DEIM/ for the code and the models, not a code repository.

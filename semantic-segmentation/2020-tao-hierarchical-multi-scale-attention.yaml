@@ -1,0 +1,27 @@
+schema: literature/1
+paper:
+  type: method
+  title: Hierarchical Multi-Scale Attention for Semantic Segmentation
+  authors:
+  - Andrew Tao
+  - Karan Sapra
+  - Bryan Catanzaro
+  year: 2020
+  venue: null
+  doi: null
+  arxiv: '2005.10821'
+method: Hierarchical multi-scale attention
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Test set. Multi-scale test. Pretrained on Mapillary Vistas. HRNet-OCR trunk, crop 2048 x 1024, 175 epochs, scales 0.5, 1.0 and 2.0 with flip, trained on the training and validation sets and on automatically labelled coarse images.
+  protocol_id: null
+  metric: miou
+  value: 85.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the ablation on the Cityscapes validation set (Table 2), per-class IoU on the test set, and Mapillary Vistas. For the Cityscapes model the paper names a pretraining on Mapillary; ImageNet weights for the HRNet part are named only in the section on the Mapillary results.'

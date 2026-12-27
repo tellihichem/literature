@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: Enhancing Geometric Factors in Model Learning and Inference for Object Detection and Instance Segmentation
+  authors:
+  - Zhaohui Zheng
+  - Ping Wang
+  - Dongwei Ren
+  - Wei Liu
+  - Rongguang Ye
+  - Qinghua Hu
+  - Wangmeng Zuo
+  year: 2022
+  venue: IEEE Transactions on Cybernetics
+  doi: 10.1109/tcyb.2021.3095305
+  arxiv: '2005.03572'
+  coverage: partial
+method: CIoU loss and Cluster-NMS
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/Zzh-tju/CIoU
+weights: https://github.com/Zzh-tju/CIoU
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. BlendMask-RT with ResNet-50-FPN, trained with CIoU loss, Cluster-NMS with weighted coordinates and distance (W+D).
+  protocol_id: null
+  metric: ap
+  value: 35.2
+  source: Table III
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. BlendMask-RT with ResNet-50-FPN, trained with CIoU loss, Cluster-NMS with weighted coordinates (W).
+  protocol_id: null
+  metric: ap
+  value: 35.2
+  source: Table III
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. YOLACT-550 with ResNet-101-FPN, trained with CIoU loss, Cluster-NMS with score penalty (S).
+  protocol_id: null
+  metric: ap
+  value: 30.3
+  source: Table I
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. YOLACT-550 with ResNet-101-FPN, trained with CIoU loss, Cluster-NMS with score penalty and distance (S+D).
+  protocol_id: null
+  metric: ap
+  value: 30.2
+  source: Table I
+  checked: false
+notes: 'Read arXiv v4. The recorded part is the instance segmentation; the kept rows use both the CIoU loss and Cluster-NMS with geometric factors. Also reported and not recorded: rows with only one of the two parts, such as CIoU loss with other NMS methods and Cluster-NMS on the released YOLACT model, AP50, AP75, AP by object size, AR, speed, and object detection on PASCAL VOC and COCO.'

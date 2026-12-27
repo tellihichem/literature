@@ -1,0 +1,40 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ISTR: End-to-End Instance Segmentation with Transformers'
+  authors:
+  - Jie Hu
+  - Liujuan Cao
+  - Yao Lu
+  - ShengChuan Zhang
+  - Yan Wang
+  - Ke Li
+  - Feiyue Huang
+  - Ling Shao
+  - Rongrong Ji
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2105.00637'
+method: ISTR
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/hujiecpp/ISTR
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. ResNet101-FPN backbone pretrained on ImageNet, 36 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 39.9
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. ResNet50-FPN backbone pretrained on ImageNet, 36 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 38.6
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the box AP of the same models, the speed, and ablation results on val2017 with ResNet50-FPN and 12 epochs (mask AP up to 34.2), which is not the schedule of the final models. A figure shows the AP of each refinement stage on val2017 as a plot. The image size is given without saying if it is for training or for testing.'

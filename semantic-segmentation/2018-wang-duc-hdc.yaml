@@ -1,0 +1,80 @@
+schema: literature/1
+paper:
+  type: method
+  title: Understanding Convolution for Semantic Segmentation
+  authors:
+  - Panqu Wang
+  - Pengfei Chen
+  - Ye Yuan
+  - Ding Liu
+  - Zehua Huang
+  - Xiaodi Hou
+  - Garrison Cottrell
+  year: 2018
+  venue: IEEE Winter Conference on Applications of Computer Vision (WACV)
+  doi: 10.1109/wacv.2018.00163
+  arxiv: '1702.08502'
+method: ResNet-DUC-HDC
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/TuSimple/TuSimple-DUC
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: ResNet-DUC-HDC
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. Trained with fine data only.
+  protocol_id: null
+  metric: miou
+  value: 77.6
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: ResNet-DUC-HDC-Coarse
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. Trained with fine and coarse data.
+  protocol_id: null
+  metric: miou
+  value: 78.5
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: ResNet-DUC-HDC-Coarse (better network)
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. ResNet-101 with the 7 x 7 convolution replaced by three 3 x 3 convolutions, trained with fine and coarse data, single model without CRF.
+  protocol_id: null
+  metric: miou
+  value: 80.1
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: ResNet-101 DUC+HDC
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. ResNet-101 backbone, trained with fine data only, without CRF.
+  protocol_id: null
+  metric: miou
+  value: 76.4
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: ResNet-101 DUC+HDC
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. ResNet-101 backbone, trained with fine and coarse data, without CRF.
+  protocol_id: null
+  metric: miou
+  value: 76.2
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: ResNet-152 DUC+HDC
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. ResNet-152 backbone, trained with fine data only, without CRF.
+  protocol_id: null
+  metric: miou
+  value: 76.7
+  source: Table 3
+  checked: false
+- dataset: Cityscapes
+  method: ResNet-152 DUC+HDC
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. ResNet-152 backbone, trained with fine and coarse data, without CRF.
+  protocol_id: null
+  metric: miou
+  value: 77.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v3. The models with only one of the two modules, the deconvolution models and the other settings of Tables 1 to 3 are not recorded, nor is the ResNet-DUC model with CRF on the validation set (76.7). Also reported and not recorded: road segmentation on KITTI and PASCAL VOC 2012. Table 4 does not name the depth of the ResNet of its first two own rows, and the test scale on Cityscapes is not stated.'

@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'The Devil is in the Boundary: Exploiting Boundary Representation for Basis-based Instance Segmentation'
+  authors:
+  - Myungchul Kim
+  - Sanghyun Woo
+  - Dahun Kim
+  - In So Kweon
+  year: 2021
+  venue: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+  doi: 10.1109/wacv48630.2021.00097
+  arxiv: '2011.13241'
+method: B2Inst
+taxonomy:
+  task: instance-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: B2Inst-BlendMask
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Added to BlendMask, ResNet-50 backbone pretrained on ImageNet, input images with shorter side 800 and longer side at most 1333.
+  protocol_id: null
+  metric: ap
+  value: 36.8
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: B2Inst-YOLACT
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Added to YOLACT, backbone not stated.
+  protocol_id: null
+  metric: ap
+  value: 30.1
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: B2Inst-Blend
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. COCO test-dev2017, added to BlendMask, ResNet-101-FPN, 36 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 40.8
+  source: Table 4
+  checked: false
+- dataset: COCO-Instance
+  method: B2Inst-Blend
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. COCO test-dev2017, added to BlendMask, ResNet-50-FPN, 36 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 39.0
+  source: Table 4
+  checked: false
+- dataset: COCO-Instance
+  method: B2Inst-Blend
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. COCO test-dev2017, added to BlendMask, ResNet-101-FPN, 12 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 38.9
+  source: Table 4
+  checked: false
+- dataset: COCO-Instance
+  method: B2Inst-Blend
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. COCO test-dev2017, added to BlendMask, ResNet-50-FPN, 12 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 36.9
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. A boundary basis and a boundary-aware mask score that are added to BlendMask and YOLACT. The val2017 table gives no backbone for YOLACT, and the implementation details describe only the BlendMask setting. Also reported and not recorded: box AP, AP50, AP75, AP by object size, speed, and ablations on val2017. The paper prints no code link.'

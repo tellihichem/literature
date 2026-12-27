@@ -1,0 +1,41 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'YOLOv4: Optimal Speed and Accuracy of Object Detection'
+  authors:
+  - Alexey Bochkovskiy
+  - Chien-Yao Wang
+  - Hong-Yuan Mark Liao
+  year: 2020
+  venue: null
+  doi: null
+  arxiv: '2004.10934'
+method: YOLOv4
+taxonomy:
+  task: object-detection
+code: https://github.com/AlexeyAB/darknet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. test-dev 2017, CSPDarknet-53 backbone, input size 608.
+  protocol_id: null
+  metric: ap
+  value: 43.5
+  source: Table 8
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. test-dev 2017, CSPDarknet-53 backbone, input size 512.
+  protocol_id: null
+  metric: ap
+  value: 43.0
+  source: Table 8
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. test-dev 2017, CSPDarknet-53 backbone, input size 416.
+  protocol_id: null
+  metric: ap
+  value: 41.2
+  source: Table 8
+  checked: false
+notes: Read arXiv v1. Tables 8, 9 and 10 repeat the same three AP values with the speed on Maxwell, Pascal and Volta GPUs. AP50, AP75, AP by object size and speed are also reported and not recorded, nor are the ablation tables, most of them with a CSPResNeXt50 backbone. The input size separates the three variants.

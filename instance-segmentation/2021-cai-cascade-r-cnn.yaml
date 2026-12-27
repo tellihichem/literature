@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Cascade R-CNN: High Quality Object Detection and Instance Segmentation'
+  authors:
+  - Zhaowei Cai
+  - Nuno Vasconcelos
+  year: 2021
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2019.2956516
+  arxiv: '1906.09756'
+  coverage: partial
+method: Cascade R-CNN
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/zhaoweicai/Detectron-Cascade-RCNN
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. ResNeXt-152 backbone, Detectron, training data augmentation, 1.44x schedule, enhancements at training and inference.
+  protocol_id: null
+  metric: ap
+  value: 42.3
+  source: Table 10
+  checked: false
+  notes: The star marks of Table 10 only say that enhancements are used at training and inference; Section 6.5 names multi-scale training and inference for the ResNeXt-152 model with the same marks.
+- dataset: COCO-Instance
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-152 backbone, Detectron, training data augmentation, 1.44x schedule.
+  protocol_id: null
+  metric: ap
+  value: 40.7
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNeXt-101 backbone, Detectron, 1x schedule.
+  protocol_id: null
+  metric: ap
+  value: 38.6
+  source: Table 10
+  checked: false
+- dataset: COCO-Instance
+  method: Cascade Mask R-CNN
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-101 backbone with group normalization, Detectron, 1x schedule.
+  protocol_id: null
+  metric: ap
+  value: 38.0
+  source: Table 10
+  checked: false
+notes: 'Read arXiv v1. Most of the paper is on object detection; only Section 6.8 with Tables 9 and 10 is on instance segmentation. Also reported and not recorded: the box AP of the same models, the mask AP with ResNet-50, ResNet-101 and ResNet-50-GN (lower values), an ablation of three mask strategies, and detection results on PASCAL VOC, KITTI, CityPersons and WiderFace. The test-dev results of the paper are for detection only. The paper prints two code links, one for Caffe and one for Detectron; the Detectron one is given because the mask models use it.'

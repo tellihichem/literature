@@ -1,0 +1,87 @@
+schema: literature/1
+paper:
+  type: method
+  title: Exploring Cross-Image Pixel Contrast for Semantic Segmentation
+  authors:
+  - Wenguan Wang
+  - Tianfei Zhou
+  - Fisher Yu
+  - Jifeng Dai
+  - Ender Konukoglu
+  - Luc Van Gool
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.00721
+  arxiv: '2101.11939'
+method: ContrastiveSeg
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/tfzhou/ContrastiveSeg
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: OCR + Ours
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. HRNetV2-W48 backbone, crop 512 x 1024, 80K iterations.
+  protocol_id: null
+  metric: miou
+  value: 82.4
+  source: Table A2
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2 + Ours
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. HRNetV2-W48 backbone, crop 512 x 1024, 80K iterations.
+  protocol_id: null
+  metric: miou
+  value: 82.2
+  source: Table A2
+  checked: false
+- dataset: Cityscapes
+  method: OCR + Ours
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. D-ResNet-101 backbone, crop 512 x 1024, 80K iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.2
+  source: Table A2
+  checked: false
+- dataset: Cityscapes
+  method: DeepLabV3 + Ours
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet. D-ResNet-101 backbone, crop 512 x 1024, 80K iterations.
+  protocol_id: null
+  metric: miou
+  value: 79.7
+  source: Table A2
+  checked: false
+- dataset: Cityscapes
+  method: OCR + Ours
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. HRNetV2-W48 backbone, crop 512 x 1024, 100K iterations, trained on the train and val sets.
+  protocol_id: null
+  metric: miou
+  value: 83.2
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2 + Ours
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. HRNetV2-W48 backbone, crop 512 x 1024, 100K iterations, trained on the train and val sets.
+  protocol_id: null
+  metric: miou
+  value: 82.5
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: HRNetV2 + Ours
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. HRNetV2-W48 backbone, crop 512 x 1024, 100K iterations, trained on the train set only.
+  protocol_id: null
+  metric: miou
+  value: 81.4
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: DeepLabV3 + Ours
+  protocol_stated: Test set. Multi-scale test. Pretrained on ImageNet. D-ResNet-101 backbone, crop 512 x 1024, 100K iterations, trained on the train and val sets.
+  protocol_id: null
+  metric: miou
+  value: 80.3
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v4. The method is a training loss with a memory bank that is added to DeepLabV3, HRNetV2 and OCR; the recorded rows are these networks with the loss. Also reported and not recorded: DeepLabV3 with the loss trained on the train set only (Table 4, Cityscapes test set), the ablations with 40K iterations (Tables 1 to 3), the combinations with other losses (Table A1), PASCAL-Context, COCO-Stuff and CamVid.'

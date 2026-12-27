@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SeMask: Semantically Masked Transformers for Semantic Segmentation'
+  authors:
+  - Jitesh Jain
+  - Anukriti Singh
+  - Nikita Orlov
+  - Zilong Huang
+  - Jiachen Li
+  - Steven Walton
+  - Humphrey Shi
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+  doi: 10.1109/iccvw60793.2023.00083
+  arxiv: '2112.12782'
+method: SeMask
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/Picsart-AI-Research/SeMask-Segmentation
+weights: https://github.com/Picsart-AI-Research/SeMask-Segmentation
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: SeMask-L MSFaPN-Mask2Former
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. SeMask Swin-L backbone, crop 640 x 640.
+  protocol_id: null
+  metric: miou
+  value: 57.0
+  source: Table 8
+  checked: false
+- dataset: ADE20K
+  method: SeMask-L MSFaPN-Mask2Former
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. SeMask Swin-L backbone, crop 640 x 640.
+  protocol_id: null
+  metric: miou
+  value: 58.25
+  source: Table 8
+  checked: false
+- dataset: ADE20K
+  method: SeMask-L FaPN-Mask2Former
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. SeMask Swin-L backbone, crop 640 x 640.
+  protocol_id: null
+  metric: miou
+  value: 56.88
+  source: Table 8
+  checked: false
+- dataset: ADE20K
+  method: SeMask-L FaPN-Mask2Former
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. SeMask Swin-L backbone, crop 640 x 640.
+  protocol_id: null
+  metric: miou
+  value: 58.25
+  source: Table 8
+  checked: false
+- dataset: Cityscapes
+  method: SeMask-L Mask2Former
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. SeMask Swin-L backbone, crop 512 x 1024.
+  protocol_id: null
+  metric: miou
+  value: 83.97
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: SeMask-L Mask2Former
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. SeMask Swin-L backbone, crop 512 x 1024.
+  protocol_id: null
+  metric: miou
+  value: 84.98
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: SeMask-L FPN
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. SeMask Swin-L backbone, Semantic-FPN decoder, crop 768 x 768, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 78.53
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: SeMask-L FPN
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. SeMask Swin-L backbone, Semantic-FPN decoder, crop 768 x 768, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.39
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: on ADE20K, SeMask with SegFormer, Semantic-FPN, MaskFormer and Mask2Former (Table 8); the Tiny, Small and Base models with Semantic-FPN on both datasets (Table 2); and COCO-Stuff 10k. In Table 8 the footnote mark for the MSFaPN network stands at the FaPN row of SeMask and not at its MSFaPN row, while the text gives 57.00 and 58.25 for the MSFaPN decoder. For SeMask-B FPN with a single scale on ADE20K, Table 2 prints 49.35 and Table 6 prints 49.06.'

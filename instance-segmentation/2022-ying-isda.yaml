@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ISDA: Position-Aware Instance Segmentation with Deformable Attention'
+  authors:
+  - Kaining Ying
+  - Zhenhua Wang
+  - Cong Bai
+  - Pengfei Zhou
+  year: 2022
+  venue: ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  doi: 10.1109/icassp43922.2022.9747246
+  arxiv: '2202.12251'
+method: ISDA
+taxonomy:
+  task: instance-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. COCO test-dev2017, ResNet-50 backbone pretrained on ImageNet, deformable Transformer and classification branch pretrained on MS COCO, 24 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 38.7
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet, deformable Transformer and classification branch pretrained on MS COCO, 12 epochs, multi-scale training, mask features at 1/4 of the input size.
+  protocol_id: null
+  metric: ap
+  value: 36.5
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. The test-dev value is the final model with 24 epochs; the val2017 value is the complete model of the ablations with 12 epochs, printed in Table 1 and again in Table 2. The model predicts masks without boxes, so AP is the mask AP. Also reported and not recorded: AP50, AP75, AP by object size and the ablations of the mask resolution and of the position information. The paper says that code will be available and prints no link.'

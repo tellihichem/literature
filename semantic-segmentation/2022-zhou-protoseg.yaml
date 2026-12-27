@@ -1,0 +1,93 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Rethinking Semantic Segmentation: A Prototype View'
+  authors:
+  - Tianfei Zhou
+  - Wenguan Wang
+  - Ender Konukoglu
+  - Luc Van Gool
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00261
+  arxiv: '2203.15102'
+method: ProtoSeg
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/tfzhou/ProtoSeg
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: Ours (SegFormer, MiT-B4)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. SegFormer with MiT-B4 backbone, crop 512 x 512, 160k iterations, no test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 51.7
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: Ours (Swin, Swin-Base)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. Swin-Base backbone, crop 512 x 512, 160k iterations, no test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 48.6
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: Ours (HRNet, HRNetV2-W48)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. HRNetV2-W48 backbone, crop 512 x 512, 160k iterations, no test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 43.0
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: Ours (FCN, ResNet-101)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. FCN with ResNet-101 backbone, crop 512 x 512, 160k iterations, no test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 41.1
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: Ours (SegFormer, MiT-B4)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. SegFormer with MiT-B4 backbone, crop 768 x 768, 160k iterations, sliding window test, no test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 81.3
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: Ours (Swin, Swin-Base)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. Swin-Base backbone, crop 768 x 768, 160k iterations, sliding window test, no test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 80.6
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: Ours (HRNet, HRNetV2-W48)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. HRNetV2-W48 backbone, crop 768 x 768, 160k iterations, sliding window test, no test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 81.1
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: Ours (FCN, ResNet-101)
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. FCN with ResNet-101 backbone, crop 768 x 768, 160k iterations, sliding window test, no test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 79.1
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: Ours (SegFormer, MiT-B5)
+  protocol_stated: Test set. Single scale. Pretrained on ImageNet-1K. SegFormer with MiT-B5 backbone, crop 1024 x 1024, sliding window test, no test-time augmentation, trained on the train and val sets without coarse data.
+  protocol_id: null
+  metric: miou
+  value: 83.0
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. The method replaces the classifier of FCN, HRNet, Swin and SegFormer by prototypes; the recorded rows are these networks with the method. Also reported and not recorded: the MiT-B0 model on ADE20K (Table 7), the ablations with MiT-B2 and 40k iterations, ADE20K with 300 to 847 classes (Table 4) and COCO-Stuff. The running text on the Cityscapes validation set refers to Table 6, but the values stand in Table 2.'

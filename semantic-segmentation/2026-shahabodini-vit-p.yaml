@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: The Missing Point in Vision Transformers for Universal Image Segmentation
+  authors:
+  - Sajjad Shahabodini
+  - Mobina Mansoori
+  - Farnoush Bayatmakou
+  - Jamshid Abouei
+  - Konstantinos N. Plataniotis
+  - Arash Mohammadi
+  year: 2026
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr54509.2026.00593
+  arxiv: '2505.19795'
+  coverage: partial
+method: ViT-P
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/sajjad-sh33/ViT-P
+weights: https://github.com/sajjad-sh33/ViT-P
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: Mask2Former+ViT-P
+  protocol_stated: Validation set. Single scale. Pretraining not stated. InternImage-H mask generator, crop 896 x 896, ViT-P classifier with DINOv2 Large weights, models pre-trained on COCO.
+  protocol_id: null
+  metric: miou
+  value: 63.1
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: Mask2Former+ViT-P
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. InternImage-H mask generator, crop 896 x 896, ViT-P classifier with DINOv2 Large weights, models pre-trained on COCO.
+  protocol_id: null
+  metric: miou
+  value: 63.6
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: OneFormer+ViT-P
+  protocol_stated: Validation set. Single scale. Pretraining not stated. InternImage-H mask generator, crop 896 x 896, ViT-P classifier with DINOv2 Large weights.
+  protocol_id: null
+  metric: miou
+  value: 61.2
+  source: Table 1
+  checked: false
+- dataset: ADE20K
+  method: OneFormer+ViT-P
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. InternImage-H mask generator, crop 896 x 896, ViT-P classifier with DINOv2 Large weights.
+  protocol_id: null
+  metric: miou
+  value: 61.6
+  source: Table 1
+  checked: false
+- dataset: Cityscapes
+  method: Mask2Former+ViT-P
+  protocol_stated: Validation set. Single scale. Pretraining not stated. InternImage-H mask generator, crop 1024 x 1024, ViT-P classifier with DINOv2 Large weights, models pre-trained on Mapillary Vistas, fine and coarse annotations.
+  protocol_id: null
+  metric: miou
+  value: 86.8
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: Mask2Former+ViT-P
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. InternImage-H mask generator, crop 1024 x 1024, ViT-P classifier with DINOv2 Large weights, models pre-trained on Mapillary Vistas, fine and coarse annotations.
+  protocol_id: null
+  metric: miou
+  value: 87.4
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: OneFormer+ViT-P
+  protocol_stated: Validation set. Single scale. Pretraining not stated. InternImage-H mask generator, crop 512 x 1024, ViT-P classifier with DINOv2 Large weights, fine and coarse annotations.
+  protocol_id: null
+  metric: miou
+  value: 85.4
+  source: Table 2
+  checked: false
+- dataset: Cityscapes
+  method: OneFormer+ViT-P
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. InternImage-H mask generator, crop 512 x 1024, ViT-P classifier with DINOv2 Large weights, fine and coarse annotations.
+  protocol_id: null
+  metric: miou
+  value: 85.9
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. ViT-P classifies the masks of a frozen mask generator; the part on semantic segmentation is the mIoU columns of Tables 1 and 2. Not recorded because of the limit of four variants: OneFormer+ViT-P with DiNAT-L on ADE20K (two rows) and with ConvNeXt-L on Cityscapes. Also reported and not recorded: panoptic and instance segmentation, COCO and COCO-Stuff-164K, results with ground truth labels for the masks, and the ablations of Tables 4 and 6.'

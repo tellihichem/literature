@@ -1,0 +1,76 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Scaled-YOLOv4: Scaling Cross Stage Partial Network'
+  authors:
+  - Chien-Yao Wang
+  - Alexey Bochkovskiy
+  - Hong-Yuan Mark Liao
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.01283
+  arxiv: '2011.08036'
+method: Scaled-YOLOv4
+taxonomy:
+  task: object-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: YOLOv4-P7
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Trained from scratch, 300 epochs and 150 epochs of fine-tuning, CSP-P7 backbone, input size 1536.
+  protocol_id: null
+  metric: ap
+  value: 55.5
+  source: Table 11
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv4-P7
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. Trained from scratch, 300 epochs and 150 epochs of fine-tuning, CSP-P7 backbone, input size 1536, with TTA.
+  protocol_id: null
+  metric: ap
+  value: 56.0
+  source: Table 12
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv4-P6
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Trained from scratch, 300 epochs and 150 epochs of fine-tuning, CSP-P6 backbone, input size 1280.
+  protocol_id: null
+  metric: ap
+  value: 54.5
+  source: Table 11
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv4-P6
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. Trained from scratch, 300 epochs and 150 epochs of fine-tuning, CSP-P6 backbone, input size 1280, with TTA.
+  protocol_id: null
+  metric: ap
+  value: 55.2
+  source: Table 12
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv4-P7
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. minval, trained from scratch, 300 epochs and 150 epochs of fine-tuning.
+  protocol_id: null
+  metric: ap
+  value: 55.3
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv4-P6
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. minval, trained from scratch, 300 epochs and 150 epochs of fine-tuning.
+  protocol_id: null
+  metric: ap
+  value: 54.4
+  source: Table 10
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv4-P5
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. minval, trained from scratch, 300 epochs and 150 epochs of fine-tuning.
+  protocol_id: null
+  metric: ap
+  value: 51.7
+  source: Table 10
+  checked: false
+notes: 'Read arXiv v2. On test-dev the smaller models are left out because of the limit of four: YOLOv4-P5 (with and without TTA), YOLOv4-CSP at two input sizes and YOLOv4-tiny. The validation values come from the training schedule study, the only table with the large models on that split; the CSP and tiny ablations are not recorded. The abstract gives another AP for YOLOv4-tiny (22.0) than Table 13 (21.7).'

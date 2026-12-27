@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'CGNet: A Light-weight Context Guided Network for Semantic Segmentation'
+  authors:
+  - Tianyi Wu
+  - Sheng Tang
+  - Rui Zhang
+  - Yongdong Zhang
+  year: 2021
+  venue: IEEE Transactions on Image Processing
+  doi: 10.1109/tip.2020.3042065
+  arxiv: '1811.08201'
+method: CGNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/wutianyiRosun/CGNet
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Test set. Single scale. No pretraining. CGNet M3N21, trained from scratch with the fine set only, 60K iterations.
+  protocol_id: null
+  metric: miou
+  value: 64.8
+  source: Table 10
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Validation set. Single scale. No pretraining. CGNet M3N21, 60K iterations.
+  protocol_id: null
+  metric: miou
+  value: 63.5
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. Smaller settings of M and N and the ablations of each component on the Cityscapes validation set are not recorded. Also reported and not recorded: category IoU on Cityscapes, CamVid, model size, memory and speed. The abstract links the source code, while the introduction says that the code will be released soon.'

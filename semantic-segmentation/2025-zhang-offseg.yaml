@@ -1,0 +1,22 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Revisiting Efficient Semantic Segmentation: Learning Offsets for Better Spatial and Class Feature Alignment'
+  authors:
+  - Shi-Chen Zhang
+  - Yunheng Li
+  - Yu-Huan Wu
+  - Qibin Hou
+  - Ming-Ming Cheng
+  year: 2025
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51701.2025.02076
+  arxiv: '2508.08811'
+method: OffSeg
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v1. The paper reports single-scale mIoU on ADE20K and Cityscapes for OffSeg-T, OffSeg-B and OffSeg-L (Table 2), and for SegNeXt, SegFormer and Mask2Former with offset learning (Tables 3 to 5). None of these values is recorded because the paper does not name the split of its results: it only gives the sizes of the training, validation and test parts of ADE20K. Also reported and not recorded: COCO-Stuff and Pascal Context, FLOPs and parameters.'

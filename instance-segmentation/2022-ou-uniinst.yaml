@@ -1,0 +1,49 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'UniInst: Unique Representation for End-to-End Instance Segmentation'
+  authors:
+  - Yimin Ou
+  - Rui Yang
+  - Lufan Ma
+  - Yong Liu
+  - Jiangpeng Yan
+  - Shang Xu
+  - Chengjie Wang
+  - Xiu Li
+  year: 2022
+  venue: Neurocomputing
+  doi: 10.1016/j.neucom.2022.09.112
+  arxiv: '2205.12646'
+method: UniInst
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/b03505036/UniInst
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: UniInst (R-101-FPN)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. test-dev2017, ResNet-101-FPN backbone pretrained on ImageNet, 6x schedule, NMS-free, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 40.2
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: UniInst (R-50-FPN)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. test-dev2017, ResNet-50-FPN backbone pretrained on ImageNet, 6x schedule, NMS-free, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 39.0
+  source: Table 3
+  checked: false
+- dataset: COCO-Instance
+  method: UniInst (R-50-FPN)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50-FPN backbone pretrained on ImageNet, 3x schedule, NMS-free, shorter side 800.
+  protocol_id: null
+  metric: ap
+  value: 38.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v4. Also reported and not recorded: the value of the same model with NMS on val2017 (38.5, Table 1), AR, AP50, AP75, AP by size, speed and the OCHuman benchmark. The ablation tables on val2017 (Tables 4 to 6) give 37.9 for the complete method with ResNet-50-FPN, while Table 1 gives 38.3 without NMS.'

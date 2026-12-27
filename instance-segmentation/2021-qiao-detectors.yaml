@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DetectoRS: Detecting Objects with Recursive Feature Pyramid and Switchable Atrous Convolution'
+  authors:
+  - Siyuan Qiao
+  - Liang-Chieh Chen
+  - Alan Yuille
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.01008
+  arxiv: '2006.02334'
+  coverage: partial
+method: DetectoRS
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/joe-siyuan-qiao/DetectoRS
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. ResNeXt-101-64x4d backbone, 40 epochs, test-time augmentation with horizontal flip and short edge 800 to 1600, built on HTC.
+  protocol_id: null
+  metric: ap
+  value: 48.5
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. ResNeXt-101-32x4d backbone, 40 epochs, test-time augmentation with horizontal flip and short edge 800 to 1600, built on HTC.
+  protocol_id: null
+  metric: ap
+  value: 47.1
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-101-32x4d backbone, 40 epochs, test image 1333 x 800, built on HTC.
+  protocol_id: null
+  metric: ap
+  value: 45.8
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. ResNet-50 backbone, 40 epochs, test-time augmentation with horizontal flip and short edge 800 to 1600, built on HTC.
+  protocol_id: null
+  metric: ap
+  value: 45.8
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50 backbone, 12 epochs, no test-time augmentation, built on HTC.
+  protocol_id: null
+  metric: ap
+  value: 42.1
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The recorded part is the instance segmentation of a detector that is also tested on object detection and panoptic segmentation. The val2017 value comes from the ablation table, in the row with both parts of the method. Also reported and not recorded: the ResNet-50 model without test-time augmentation on test-dev, the box AP, AP50, AP75, AP by object size, speed and PQ.'

@@ -1,0 +1,28 @@
+schema: literature/1
+paper:
+  type: dataset
+  title: 'Microsoft COCO: Common Objects in Context'
+  authors:
+  - Tsung-Yi Lin
+  - Michael Maire
+  - Serge Belongie
+  - Lubomir Bourdev
+  - Ross Girshick
+  - James Hays
+  - Pietro Perona
+  - Deva Ramanan
+  - C. Lawrence Zitnick
+  - Piotr Dollár
+  year: 2014
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-319-10602-1_48
+  arxiv: '1405.0312'
+  coverage: partial
+method: null
+taxonomy:
+  task: instance-segmentation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v3. The paper introduces the dataset; the annotation of the instance masks and a segmentation baseline in Section 7 belong to this task. No value is recorded, because the paper does not report a mask average precision. The baseline places part masks of a DPM detector on correct detections and shows the mean overlap for 20 categories as a plot (Fig. 9), on a subset of 55,000 images that was made before the final split. Table 1 gives the average precision of bounding boxes only.

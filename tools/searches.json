@@ -11,6 +11,10 @@
     "query": "(cat:cs.CV OR cat:cs.CL OR cat:cs.AI) AND (abs:RefCOCO OR abs:\"referring expression comprehension\") AND (abs:\"language model\" OR abs:multimodal OR abs:\"vision-language\")",
     "words": ["refcoco", "referring expression comprehension"]
   },
+  "instance-segmentation": {
+    "query": "cat:cs.CV AND (ti:\"instance segmentation\" OR abs:\"instance segmentation\") AND abs:COCO",
+    "words": ["instance segmentation"]
+  },
   "facial-attribute-recognition": {
     "query": "cat:cs.CV AND (ti:\"facial attribute\" OR ti:\"facial attributes\" OR ti:\"face attribute\" OR ti:\"face attributes\" OR abs:LFWA)",
     "words": ["facial attribute", "face attribute", "lfwa"]
@@ -71,6 +75,10 @@
     "query": "cat:cs.CV AND (ti:\"face detection\" OR ti:\"face detector\" OR abs:\"WIDER FACE\")",
     "words": ["face detect", "wider face"]
   },
+  "object-detection": {
+    "query": "cat:cs.CV AND (ti:\"object detection\" OR ti:\"object detector\" OR ti:DETR OR ti:YOLO) AND abs:COCO",
+    "words": ["object detect", "detr", "yolo"]
+  },
   "face-recognition": {
     "query": "cat:cs.CV AND (ti:\"face recognition\" OR ti:\"face verification\" OR abs:\"IJB-C\")",
     "words": ["face recogni", "face verif", "ijb-c"]
@@ -82,6 +90,10 @@
   "face-parsing": {
     "query": "cat:cs.CV AND (ti:\"face parsing\" OR abs:\"face parsing\" OR abs:CelebAMask-HQ OR abs:LaPa)",
     "words": ["face parsing", "celebamask", "lapa"]
+  },
+  "semantic-segmentation": {
+    "query": "cat:cs.CV AND (ti:\"semantic segmentation\" OR abs:\"semantic segmentation\") AND (abs:ADE20K OR abs:Cityscapes)",
+    "words": ["semantic segmentation", "ade20k", "cityscapes"]
   },
   "facial-landmark-localization": {
     "query": "cat:cs.CV AND (ti:\"face alignment\" OR ti:\"facial landmark\" OR abs:WFLW OR abs:\"300W\")",

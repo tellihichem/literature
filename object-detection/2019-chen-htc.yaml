@@ -1,0 +1,59 @@
+schema: literature/1
+paper:
+  type: method
+  title: Hybrid Task Cascade for Instance Segmentation
+  authors:
+  - Kai Chen
+  - Jiangmiao Pang
+  - Jiaqi Wang
+  - Yu Xiong
+  - Xiaoxiao Li
+  - Shuyang Sun
+  - Wansen Feng
+  - Ziwei Liu
+  - Jianping Shi
+  - Wanli Ouyang
+  - Chen Change Loy
+  - Dahua Lin
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00511
+  arxiv: '1901.07518'
+  coverage: partial
+method: HTC
+taxonomy:
+  task: object-detection
+code: https://github.com/open-mmlab/mmdetection
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  protocol_stated: COCO val2017. Single scale. No extra data stated. All components of HTC, 1333 x 800, 20 epochs, box and mask training, COCO-stuff labels for the semantic branch.
+  protocol_id: null
+  metric: ap
+  value: 43.2
+  source: Table 2
+  checked: false
+  notes: The table does not name the backbone. It is the row with all components in the component study; no comparison table has HTC on this split.
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-101-FPN, 1333 x 800, 20 epochs, box and mask training, COCO-stuff labels for the semantic branch.
+  protocol_id: null
+  metric: ap
+  value: 47.1
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN, 1333 x 800, 20 epochs, box and mask training, COCO-stuff labels for the semantic branch.
+  protocol_id: null
+  metric: ap
+  value: 45.3
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-50-FPN, 1333 x 800, 20 epochs, box and mask training, COCO-stuff labels for the semantic branch.
+  protocol_id: null
+  metric: ap
+  value: 43.6
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. The paper is about instance segmentation; only its box AP columns (Tables 1 and 2) belong to this task. Also reported and not recorded: the mask AP of all tables, the steps with better backbones, multi-scale testing and an ensemble (mask AP only, Table 7), test-challenge results and speed. The running text gives 38.2 mask AP for the ResNet-50 baseline of the extensions, while Table 7 prints 38.4.'

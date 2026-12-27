@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'YOLOv12: Attention-Centric Real-Time Object Detectors'
+  authors:
+  - Yunjie Tian
+  - Qixiang Ye
+  - David Doermann
+  year: 2025
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/085713-2627
+  arxiv: '2502.12524'
+method: YOLOv12
+taxonomy:
+  task: object-detection
+code: https://github.com/sunsmarterjie/yolov12
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Detection
+  method: YOLOv12-X
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MSCOCO 2017, 640 x 640 inputs, 600 epochs, trained without pretraining.
+  protocol_id: null
+  metric: ap
+  value: 55.2
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv12-L
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MSCOCO 2017, 640 x 640 inputs, 600 epochs, trained without pretraining.
+  protocol_id: null
+  metric: ap
+  value: 53.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv12-M
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MSCOCO 2017, 640 x 640 inputs, 600 epochs, trained without pretraining.
+  protocol_id: null
+  metric: ap
+  value: 52.5
+  source: Table 1
+  checked: false
+- dataset: COCO-Detection
+  method: YOLOv12-S
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MSCOCO 2017, 640 x 640 inputs, 600 epochs, trained without pretraining.
+  protocol_id: null
+  metric: ap
+  value: 48.0
+  source: Table 1
+  checked: false
+notes: Read arXiv v1. YOLOv12-N (40.6) is left out because of the limit of four. The text says that the L and X models gain about 0.2 when they are evaluated in FP32 and prints 33.9 and 55.4 for them; the first number does not fit the 53.7 of Table 1. AP50, AP75, AP by object size, speed and the ablations are not recorded.
