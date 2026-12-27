@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs'
+  authors:
+  - Liang-Chieh Chen
+  - George Papandreou
+  - Iasonas Kokkinos
+  - Kevin Murphy
+  - Alan L. Yuille
+  year: 2018
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2017.2699184
+  arxiv: '1606.00915'
+method: DeepLab
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet. ResNet-101 with ASPP and data augmentation, full resolution images, CRF post-processing.
+  protocol_id: null
+  metric: miou
+  value: 71.4
+  source: Table 9
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Test set. Single scale. Pretrained on ImageNet. ResNet-101, CRF post-processing, trained on the train set only.
+  protocol_id: null
+  metric: miou
+  value: 70.4
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v2. The other rows of Table 9 (VGG-16, and ResNet-101 without ASPP, augmentation or CRF) are not recorded, nor are two results of the earlier VGG-16 model on the pre-release version of the Cityscapes test set. Also reported and not recorded: PASCAL VOC 2012, PASCAL-Context and PASCAL-Person-Part.'

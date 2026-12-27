@@ -1,0 +1,49 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'HRFormer: High-Resolution Transformer for Dense Prediction'
+  authors:
+  - Yuhui Yuan
+  - Rao Fu
+  - Lang Huang
+  - Weihong Lin
+  - Chao Zhang
+  - Xilin Chen
+  - Jingdong Wang
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2110.09408'
+  coverage: partial
+method: HRFormer
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/HRNet/HRFormer
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: HRFormer-B + OCR + SegFix
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. HRFormer-B backbone, OCR head, SegFix, crop 1024 x 512, 80K iterations.
+  protocol_id: null
+  metric: miou
+  value: 83.2
+  source: Table 5
+  checked: false
+- dataset: Cityscapes
+  method: HRFormer-B + OCR
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. HRFormer-B backbone, OCR head, crop 1024 x 512, 80K iterations.
+  protocol_id: null
+  metric: miou
+  value: 82.6
+  source: Table 5
+  checked: false
+- dataset: ADE20K
+  method: HRFormer-B + OCR
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. HRFormer-B backbone, OCR head.
+  protocol_id: null
+  metric: miou
+  value: 50.0
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v3. The part on this task is Section 4.2 with Table 5; the paper also covers human pose estimation and image classification. Also reported and not recorded: PASCAL-Context and COCO-Stuff. The training settings for ADE20K are not given, and the pretraining is named for pose estimation only.'

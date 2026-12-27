@@ -1,0 +1,26 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'UniFormer: Unifying Convolution and Self-attention for Visual Recognition'
+  authors:
+  - Kunchang Li
+  - Yali Wang
+  - Junhao Zhang
+  - Peng Gao
+  - Guanglu Song
+  - Yu Liu
+  - Hongsheng Li
+  - Yu Qiao
+  year: 2023
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2023.3282631
+  arxiv: '2201.09450'
+  coverage: partial
+method: UniFormer
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/Sense-X/UniFormer
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v3. The part about this task is Section 6.4 with Tables 8, 9, 14 and 21, which give the mIoU on ADE20K of UniFormer backbones with Semantic FPN (80k iterations) and UperNet (160k iterations), the latter also with a multi-scale test. The paper does not name the split of these results, so none is recorded. Also reported and not recorded: image and video classification, COCO object detection, instance segmentation and pose estimation.'

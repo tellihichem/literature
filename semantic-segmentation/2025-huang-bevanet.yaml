@@ -1,0 +1,29 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'BEVANet: Bilateral Efficient Visual Attention Network for Real-Time Semantic Segmentation'
+  authors:
+  - Ping-Mao Huang
+  - I-Tien Chao
+  - Ping-Chia Huang
+  - Jia-Wei Liao
+  - Yung-Yu Chuang
+  year: 2025
+  venue: IEEE International Conference on Image Processing (ICIP)
+  doi: 10.1109/icip55913.2025.11084676
+  arxiv: '2508.07300'
+method: BEVANet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/maomao0819/BEVANet
+weights: https://github.com/maomao0819/BEVANet
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. Input resolution 2048 x 1024, 484 epochs.
+  protocol_id: null
+  metric: miou
+  value: 81.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. A result of the same model without pretraining (Table 3) is not recorded because the paper does not name the split for it. Also reported and not recorded: BEVANet-S on CamVid, speed, FLOPs and parameters, and the ablations of Tables 4 and 5.'

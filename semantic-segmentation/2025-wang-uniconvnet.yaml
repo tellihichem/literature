@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'UniConvNet: Expanding Effective Receptive Field while Maintaining Asymptotically Gaussian Distribution for ConvNets of Any Scale'
+  authors:
+  - Yuhao Wang
+  - Wei Xi
+  year: 2025
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51701.2025.01945
+  arxiv: '2508.09000'
+  coverage: partial
+method: UniConvNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/ai-paperwithcode/UniConvNet
+weights: https://github.com/ai-paperwithcode/UniConvNet
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: UniConvNet-L
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. UperNet, crop 640 x 640, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 55.1
+  source: Table 6
+  checked: false
+- dataset: ADE20K
+  method: UniConvNet-L
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. UperNet, crop 640 x 640, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 55.4
+  source: Table 6
+  checked: false
+- dataset: ADE20K
+  method: UniConvNet-B
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-1K. UperNet, crop 512 x 512, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 52.3
+  source: Table 6
+  checked: false
+- dataset: ADE20K
+  method: UniConvNet-B
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. UperNet, crop 512 x 512, 160K iterations.
+  protocol_id: null
+  metric: miou
+  value: 52.9
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v1. The part about this task is Tables 5 and 6 and Appendix D.5. The UniConvNet-L backbone is pretrained on ImageNet-22K and then fine-tuned on ImageNet-1K. Also reported and not recorded: UniConvNet-N2, N3, T and S with UperNet (Table 6), the small models with DeepLabv3 and PSPNet (Table 5, split not named), ImageNet classification, and COCO object detection and instance segmentation.'

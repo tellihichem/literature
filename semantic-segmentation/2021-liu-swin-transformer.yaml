@@ -1,0 +1,58 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Swin Transformer: Hierarchical Vision Transformer using Shifted Windows'
+  authors:
+  - Ze Liu
+  - Yutong Lin
+  - Yue Cao
+  - Han Hu
+  - Yixuan Wei
+  - Zheng Zhang
+  - Stephen Lin
+  - Baining Guo
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.00986
+  arxiv: '2103.14030'
+  coverage: partial
+method: Swin Transformer
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/microsoft/Swin-Transformer
+weights: https://github.com/microsoft/Swin-Transformer
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: Swin-L
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. UperNet, Swin-L backbone, input 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 53.5
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: Swin-B
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. UperNet, Swin-B backbone, input 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 51.6
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: Swin-S
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. UperNet, Swin-S backbone, input 512 x 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 49.3
+  source: Table 3
+  checked: false
+- dataset: ADE20K
+  method: Swin-T
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. UperNet, Swin-T backbone, input 512 x 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 46.1
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. A general backbone; only Section 4.3 and Appendix A2.3 are about semantic segmentation. Also reported and not recorded: a test score of Swin-L on ADE20K, which the table heads as score and not as mIoU, the ablations with Swin-T (Tables 4 and 6), ImageNet classification, and COCO detection and instance segmentation. The table marks only Swin-B and Swin-L as pretrained on ImageNet-22K and does not name the pretraining data of Swin-S and Swin-T.'

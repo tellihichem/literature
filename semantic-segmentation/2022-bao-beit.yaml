@@ -1,0 +1,22 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'BEiT: BERT Pre-Training of Image Transformers'
+  authors:
+  - Hangbo Bao
+  - Li Dong
+  - Songhao Piao
+  - Furu Wei
+  year: 2022
+  venue: International Conference on Learning Representations (ICLR)
+  doi: null
+  arxiv: '2106.08254'
+  coverage: partial
+method: BEiT
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v2. A self-supervised pretraining for vision transformers; only a part of Section 3.2, Appendix B and Appendix I are about semantic segmentation. The paper reports mIoU on ADE20K for the base model with the SETR-PUP head (Table 3) and for the base and large models with UperNet, single scale and multi-scale (Table 7), but it does not name the split, so no value is recorded. Also reported and not recorded: ablations on ADE20K (Tables 4, 5 and 10) and ImageNet classification.'

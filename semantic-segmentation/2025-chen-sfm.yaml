@@ -1,0 +1,72 @@
+schema: literature/1
+paper:
+  type: method
+  title: Spatial Frequency Modulation for Semantic Segmentation
+  authors:
+  - Linwei Chen
+  - Ying Fu
+  - Lin Gu
+  - Dezhi Zheng
+  - Jifeng Dai
+  year: 2025
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2025.3592621
+  arxiv: '2507.11893'
+method: SFM
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/Linwei-Chen/SFM
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: Mask2Former + SFM
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. Swin-T backbone.
+  protocol_id: null
+  metric: miou
+  value: 49.2
+  source: Table 10
+  checked: false
+  notes: Table 3 prints 49.1 (single scale) for Mask2Former with Swin-T and SFM, without a split.
+- dataset: ADE20K
+  method: UPerNet + SFM
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. InternImage-T backbone.
+  protocol_id: null
+  metric: miou
+  value: 49.3
+  source: Table 10
+  checked: false
+  notes: Table 3 prints 49.2 (single scale) for InternImage-T with SFM, without a split.
+- dataset: Cityscapes
+  method: DeepLabv3 + SFM
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. Crop 512 x 1024, 40K iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.0
+  source: Table 15
+  checked: false
+- dataset: Cityscapes
+  method: DeepLabv3 + SegFix + SFM
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. SegFix refinement. Crop 512 x 1024, 40K iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.2
+  source: Table 15
+  checked: false
+- dataset: Cityscapes
+  method: OCNet + SFM
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. Dilated ResNet-8x backbone, downsampling stride 8, crop 512 x 1024, 40K iterations.
+  protocol_id: null
+  metric: miou
+  value: 79.7
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: PCAA + SFM
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. Dilated ResNet-8x backbone, downsampling stride 8, crop 512 x 1024, 40K iterations.
+  protocol_id: null
+  metric: miou
+  value: 79.6
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v2. SFM is a module that is added to existing models. The ADE20K comparison of Table 3 (InternImage-T and L, Mask2Former with Swin-T and L, single scale and multi-scale) and Table 11 are not recorded because neither the tables nor the text about them name the split; only Table 10 names it. On Cityscapes the four best models with the full module are recorded; the others of Tables 7, 9 and 10, the results of Table 1, a deformable convolution variant with only the resampling part (Table 2) and the ablations are not. Also reported and not recorded: Pascal Context, boundary metrics, image classification, adversarial robustness, and instance and panoptic segmentation on COCO.'

@@ -1,0 +1,87 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'BiSeNet: Bilateral Segmentation Network for Real-time Semantic Segmentation'
+  authors:
+  - Changqian Yu
+  - Jingbo Wang
+  - Chao Peng
+  - Changxin Gao
+  - Gang Yu
+  - Nong Sang
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01261-8_20
+  arxiv: '1808.00897'
+method: BiSeNet
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: BiSeNet (Res101)
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. Res101 backbone, 1024 x 1024 crop, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 80.3
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: BiSeNet (Res18)
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. Res18 backbone, 1024 x 1024 crop, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 78.6
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: BiSeNet (Res18)
+  protocol_stated: Validation set. Single scale. Pretraining not stated. Res18 backbone, input scaled to 1536 x 768, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 74.8
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: BiSeNet (Xception39)
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet. Xception39 backbone, 1024 x 1024 crop, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 72.0
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: BiSeNet (Res101)
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. Res101 backbone, 1024 x 1024 crop, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 78.9
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: BiSeNet (Res18)
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. Res18 backbone, 1024 x 1024 crop, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 77.7
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: BiSeNet (Res18)
+  protocol_stated: Test set. Single scale. Pretraining not stated. Res18 backbone, input scaled to 1536 x 768, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 74.7
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: BiSeNet (Xception39)
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet. Xception39 backbone, 1024 x 1024 crop, fine data only.
+  protocol_id: null
+  metric: miou
+  value: 71.4
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v1. Four of the five variants are recorded for each split, those with the highest mean IoU; the real-time Xception39 model of Table 6 (69.0 on the validation set and 68.4 on the test set, the result named in the abstract) is left out. Also reported and not recorded: the ablations on the validation set (Table 3, where the full Xception39 model has 71.40), CamVid, COCO-Stuff, speed and model size. The paper has three validation values for Xception39: 69.0 in Table 6, 71.40 in Table 3 and 72.0 in Table 7.'

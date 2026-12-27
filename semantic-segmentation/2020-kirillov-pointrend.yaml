@@ -1,0 +1,46 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PointRend: Image Segmentation as Rendering'
+  authors:
+  - Alexander Kirillov
+  - Yuxin Wu
+  - Kaiming He
+  - Ross Girshick
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00982
+  arxiv: '1912.08193'
+  coverage: partial
+method: PointRend
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/facebookresearch/detectron2/tree/master/projects/PointRend
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  method: DeeplabV3-OS-16 + PointRend
+  protocol_stated: Validation set. Single scale. Pretraining not stated. ResNet-103 backbone, output resolution 1024 x 2048, crop 768 x 768, 90k updates, median of 5 trials.
+  protocol_id: null
+  metric: miou
+  value: 78.4
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: SemanticFPN P2-P5 + PointRend
+  protocol_stated: Validation set. Single scale. Pretraining not stated. ResNet-101 backbone, output resolution 1024 x 2048, crop 512 x 1024, median of 5 trials.
+  protocol_id: null
+  metric: miou
+  value: 78.6
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: SemanticFPN P3-P5 + PointRend
+  protocol_stated: Validation set. Single scale. Pretraining not stated. ResNet-101 backbone, output resolution 1024 x 2048, crop 512 x 1024, median of 5 trials.
+  protocol_id: null
+  metric: miou
+  value: 78.5
+  source: Table 7
+  checked: false
+notes: Read arXiv v2. The part on semantic segmentation (Section 5) is on this task; the main part of the paper is instance segmentation on COCO and Cityscapes, which is not recorded. The rows of DeeplabV3 and SemanticFPN without PointRend are baselines and are not recorded. The appendix names ImageNet pretrained models only in the part on instance segmentation.

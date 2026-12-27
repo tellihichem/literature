@@ -1,0 +1,108 @@
+schema: literature/1
+paper:
+  type: method
+  title: Rethinking Semantic Segmentation from a Sequence-to-Sequence Perspective with Transformers
+  authors:
+  - Sixiao Zheng
+  - Jiachen Lu
+  - Hengshuang Zhao
+  - Xiatian Zhu
+  - Zekun Luo
+  - Yabiao Wang
+  - Yanwei Fu
+  - Jianfeng Feng
+  - Tao Xiang
+  - Philip H. S. Torr
+  - Li Zhang
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00681
+  arxiv: '2012.15840'
+method: SETR
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: SETR-MLA
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K. T-Large encoder, crop 512 x 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 50.28
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: SETR-PUP
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K. T-Large encoder, crop 512 x 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 50.09
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: SETR-PUP
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-21K. T-Large encoder, crop 512 x 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 48.58
+  source: Table 4
+  checked: false
+- dataset: ADE20K
+  method: SETR-MLA
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-21K. T-Large encoder, crop 512 x 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 48.64
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  method: SETR-PUP
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-21K. T-Large encoder, crop 768 x 768, 40k iterations.
+  protocol_id: null
+  metric: miou
+  value: 78.39
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: SETR-PUP
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K. T-Large encoder, crop 768 x 768, 40k iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.57
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: SETR-PUP
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-21K. T-Large encoder, crop 768 x 768, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 79.34
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: SETR-PUP
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K. T-Large encoder, crop 768 x 768, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 82.15
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: SETR-PUP
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet-21K. T-Large encoder, crop 768 x 768, 100k iterations, trained with fine data only.
+  protocol_id: null
+  metric: miou
+  value: 81.08
+  source: Table 7
+  checked: false
+- dataset: Cityscapes
+  method: SETR-PUP
+  protocol_stated: Test set. Test scale not stated. Pretrained on ImageNet-21K. T-Large encoder, crop 768 x 768, trained with fine and coarse data.
+  protocol_id: null
+  metric: miou
+  value: 81.64
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v3. On ADE20K (Table 4) the two best models are recorded with both test scales; SETR-Naïve and the DeiT models are in the same table. Also reported and not recorded: ablations with other encoders and pretraining on both datasets (Tables 2 and 3) and Pascal Context; a first place on the ADE20K test server is named without a value. For SETR-PUP-DeiT on ADE20K with a single scale, Table 3 prints 46.24 with T-Large and Table 4 prints 46.34 with T-Base.'

@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: Focal Self-attention for Local-Global Interactions in Vision Transformers
+  authors:
+  - Jianwei Yang
+  - Chunyuan Li
+  - Pengchuan Zhang
+  - Xiyang Dai
+  - Bin Xiao
+  - Lu Yuan
+  - Jianfeng Gao
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2107.00641'
+  coverage: partial
+method: Focal Transformer
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: Focal-L
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. UperNet, Focal-L backbone, input 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 54.0
+  source: Table 7
+  checked: false
+- dataset: ADE20K
+  method: Focal-L
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. UperNet, Focal-L backbone, input 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 55.4
+  source: Table 7
+  checked: false
+- dataset: ADE20K
+  method: Focal-B
+  protocol_stated: Validation set. Single scale. Pretraining not stated. UperNet, Focal-B backbone, input 512 x 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 49.0
+  source: Table 7
+  checked: false
+- dataset: ADE20K
+  method: Focal-B
+  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. UperNet, Focal-B backbone, input 512 x 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 50.5
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v1. A general backbone; only the last part of Section 4.2 and a part of Section 4.3 are about semantic segmentation. Also reported and not recorded: Focal-T and Focal-S on ADE20K (Table 7), ImageNet classification, and COCO detection and instance segmentation. Focal-L is partly initialized from the pretrained weights of Swin-Large and then finetuned on ImageNet-1K before the segmentation training; the table marks it as pretrained on ImageNet-22K.'

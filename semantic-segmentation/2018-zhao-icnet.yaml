@@ -1,0 +1,43 @@
+schema: literature/1
+paper:
+  type: method
+  title: ICNet for Real-Time Semantic Segmentation on High-Resolution Images
+  authors:
+  - Hengshuang Zhao
+  - Xiaojuan Qi
+  - Xiaoyong Shen
+  - Jianping Shi
+  - Jiaya Jia
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01219-9_25
+  arxiv: '1704.08545'
+method: ICNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/hszhao/ICNet
+weights: https://github.com/hszhao/ICNet
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. Full resolution 1024 x 2048, trained on the training and validation sets, 90K iterations.
+  protocol_id: null
+  metric: miou
+  value: 69.5
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. Full resolution 1024 x 2048, trained with fine and coarse data.
+  protocol_id: null
+  metric: miou
+  value: 70.6
+  source: Table 4
+  checked: false
+- dataset: Cityscapes
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. All three branches (sub124), based on PSPNet50 compressed to a half.
+  protocol_id: null
+  metric: miou
+  value: 67.7
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The outputs of fewer branches, the replacements of the fusion unit (Table 3) and the PSPNet50 speedup tests are not recorded. Also reported and not recorded: CamVid, COCO-Stuff, inference time and memory. The implementation details give 30K iterations for Cityscapes, while the paragraph on the test set gives 90K.'

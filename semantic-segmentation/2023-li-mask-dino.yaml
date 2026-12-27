@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Mask DINO: Towards A Unified Transformer-based Framework for Object Detection and Segmentation'
+  authors:
+  - Feng Li
+  - Hao Zhang
+  - Huaizhe xu
+  - Shilong Liu
+  - Lei Zhang
+  - Lionel M. Ni
+  - Heung-Yeung Shum
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.00297
+  arxiv: '2206.02777'
+  coverage: partial
+method: Mask DINO
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/IDEA-Research/MaskDINO
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: Mask DINO (SwinL)
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-22K. SwinL backbone, detection pretraining on Objects365, 160k iterations, with test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 60.8
+  source: Table 7
+  checked: false
+- dataset: ADE20K
+  method: Mask DINO (SwinL)
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-22K. SwinL backbone, detection pretraining on Objects365, 160k iterations, without test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 59.5
+  source: Table 7
+  checked: false
+- dataset: ADE20K
+  method: Mask DINO (SwinL)
+  protocol_stated: Validation set. Test scale not stated. Pretrained on ImageNet-22K. SwinL backbone, no detection pretraining, without test-time augmentation.
+  protocol_id: null
+  metric: miou
+  value: 56.6
+  source: Table 7
+  checked: false
+- dataset: ADE20K
+  method: Mask DINO (ResNet-50)
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. ResNet-50 backbone, 100 queries, crop size 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 47.7
+  source: Table 5
+  checked: false
+  notes: Mean of three runs; the highest run is the other value for this model.
+- dataset: ADE20K
+  method: Mask DINO (ResNet-50)
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. ResNet-50 backbone, 100 queries, crop size 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 48.7
+  source: Table 5
+  checked: false
+  notes: Highest of three runs, also printed in the column of the reported result; the mean is the other value for this model.
+- dataset: Cityscapes
+  method: Mask DINO (ResNet-50)
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. ResNet-50 backbone, 100 queries, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 79.8
+  source: Table 6
+  checked: false
+  notes: Mean of three runs; the highest run is the other value for this model.
+- dataset: Cityscapes
+  method: Mask DINO (ResNet-50)
+  protocol_stated: Validation set. Test scale not stated. Pretraining not stated. ResNet-50 backbone, 100 queries, 90k iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.0
+  source: Table 6
+  checked: false
+  notes: Highest of three runs, also printed in the column of the reported result; the mean is the other value for this model.
+notes: Read arXiv v3. The part on semantic segmentation is Tables 5, 6 and 7; the paper also covers object detection, instance segmentation and panoptic segmentation on COCO, which are not recorded here. The tables give results with and without test-time augmentation and do not say which scales are used. The pretraining data of the SwinL backbone is printed as IN-22K-14M.

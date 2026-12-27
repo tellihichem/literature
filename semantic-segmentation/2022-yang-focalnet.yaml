@@ -1,0 +1,39 @@
+schema: literature/1
+paper:
+  type: method
+  title: Focal Modulation Networks
+  authors:
+  - Jianwei Yang
+  - Chunyuan Li
+  - Xiyang Dai
+  - Lu Yuan
+  - Jianfeng Gao
+  year: 2022
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/068431-0304
+  arxiv: '2203.11926'
+  coverage: partial
+method: FocalNet
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/microsoft/FocalNet
+weights: https://github.com/microsoft/FocalNet
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: FocalNet-L
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-22K. Mask2Former.
+  protocol_id: null
+  metric: miou
+  value: 57.3
+  source: Table 9
+  checked: false
+- dataset: ADE20K
+  method: FocalNet-L
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-22K. Mask2Former.
+  protocol_id: null
+  metric: miou
+  value: 58.5
+  source: Table 9
+  checked: false
+notes: 'Read arXiv v3. The part about this task is Tables 8, 9 and 22. FocalNet-T, S and B with UperNet on ADE20K (Tables 8 and 22) are not recorded because the paper does not name the split of these tables. Also reported and not recorded: the mIoU on COCO in the panoptic table, ImageNet classification, COCO object detection, instance and panoptic segmentation.'

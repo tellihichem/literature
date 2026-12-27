@@ -1,0 +1,28 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ENet: A Deep Neural Network Architecture for Real-Time Semantic Segmentation'
+  authors:
+  - Adam Paszke
+  - Abhishek Chaurasia
+  - Sangpil Kim
+  - Eugenio Culurciello
+  year: 2016
+  venue: null
+  doi: null
+  arxiv: '1606.02147'
+method: ENet
+taxonomy:
+  task: semantic-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Cityscapes
+  protocol_stated: Test set. Test scale not stated. Pretraining not stated. Encoder trained first, then the decoder is appended and the network is trained for pixel-wise classification.
+  protocol_id: null
+  metric: miou
+  value: 58.3
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: instance-level IoU and category IoU on Cityscapes, CamVid, SUN RGB-D, inference time, model size and operations. The input resolution and the test scale on Cityscapes are not stated.'

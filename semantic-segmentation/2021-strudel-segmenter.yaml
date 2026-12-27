@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Segmenter: Transformer for Semantic Segmentation'
+  authors:
+  - Robin Strudel
+  - Ricardo Garcia
+  - Ivan Laptev
+  - Cordelia Schmid
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.00717
+  arxiv: '2105.05633'
+method: Segmenter
+taxonomy:
+  task: semantic-segmentation
+code: https://github.com/rstrudel/segmenter
+weights: null
+tysirai_model: null
+results:
+- dataset: ADE20K
+  method: Seg-L-Mask/16
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-21K. ViT-L/16 backbone, mask transformer decoder, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 51.82
+  source: Table 6
+  checked: false
+- dataset: ADE20K
+  method: Seg-L-Mask/16
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K. ViT-L/16 backbone, mask transformer decoder, crop 640 x 640, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 53.63
+  source: Table 6
+  checked: false
+- dataset: ADE20K
+  method: Seg-L/16
+  protocol_stated: Validation set. Single scale. Pretrained on ImageNet-21K. ViT-L/16 backbone, linear decoder, crop 512 x 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 50.71
+  source: Table 6
+  checked: false
+- dataset: ADE20K
+  method: Seg-L/16
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K. ViT-L/16 backbone, linear decoder, crop 512 x 512, 160k iterations.
+  protocol_id: null
+  metric: miou
+  value: 52.25
+  source: Table 6
+  checked: false
+- dataset: Cityscapes
+  method: Seg-L-Mask/16
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K. ViT-L/16 backbone, mask transformer decoder with one layer, crop 768 x 768, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 81.3
+  source: Table 8
+  checked: false
+- dataset: Cityscapes
+  method: Seg-L/16
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-21K. ViT-L/16 backbone, linear decoder, crop 768 x 768, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.7
+  source: Table 8
+  checked: false
+- dataset: Cityscapes
+  method: Seg-B†-Mask/16
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. DeiT-B/16 backbone, mask transformer decoder, crop 768 x 768, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.6
+  source: Table 8
+  checked: false
+- dataset: Cityscapes
+  method: Seg-B†/16
+  protocol_stated: Validation set. Multi-scale test. Pretrained on ImageNet-1K. DeiT-B/16 backbone, linear decoder, crop 768 x 768, 80k iterations.
+  protocol_id: null
+  metric: miou
+  value: 80.5
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the two DeiT-B models of the ADE20K comparison (Table 6), smaller backbones and other patch sizes on ADE20K (Tables 3 and 4), mIoU by object size, and Pascal Context. The ViT backbones are pretrained on ImageNet-21K and then fine-tuned on ImageNet-1K. For Seg-L-Mask/16 with a single scale on ADE20K, Table 4 prints 51.30 and Table 6 prints 51.82; the value of Table 6 is recorded.'
