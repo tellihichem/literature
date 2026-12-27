@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: Symbiotic Graph Neural Networks for 3D Skeleton-based Human Action Recognition and Motion Prediction
+  authors:
+  - Maosen Li
+  - Siheng Chen
+  - Xu Chen
+  - Ya Zhang
+  - Yanfeng Wang
+  - Qi Tian
+  year: 2022
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2021.3053765
+  arxiv: '1910.02212'
+  coverage: partial
+method: Sym-GNN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/limaosen0/Sym-GNN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: Sym-GNN
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Trained jointly with motion prediction.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Sym-GNN
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Trained jointly with motion prediction.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Sym-GNN (No bone)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Trained jointly with motion prediction.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Sym-GNN (No bone)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Trained jointly with motion prediction.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.8
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. The paper treats action recognition and motion prediction in one model; only the action recognition part is recorded. Also reported and not recorded: the variants of Table 1 with a part of the graphs or without the prediction head, the ablations of Tables 9, 11, 13 and 15, Kinetics, Human 3.6M and CMU Mocap, and all motion prediction errors.'

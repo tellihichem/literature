@@ -1,0 +1,51 @@
+schema: literature/1
+paper:
+  type: method
+  title: Semantics-Guided Neural Networks for Efficient Skeleton-Based Human Action Recognition
+  authors:
+  - Pengfei Zhang
+  - Cuiling Lan
+  - Wenjun Zeng
+  - Junliang Xing
+  - Jianru Xue
+  - Nanning Zheng
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00119
+  arxiv: '1904.01189'
+method: SGN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/microsoft/SGN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint and joint motion. Kinect 3D skeletons. Position and velocity fused inside one network, 20 frames, mean score of 5 sampled sequences.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.0
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint and joint motion. Kinect 3D skeletons. Position and velocity fused inside one network, 20 frames, mean score of 5 sampled sequences.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.5
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint and joint motion. Kinect 3D skeletons. Position and velocity fused inside one network, 20 frames, mean score of 5 sampled sequences.'
+  protocol_id: null
+  metric: accuracy
+  value: 79.2
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint and joint motion. Kinect 3D skeletons. Position and velocity fused inside one network, 20 frames, mean score of 5 sampled sequences.'
+  protocol_id: null
+  metric: accuracy
+  value: 81.5
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the baseline without semantics, the ablations on the 60-class dataset, and results on SYSU. The model takes the joint type and the frame index as additional input.'

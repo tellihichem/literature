@@ -1,0 +1,148 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton-based Action Recognition via Spatial and Temporal Transformer Networks
+  authors:
+  - Chiara Plizzari
+  - Marco Cannici
+  - Matteo Matteucci
+  year: 2021
+  venue: Computer Vision and Image Understanding
+  doi: 10.1016/j.cviu.2021.103219
+  arxiv: '2008.07404'
+method: ST-TR
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/Chiaraplizz/ST-TR
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: ST-TR
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.7
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-TR
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.6
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-TR
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 81.9
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-TR
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. Scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.1
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-TR-agcn
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.2
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-TR-agcn
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.8
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-TR-agcn
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 82.7
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-TR-agcn
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. Scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.0
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-TR
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Joint and bone channels concatenated at the input, scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.9
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-TR
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Joint and bone channels concatenated at the input, scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.1
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-TR
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Joint and bone channels concatenated at the input, scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.3
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-TR
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. Joint and bone channels concatenated at the input, scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.7
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-TR-agcn
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Joint and bone channels concatenated at the input, scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.3
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ST-TR-agcn
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Joint and bone channels concatenated at the input, scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.3
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-TR-agcn
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Joint and bone channels concatenated at the input, scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.1
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ST-TR-agcn
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. Joint and bone channels concatenated at the input, scores of the spatial (S-TR) and the temporal (T-TR) transformer stream summed, 300 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.1
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v4. Also reported and not recorded: the single networks S-TR, T-TR and T-TR-agcn (Table 2 on NTU-60, own rows of Table 4 on NTU-120), the ablations of Tables 1 and 2, and Kinetics with OpenPose skeletons. In this paper a stream is the spatial or the temporal network; joint and bone data enter each network together.'

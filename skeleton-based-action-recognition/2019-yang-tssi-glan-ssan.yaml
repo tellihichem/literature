@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: Action Recognition with Spatio-Temporal Visual Attention on Skeleton Image Sequences
+  authors:
+  - Zhengyuan Yang
+  - Yuncheng Li
+  - Jianchao Yang
+  - Jiebo Luo
+  year: 2019
+  venue: IEEE Transactions on Circuits and Systems for Video Technology
+  doi: 10.1109/tcsvt.2018.2864148
+  arxiv: '1801.10304'
+method: TSSI + GLAN + SSAN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Joint coordinates as tree structure skeleton images of 224 x 224, 5 sub-images with 50% overlap.'
+  protocol_id: null
+  metric: accuracy
+  value: 82.4
+  source: Table II
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Joint coordinates as tree structure skeleton images of 224 x 224, 5 sub-images with 50% overlap.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.1
+  source: Table II
+  checked: false
+notes: 'Read arXiv v2. The table on NTU RGB+D also lists the base model and the steps without one of the parts (TSSI, base attention, GLAN, SSAN); only the full model is recorded. Also reported and not recorded: SBU Kinect Interaction, and UCF101 and Kinetics with estimated poses.'

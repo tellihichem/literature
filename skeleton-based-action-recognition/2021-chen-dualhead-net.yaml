@@ -1,0 +1,152 @@
+schema: literature/1
+paper:
+  type: method
+  title: Learning Multi-Granular Spatio-Temporal Graph Network for Skeleton-based Action Recognition
+  authors:
+  - Tailin Chen
+  - Desen Zhou
+  - Jian Wang
+  - Shidong Wang
+  - Yu Guan
+  - Xuming He
+  - Errui Ding
+  year: 2021
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3474085.3475574
+  arxiv: '2108.04536'
+method: DualHead-Net
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/tailin1009/DualHead-Network
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: Js DualHead-Net
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Js DualHead-Net
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Bs DualHead-Net
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Bs DualHead-Net
+  protocol_stated: 'Cross-view. Streams: bone. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2s DualHead-Net
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2s DualHead-Net
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 4s DualHead-Net
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 4s DualHead-Net
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Js DualHead-Net
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.6
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Js DualHead-Net
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.9
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Bs DualHead-Net
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.7
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Bs DualHead-Net
+  protocol_stated: 'Cross-setup. Streams: bone. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.9
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 2s DualHead-Net
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.9
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 2s DualHead-Net
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.1
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 4s DualHead-Net
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.2
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 4s DualHead-Net
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.3
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: Kinetics-Skeleton and the ablations with the joint stream. For the smallest fine head the text gives 87.4, while Table 5 prints 89.7.'

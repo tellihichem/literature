@@ -1,0 +1,48 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton-Based Action Recognition with Spatial-Structural Graph Convolution
+  authors:
+  - Jingyao Wang
+  - Emmanuel Bergeret
+  - Issam Falih
+  year: 2024
+  venue: International Joint Conference on Neural Networks (IJCNN)
+  doi: 10.1109/ijcnn60899.2024.10651306
+  arxiv: '2407.21525'
+method: SpSt-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/jingyaojade/SpSt-GCN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint, velocity and bone. Kinect 3D skeletons. Fusion of the scores of the three inputs, velocity with intervals of one and two frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.6
+  source: Table III
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint, velocity and bone. Kinect 3D skeletons. Fusion of the scores of the three inputs, velocity with intervals of one and two frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.8
+  source: Table III
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint, velocity and bone. Kinect 3D skeletons. Fusion of the scores of the three inputs, velocity with intervals of one and two frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.8
+  source: Table IV
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint, velocity and bone. Kinect 3D skeletons. Fusion of the scores of the three inputs, velocity with intervals of one and two frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.8
+  source: Table IV
+  checked: false
+notes: 'Read arXiv v1. Tables I and II print the results of the three fused inputs on NTU RGB+D with two decimals, 91.62 and 95.79. The second column of Table IV is headed X view, but the dataset section says that NTU RGB+D 120 is evaluated with cross-subject and cross-setup. Also reported and not recorded: the single inputs and pairs of inputs in Tables I and II, and the version without the structural branch, Sp-GCN, in Table V.'

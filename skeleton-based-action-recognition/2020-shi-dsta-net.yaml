@@ -1,0 +1,49 @@
+schema: literature/1
+paper:
+  type: method
+  title: Decoupled Spatial-Temporal Attention Network for Skeleton-Based Action Recognition
+  authors:
+  - Lei Shi
+  - Yifan Zhang
+  - Jian Cheng
+  - Hanqing Lu
+  year: 2020
+  venue: Asian Conference on Computer Vision (ACCV)
+  doi: 10.1007/978-3-030-69541-5_3
+  arxiv: '2007.03263'
+method: DSTA-Net
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: spatial-temporal, spatial, slow-temporal and fast-temporal. Kinect 3D skeletons. 128 frames, average of the scores of 4 models.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.5
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: spatial-temporal, spatial, slow-temporal and fast-temporal. Kinect 3D skeletons. 128 frames, average of the scores of 4 models.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.4
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: spatial-temporal, spatial, slow-temporal and fast-temporal. Kinect 3D skeletons. 128 frames, average of the scores of 4 models.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.6
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: spatial-temporal, spatial, slow-temporal and fast-temporal. Kinect 3D skeletons. 128 frames, average of the scores of 4 models.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.0
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the hand gesture datasets SHREC and DHG, on which the ablations and the single streams are measured. The paper says that the code will be released and prints no link.'

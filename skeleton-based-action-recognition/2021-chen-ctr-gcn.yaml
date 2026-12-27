@@ -1,0 +1,87 @@
+schema: literature/1
+paper:
+  type: method
+  title: Channel-wise Topology Refinement Graph Convolution for Skeleton-Based Action Recognition
+  authors:
+  - Yuxin Chen
+  - Ziqi Zhang
+  - Chunfeng Yuan
+  - Bing Li
+  - Ying Deng
+  - Weiming Hu
+  year: 2021
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv48922.2021.01311
+  arxiv: '2107.12213'
+method: CTR-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/Uason-Chen/CTR-GCN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: CTR-GCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.4
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: CTR-GCN
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.8
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN (Bone Only)
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.7
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN (Bone Only)
+  protocol_stated: 'Cross-setup. Streams: bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.5
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN (Joint+Bone)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.7
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN (Joint+Bone)
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.1
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.9
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.6
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: Northwestern-UCLA and the ablations on the cross-subject protocol of the 120-class dataset.'

@@ -1,0 +1,83 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Simba: Mamba augmented U-ShiftGCN for Skeletal Action Recognition in Videos'
+  authors:
+  - Soumyabrata Chaudhuri
+  - Saumik Bhattacharya
+  year: 2024
+  venue: null
+  doi: null
+  arxiv: '2404.07645'
+method: Simba
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: Simba 2-ensemble (joint + bone)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.54
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Simba 2-ensemble (joint + bone)
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.21
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Simba (joint)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.03
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Simba (joint)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.38
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Simba (bone)
+  protocol_stated: 'Cross-subject. Streams: bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.48
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Simba (bone)
+  protocol_stated: 'Cross-view. Streams: bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.41
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Simba (joint)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 79.75
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: Simba (joint)
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.28
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: Northwestern-UCLA with its ablations. Section 4.3 describes the fusion of four streams, but the tables for NTU RGB+D 60 give only joint, bone and both together, and the table for NTU RGB+D 120 gives only joint. Table 6 in the supplement repeats the joint values of Table 2.'

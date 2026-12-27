@@ -1,0 +1,117 @@
+schema: literature/1
+paper:
+  type: method
+  title: Constructing Stronger and Faster Baselines for Skeleton-based Action Recognition
+  authors:
+  - Yi-Fan Song
+  - Zhang Zhang
+  - Caifeng Shan
+  - Liang Wang
+  year: 2023
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2022.3157033
+  arxiv: '2106.15125'
+method: EfficientGCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/yfsong0709/EfficientGCNv1
+weights: https://github.com/yfsong0709/EfficientGCNv1
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: EfficientGCN-B0
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.2
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: EfficientGCN-B0
+  protocol_stated: 'Cross-view. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.9
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: EfficientGCN-B0
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.6
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: EfficientGCN-B0
+  protocol_stated: 'Cross-setup. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.0
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: EfficientGCN-B2
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.4
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: EfficientGCN-B2
+  protocol_stated: 'Cross-view. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.7
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: EfficientGCN-B2
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.0
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: EfficientGCN-B2
+  protocol_stated: 'Cross-setup. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.8
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: EfficientGCN-B4
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.1
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: EfficientGCN-B4
+  protocol_stated: 'Cross-view. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.1
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: EfficientGCN-B4
+  protocol_stated: 'Cross-subject. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.7
+  source: Table 6
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: EfficientGCN-B4
+  protocol_stated: 'Cross-setup. Streams: joint, bone and motion. Kinect 3D skeletons. Fused inside one network, the motion is the motion velocity. 300 frames. Best accuracy reported.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.9
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: ablations of the layers, the attention, the inputs and the fusion stage as means over more than ten runs on cross-subject of the 60-class dataset, and person re-identification on BIWI, IAS and KGBD. The comparison tables hold the best accuracy of each model, not a mean. In Table 6 the cross-setup value is below the cross-subject value for B0 and B2, and above it for B4.'

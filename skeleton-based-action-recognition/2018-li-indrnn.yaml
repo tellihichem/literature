@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Independently Recurrent Neural Network (IndRNN): Building A Longer and Deeper RNN'
+  authors:
+  - Shuai Li
+  - Wanqing Li
+  - Chris Cook
+  - Ce Zhu
+  - Yanbo Gao
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00572
+  arxiv: '1803.04831'
+  coverage: partial
+method: IndRNN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/Sunnydreamrain/IndRNN_Theano_Lasagne
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: IndRNN (4 layers)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 20 frames, joint coordinates of two persons.'
+  protocol_id: null
+  metric: accuracy
+  value: 78.58
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: IndRNN (4 layers)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 20 frames, joint coordinates of two persons.'
+  protocol_id: null
+  metric: accuracy
+  value: 83.75
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: IndRNN (6 layers)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 20 frames, joint coordinates of two persons.'
+  protocol_id: null
+  metric: accuracy
+  value: 81.8
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: IndRNN (6 layers)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 20 frames, joint coordinates of two persons.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.97
+  source: Table 4
+  checked: false
+notes: Read arXiv v3. Only Section 5.4 is about action recognition; the paper proposes a general recurrent network. The other experiments (adding problem, sequential MNIST and language modelling on Penn Treebank) are not recorded. The authors keep 5% of the training data for validation.

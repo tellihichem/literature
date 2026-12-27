@@ -1,0 +1,71 @@
+schema: literature/1
+paper:
+  type: method
+  title: View Adaptive Neural Networks for High Performance Skeleton-based Human Action Recognition
+  authors:
+  - Pengfei Zhang
+  - Cuiling Lan
+  - Junliang Xing
+  - Wenjun Zeng
+  - Jianru Xue
+  - Nanning Zheng
+  year: 2019
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2019.2896631
+  arxiv: '1804.07453'
+method: VA-fusion
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/microsoft/View-Adaptive-Neural-Networks-for-Skeleton-based-Human-Action-Recognition
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: VA-RNN(aug.)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Three LSTM layers in the main network, rotation augmentation.'
+  protocol_id: null
+  metric: accuracy
+  value: 79.8
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: VA-RNN(aug.)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Three LSTM layers in the main network, rotation augmentation.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.9
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: VA-CNN(aug.)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. ResNet-50 pretrained on ImageNet, skeleton maps of 224 x 224, rotation augmentation.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.7
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: VA-CNN(aug.)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. ResNet-50 pretrained on ImageNet, skeleton maps of 224 x 224, rotation augmentation.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.3
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: VA-fusion(aug.)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Scores of 2 models fused, VA-RNN with weight 1 and VA-CNN with weight 4, rotation augmentation.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.4
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: VA-fusion(aug.)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Scores of 2 models fused, VA-RNN with weight 1 and VA-CNN with weight 4, rotation augmentation.'
+  protocol_id: null
+  metric: accuracy
+  value: 95.0
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the models without augmentation, other backbones and the ablations on NTU RGB+D, and results on SYSU, UWA3D, N-UCLA and SBU. Table 12 prints 88.7 for VA-RNN(aug.) under cross-view, while Tables 2 to 5 print 88.9.'

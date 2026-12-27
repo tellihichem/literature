@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SkeletonMAE: Graph-based Masked Autoencoder for Skeleton Sequence Pre-training'
+  authors:
+  - Hong Yan
+  - Yang Liu
+  - Yushen Wei
+  - Zhen Li
+  - Guanbin Li
+  - Liang Lin
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.00516
+  arxiv: '2307.08476'
+method: SkeletonMAE
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/HongYan1123/SkeletonMAE
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: SSL
+  protocol_stated: 'Cross-subject. Streams: joint. Estimated 2D poses. HRNet, 17 joints, self-supervised pretraining on the training set of the same dataset, fine-tuned with all labels.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.8
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: SSL
+  protocol_stated: 'Cross-view. Streams: joint. Estimated 2D poses. HRNet, 17 joints, self-supervised pretraining on the training set of the same dataset, fine-tuned with all labels.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.5
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: SSL
+  protocol_stated: 'Cross-subject. Streams: joint. Estimated 2D poses. HRNet, 17 joints, self-supervised pretraining on the training set of the same dataset, fine-tuned with all labels.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.8
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: SSL
+  protocol_stated: 'Cross-setup. Streams: joint. Estimated 2D poses. HRNet, 17 joints, self-supervised pretraining on the training set of the same dataset, fine-tuned with all labels.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.7
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. SkeletonMAE is the pretrained encoder and SSL the complete recognition model that is fine-tuned end to end. Not recorded: FineGym and Diving48 (Tables 1 and 2), the ablations on FineGym (Tables 4 and 5) and the transfer from FineGym to NTU 60 and NTU 120, which is only plotted in Figure 5. The arXiv file does not hold the supplementary material that the paper refers to.'

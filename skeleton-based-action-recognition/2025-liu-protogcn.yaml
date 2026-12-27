@@ -1,0 +1,119 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Revealing Key Details to See Differences: A Novel Prototypical Perspective for Skeleton-based Action Recognition'
+  authors:
+  - Hongda Liu
+  - Yunfan Liu
+  - Min Ren
+  - Hao Wang
+  - Yunlong Wang
+  - Zhenan Sun
+  year: 2025
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52734.2025.02723
+  arxiv: '2411.18941'
+method: ProtoGCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/firework8/ProtoGCN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: ProtoGCN (6-ensemble)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Ensemble of 6 streams, the strategy of InfoGCN.
+  protocol_id: null
+  metric: accuracy
+  value: 93.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ProtoGCN (6-ensemble)
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons. Ensemble of 6 streams, the strategy of InfoGCN.
+  protocol_id: null
+  metric: accuracy
+  value: 97.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ProtoGCN (6-ensemble)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Ensemble of 6 streams, the strategy of InfoGCN.
+  protocol_id: null
+  metric: accuracy
+  value: 90.9
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ProtoGCN (6-ensemble)
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. Ensemble of 6 streams, the strategy of InfoGCN.
+  protocol_id: null
+  metric: accuracy
+  value: 92.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ProtoGCN (4-ensemble)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Ensemble of 4.
+  protocol_id: null
+  metric: accuracy
+  value: 93.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ProtoGCN (4-ensemble)
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons. Ensemble of 4.
+  protocol_id: null
+  metric: accuracy
+  value: 97.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ProtoGCN (4-ensemble)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Ensemble of 4.
+  protocol_id: null
+  metric: accuracy
+  value: 90.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ProtoGCN (4-ensemble)
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. Ensemble of 4.
+  protocol_id: null
+  metric: accuracy
+  value: 91.9
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ProtoGCN (2-ensemble)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Ensemble of 2.
+  protocol_id: null
+  metric: accuracy
+  value: 93.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: ProtoGCN (2-ensemble)
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons. Ensemble of 2.
+  protocol_id: null
+  metric: accuracy
+  value: 97.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ProtoGCN (2-ensemble)
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Ensemble of 2.
+  protocol_id: null
+  metric: accuracy
+  value: 89.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: ProtoGCN (2-ensemble)
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. Ensemble of 2.
+  protocol_id: null
+  metric: accuracy
+  value: 91.2
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. The main table has three own rows, with 2, 4 and 6 fused streams; the paper cites the six-stream strategy of InfoGCN and does not name the streams. Also reported and not recorded: Kinetics-Skeleton, FineGYM, and ablations with the bone stream.'

@@ -1,0 +1,152 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TSkel-Mamba: Temporal Dynamic Modeling via State Space Model for Human Skeleton-based Action Recognition'
+  authors:
+  - Yanan Liu
+  - Jun Liu
+  - Hao Zhang
+  - Dan Xu
+  - Hossein Rahmani
+  - Mohammed Bennamoun
+  - Qiuhong Ke
+  year: 2026
+  venue: British Machine Vision Conference (BMVC)
+  doi: 10.5244/c.40.113
+  arxiv: '2512.11503'
+method: TSkel-Mamba
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: TSkel-Mamba (w/ CPKD)
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames. Trained with CPKD, a distillation from a teacher with covariance pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.2
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TSkel-Mamba (w/ CPKD)
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames. Trained with CPKD, a distillation from a teacher with covariance pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.4
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSkel-Mamba (w/ CPKD)
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames. Trained with CPKD, a distillation from a teacher with covariance pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.6
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSkel-Mamba (w/ CPKD)
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames. Trained with CPKD, a distillation from a teacher with covariance pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.7
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TSkel-Mamba
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.1
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TSkel-Mamba
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.2
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSkel-Mamba
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.4
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSkel-Mamba
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.6
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TSkel-Mamba (w/ CPKD)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 64 frames. Trained with CPKD, a distillation from a teacher with covariance pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.0
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TSkel-Mamba (w/ CPKD)
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. 64 frames. Trained with CPKD, a distillation from a teacher with covariance pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.1
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSkel-Mamba (w/ CPKD)
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 64 frames. Trained with CPKD, a distillation from a teacher with covariance pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.0
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSkel-Mamba (w/ CPKD)
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. 64 frames. Trained with CPKD, a distillation from a teacher with covariance pooling.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.0
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TSkel-Mamba
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.9
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TSkel-Mamba
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.8
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSkel-Mamba
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.7
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TSkel-Mamba
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.9
+  source: Table I
+  checked: false
+notes: 'Read arXiv v1. The main table has six own variants (two trainings, each with one, two and four streams); the two joint-only variants are left out because of the limit of four. Also reported and not recorded: NW-UCLA, UAV-Human, and the TDM block inside CTR-GCN, Block-GCN and Hyperformer with the joint stream in an ablation table. The paper prints no code link.'

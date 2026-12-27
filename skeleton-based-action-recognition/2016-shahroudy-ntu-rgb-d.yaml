@@ -1,0 +1,181 @@
+schema: literature/1
+paper:
+  type: dataset
+  title: 'NTU RGB+D: A Large Scale Dataset for 3D Human Activity Analysis'
+  authors:
+  - Amir Shahroudy
+  - Jun Liu
+  - Tian-Tsong Ng
+  - Gang Wang
+  year: 2016
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2016.115
+  arxiv: '1604.02808'
+method: null
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: Lie Group
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 50.08
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Lie Group
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 52.76
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Skeletal Quads
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 38.62
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Skeletal Quads
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 41.36
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: FTP Dynamic Skeletons
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 60.23
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: FTP Dynamic Skeletons
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons.
+  protocol_id: null
+  metric: accuracy
+  value: 65.22
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: HBRNN-L
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Implemented by the authors with dropout.
+  protocol_id: null
+  metric: accuracy
+  value: 59.07
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: HBRNN-L
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons. Implemented by the authors with dropout.
+  protocol_id: null
+  metric: accuracy
+  value: 63.97
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 1 Layer RNN
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 56.02
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 1 Layer RNN
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 60.24
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2 Layer RNN
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 56.29
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2 Layer RNN
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 64.09
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 1 Layer LSTM
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 59.14
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 1 Layer LSTM
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 66.81
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2 Layer LSTM
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 60.69
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2 Layer LSTM
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 67.29
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 1 Layer P-LSTM
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 62.05
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 1 Layer P-LSTM
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 69.4
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2 Layer P-LSTM
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 62.93
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2 Layer P-LSTM
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 3D joint coordinates, one frame from each of 8 segments.'
+  protocol_id: null
+  metric: accuracy
+  value: 70.27
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. The paper introduces the dataset and P-LSTM, and the authors ran all the methods of the table themselves. Not recorded: HOG2, Super Normal Vector and HON4D, which read depth maps. About five percent of the training data is held out to choose the recurrent models.'

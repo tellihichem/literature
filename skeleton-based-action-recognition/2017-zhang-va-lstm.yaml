@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: View Adaptive Recurrent Neural Networks for High Performance Human Action Recognition from Skeleton Data
+  authors:
+  - Pengfei Zhang
+  - Cuiling Lan
+  - Junliang Xing
+  - Wenjun Zeng
+  - Jianru Xue
+  - Nanning Zheng
+  year: 2017
+  venue: IEEE International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2017.233
+  arxiv: '1703.08274'
+method: VA-LSTM
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 79.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.6
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: SBU, SYSU, and in Table 4 the baselines with fixed pre-processing and the variants with only the rotation or only the translation of the viewpoint. The number of input frames on the NTU dataset is not stated.'

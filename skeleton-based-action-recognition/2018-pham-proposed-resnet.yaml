@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: Exploiting deep residual networks for human action recognition from skeletal data
+  authors:
+  - Huy-Hieu Pham
+  - Louahdi Khoudour
+  - Alain Crouzil
+  - Pablo Zegers
+  - Sergio A. Velastin
+  year: 2018
+  venue: Computer Vision and Image Understanding
+  doi: 10.1016/j.cviu.2018.03.003
+  arxiv: '1803.07781'
+method: Proposed-ResNet
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: Proposed-ResNet-56
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Joint coordinates encoded as RGB images of 32 x 32 pixels, trained from scratch.'
+  protocol_id: null
+  metric: accuracy
+  value: 78.2
+  source: Table 8
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Proposed-ResNet-56
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Joint coordinates encoded as RGB images of 32 x 32 pixels, trained from scratch.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.6
+  source: Table 9
+  checked: false
+notes: 'Read arXiv v1. Recorded is the 56-layer network, the only own row in the comparisons with other methods. Also reported and not recorded: the networks with 20, 32, 44 and 110 layers and the original ResNets in Table 7, MSR Action 3D and KARD. The paper prints only the GitHub page of the first author for code and models, not a repository.'

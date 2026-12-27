@@ -1,0 +1,103 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SkateFormer: Skeletal-Temporal Transformer for Human Action Recognition'
+  authors:
+  - Jeonghyeok Do
+  - Munchurl Kim
+  year: 2024
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-72940-9_23
+  arxiv: '2403.09508'
+method: SkateFormer
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. 64 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.4
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: NW-UCLA, the interaction subsets NTU-Inter and NTU-Inter 120, the bone, joint motion and bone motion models alone (Tables 9 and 10), the mean over the two protocols of each dataset (Table 3) and the ablations. The paper prints a project page and no link to code.'

@@ -1,0 +1,155 @@
+schema: literature/1
+paper:
+  type: method
+  title: Graph Contrastive Learning for Skeleton-based Action Recognition
+  authors:
+  - Xiaohu Huang
+  - Hao Zhou
+  - Jian Wang
+  - Haocheng Feng
+  - Junyu Han
+  - Errui Ding
+  - Jingdong Wang
+  - Xinggang Wang
+  - Wenyu Liu
+  - Bin Feng
+  year: 2023
+  venue: International Conference on Learning Representations (ICLR)
+  doi: null
+  arxiv: '2301.10900'
+method: SkeletonGCL
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/OliverHxh/SkeletonGCL
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: CTR-GCN w/ SkeletonGCL
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, CTR-GCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: CTR-GCN w/ SkeletonGCL
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, CTR-GCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN w/ SkeletonGCL
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, CTR-GCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN w/ SkeletonGCL
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, CTR-GCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: InfoGCN w/ SkeletonGCL
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, InfoGCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: InfoGCN w/ SkeletonGCL
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, InfoGCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: InfoGCN w/ SkeletonGCL
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, InfoGCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.8
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: InfoGCN w/ SkeletonGCL
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, InfoGCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: CTR-GCN w/ SkeletonGCL
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Graph contrastive loss in supervised training, CTR-GCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: CTR-GCN w/ SkeletonGCL
+  protocol_stated: 'Cross-view. Streams: joint and bone. Kinect 3D skeletons. Graph contrastive loss in supervised training, CTR-GCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN w/ SkeletonGCL
+  protocol_stated: 'Cross-subject. Streams: joint and bone. Kinect 3D skeletons. Graph contrastive loss in supervised training, CTR-GCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: CTR-GCN w/ SkeletonGCL
+  protocol_stated: 'Cross-setup. Streams: joint and bone. Kinect 3D skeletons. Graph contrastive loss in supervised training, CTR-GCN with SkeletonGCL.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2S-AGCN w/ SkeletonGCL
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, 2S-AGCN with SkeletonGCL, training recipe of CTR-GCN.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: 2S-AGCN w/ SkeletonGCL
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, 2S-AGCN with SkeletonGCL, training recipe of CTR-GCN.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 2S-AGCN w/ SkeletonGCL
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, 2S-AGCN with SkeletonGCL, training recipe of CTR-GCN.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.7
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: 2S-AGCN w/ SkeletonGCL
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Graph contrastive loss in supervised training, 2S-AGCN with SkeletonGCL, training recipe of CTR-GCN.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.2
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. The method is a training loss that is added to three existing networks, which gives twelve own results for each protocol in Table 1 (joint, bone, two streams, four streams); the four with the best cross-subject accuracy on NTU 60 are recorded. Left out are all joint and bone results and the two-stream results of InfoGCN and 2S-AGCN. Also not recorded: the networks retrained without the loss, NW-UCLA (Table 2) and the ablation tables.'

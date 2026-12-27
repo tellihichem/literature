@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: Actional-Structural Graph Convolutional Networks for Skeleton-based Action Recognition
+  authors:
+  - Maosen Li
+  - Siheng Chen
+  - Xu Chen
+  - Ya Zhang
+  - Yanfeng Wang
+  - Qi Tian
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00371
+  arxiv: '1904.12659'
+method: AS-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/limaosen0/AS-GCN
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. 300 padded frames, trained together with a future pose prediction head.'
+  protocol_id: null
+  metric: accuracy
+  value: 86.8
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. 300 padded frames, trained together with a future pose prediction head.'
+  protocol_id: null
+  metric: accuracy
+  value: 94.2
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: Kinetics with OpenPose skeletons, the ablations on NTU RGB+D cross-subject (Tables 1 to 3), and the future pose prediction.'

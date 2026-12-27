@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton-based Action Recognition via Temporal-Channel Aggregation
+  authors:
+  - Shengqin Wang
+  - Yongji Zhang
+  - Minghao Zhao
+  - Hong Qi
+  - Kai Wang
+  - Fenglin Wei
+  - Yu Jiang
+  year: 2022
+  venue: null
+  doi: null
+  arxiv: '2205.15936'
+method: TCA-GCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: TCA-GCN
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Three streams that the paper does not name, fixed fusion weights.
+  protocol_id: null
+  metric: accuracy
+  value: 92.6
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TCA-GCN
+  protocol_stated: Cross-view. Streams not stated. Kinect 3D skeletons. Three streams that the paper does not name, fixed fusion weights.
+  protocol_id: null
+  metric: accuracy
+  value: 96.9
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TCA-GCN
+  protocol_stated: Cross-subject. Streams not stated. Kinect 3D skeletons. Three streams that the paper does not name, fixed fusion weights.
+  protocol_id: null
+  metric: accuracy
+  value: 89.2
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TCA-GCN
+  protocol_stated: Cross-setup. Streams not stated. Kinect 3D skeletons. Three streams that the paper does not name, fixed fusion weights.
+  protocol_id: null
+  metric: accuracy
+  value: 90.7
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TCA-GCN(4sD)
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Fusion weights adjusted for each dataset.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.8
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: TCA-GCN(4sD)
+  protocol_stated: 'Cross-view. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Fusion weights adjusted for each dataset.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.0
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TCA-GCN(4sD)
+  protocol_stated: 'Cross-subject. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Fusion weights adjusted for each dataset.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.4
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: TCA-GCN(4sD)
+  protocol_stated: 'Cross-setup. Streams: joint, bone, joint motion and bone motion. Kinect 3D skeletons. Fusion weights adjusted for each dataset.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.8
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: NW-UCLA, and single streams on the 120-class dataset in the appendix. Table 6 of the appendix gives three streams for the plain TCA-GCN row on both NTU datasets and does not name them; the 4sD row fuses all four. The dataset paragraph says that camera 1 gives the training set of the cross-view protocol and the other two cameras the test set.'

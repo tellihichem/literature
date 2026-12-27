@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: Skeleton-Based Human Action Recognition with Global Context-Aware Attention LSTM Networks
+  authors:
+  - Jun Liu
+  - Gang Wang
+  - Ling-Yu Duan
+  - Kamila Abdiyeva
+  - Alex C. Kot
+  year: 2018
+  venue: IEEE Transactions on Image Processing
+  doi: 10.1109/tip.2017.2785279
+  arxiv: '1707.05740'
+method: GCA-LSTM
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: GCA-LSTM (stepwise training)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Two attention iterations, stepwise training.'
+  protocol_id: null
+  metric: accuracy
+  value: 76.1
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: GCA-LSTM (stepwise training)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Two attention iterations, stepwise training.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.0
+  source: Table I
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Two-stream GCA-LSTM with stepwise training
+  protocol_stated: 'Cross-subject. Streams: fine-grained attention and coarse-grained attention. Kinect 3D skeletons. Joint coordinates as input, scores of the two attention streams averaged, stepwise training.'
+  protocol_id: null
+  metric: accuracy
+  value: 77.1
+  source: Table II
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: Two-stream GCA-LSTM with stepwise training
+  protocol_stated: 'Cross-view. Streams: fine-grained attention and coarse-grained attention. Kinect 3D skeletons. Joint coordinates as input, scores of the two attention streams averaged, stepwise training.'
+  protocol_id: null
+  metric: accuracy
+  value: 85.1
+  source: Table II
+  checked: false
+notes: 'Read arXiv v5. Not recorded: the rows with direct training, the single attention streams, the ST-LSTM + Global baselines and the ablations on NTU RGB+D (Tables I, II, VII, VIII and XI). Results on SYSU-3D, UT-Kinect, SBU-Kinect Interaction and Berkeley MHAD are also reported.'

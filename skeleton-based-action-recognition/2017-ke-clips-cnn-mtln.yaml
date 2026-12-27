@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: A New Representation of Skeleton Sequences for 3D Action Recognition
+  authors:
+  - Qiuhong Ke
+  - Mohammed Bennamoun
+  - Senjian An
+  - Ferdous Sohel
+  - Farid Boussaid
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.486
+  arxiv: '1703.03492'
+method: Clips + CNN + MTLN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Relative positions to four reference joints in cylindrical coordinates, three clips inside one network. VGG19 features pretrained on ImageNet, all frames of the sequence.'
+  protocol_id: null
+  metric: accuracy
+  value: 79.57
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Relative positions to four reference joints in cylindrical coordinates, three clips inside one network. VGG19 features pretrained on ImageNet, all frames of the sequence.'
+  protocol_id: null
+  metric: accuracy
+  value: 84.83
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. The paper gives its method no short name; the tables call the full version Clips + CNN + MTLN. Also reported and not recorded: the baselines of the authors in Table 1 (Coordinates + FTP, Frames + CNN, and the clips with concatenation or pooling), and the SBU Kinect Interaction and CMU datasets.'

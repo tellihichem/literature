@@ -1,0 +1,33 @@
+schema: literature/1
+paper:
+  type: method
+  title: Interpretable 3D Human Action Analysis with Temporal Convolutional Networks
+  authors:
+  - Tae Soo Kim
+  - Austin Reiter
+  year: 2017
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+  doi: 10.1109/cvprw.2017.207
+  arxiv: '1704.04516'
+method: Res-TCN
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/TaeSoo-Kim/TCNActionRecognition/
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Raw joint coordinates of two persons in one vector for each frame, no view normalization.'
+  protocol_id: null
+  metric: accuracy
+  value: 74.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Raw joint coordinates of two persons in one vector for each frame, no view normalization.'
+  protocol_id: null
+  metric: accuracy
+  value: 83.1
+  source: Table 1
+  checked: false
+notes: Read arXiv v1. The only result table is the comparison on NTU RGB+D. The rest of the experiments shows what the filters of the network respond to, without other accuracy values.

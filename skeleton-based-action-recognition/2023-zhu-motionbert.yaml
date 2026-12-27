@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MotionBERT: A Unified Perspective on Learning Human Motion Representations'
+  authors:
+  - Wentao Zhu
+  - Xiaoxuan Ma
+  - Zhaoyang Liu
+  - Libin Liu
+  - Wayne Wu
+  - Yizhou Wang
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.01385
+  arxiv: '2210.06551'
+  coverage: partial
+method: MotionBERT
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Estimated 2D poses. HRNet poses, 243 frames, 1-clip sampling, pretrained by 2D-to-3D lifting on Human3.6M, AMASS, PoseTrack and InstaVariety, fine-tuned with all labels.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.0
+  source: Table 2 (left)
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Estimated 2D poses. HRNet poses, 243 frames, 1-clip sampling, pretrained by 2D-to-3D lifting on Human3.6M, AMASS, PoseTrack and InstaVariety, fine-tuned with all labels.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.2
+  source: Table 2 (left)
+  checked: false
+notes: 'Read arXiv v5. Only Section 4.4 and Appendix A.2.3 are about action recognition; the rest is a general model of human motion for 3D pose estimation and mesh recovery. Not recorded: the same network trained from scratch without the pretraining (Table 2, given for comparison), the frozen backbone (Table 4), the steps of the pretraining (Table 5) and one-shot recognition on NTU RGB+D 120. The paper links a project page for code and models, not a repository.'

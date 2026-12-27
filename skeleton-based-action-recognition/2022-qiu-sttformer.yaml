@@ -1,0 +1,49 @@
+schema: literature/1
+paper:
+  type: method
+  title: Spatio-Temporal Tuples Transformer for Skeleton-Based Action Recognition
+  authors:
+  - Helei Qiu
+  - Biao Hou
+  - Bo Ren
+  - Xiaohua Zhang
+  year: 2022
+  venue: null
+  doi: null
+  arxiv: '2201.02849'
+method: STTFormer
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/heleiqiu/STTFormer
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint, bone and joint motion. Kinect 3D skeletons. 120 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 92.3
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint, bone and joint motion. Kinect 3D skeletons. 120 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.5
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint, bone and joint motion. Kinect 3D skeletons. 120 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 88.3
+  source: Table 4
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint, bone and joint motion. Kinect 3D skeletons. 120 frames.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.2
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the single streams on NTU RGB+D (Table 3) and the ablations. The paper says that the code will be made available at the printed link.'

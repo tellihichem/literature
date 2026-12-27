@@ -1,0 +1,119 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Frequency Guidance Matters: Skeletal Action Recognition by Frequency-Aware Mixed Transformer'
+  authors:
+  - Wenhan Wu
+  - Ce Zheng
+  - Zihao Yang
+  - Chen Chen
+  - Srijan Das
+  - Aidong Lu
+  year: 2024
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3664647.3681009
+  arxiv: '2407.12322'
+method: FreqMixFormer
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/wenhanwu95/FreqMixFormer
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: FreqMixFormer (joint only)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: FreqMixFormer (joint only)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 96.0
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: FreqMixFormer (joint only)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 87.9
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: FreqMixFormer (joint only)
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons.'
+  protocol_id: null
+  metric: accuracy
+  value: 89.1
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: FreqMixFormer (4-stream)
+  protocol_stated: 'Cross-subject. Streams: k=1 and k=2 modes, each without and with motion. Kinect 3D skeletons. Ensemble of 4 streams, k is the k-th mode representation of the skeleton.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: FreqMixFormer (4-stream)
+  protocol_stated: 'Cross-view. Streams: k=1 and k=2 modes, each without and with motion. Kinect 3D skeletons. Ensemble of 4 streams, k is the k-th mode representation of the skeleton.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.3
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: FreqMixFormer (4-stream)
+  protocol_stated: 'Cross-subject. Streams: k=1 and k=2 modes, each without and with motion. Kinect 3D skeletons. Ensemble of 4 streams, k is the k-th mode representation of the skeleton.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.2
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: FreqMixFormer (4-stream)
+  protocol_stated: 'Cross-setup. Streams: k=1 and k=2 modes, each without and with motion. Kinect 3D skeletons. Ensemble of 4 streams, k is the k-th mode representation of the skeleton.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: FreqMixFormer (6-stream)
+  protocol_stated: 'Cross-subject. Streams: k=1, k=2 and k=8 modes, each without and with motion. Kinect 3D skeletons. Ensemble of 6 streams, k is the k-th mode representation of the skeleton.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.6
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: FreqMixFormer (6-stream)
+  protocol_stated: 'Cross-view. Streams: k=1, k=2 and k=8 modes, each without and with motion. Kinect 3D skeletons. Ensemble of 6 streams, k is the k-th mode representation of the skeleton.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.4
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: FreqMixFormer (6-stream)
+  protocol_stated: 'Cross-subject. Streams: k=1, k=2 and k=8 modes, each without and with motion. Kinect 3D skeletons. Ensemble of 6 streams, k is the k-th mode representation of the skeleton.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.5
+  source: Table 1
+  checked: false
+- dataset: NTU-RGB-D-120
+  method: FreqMixFormer (6-stream)
+  protocol_stated: 'Cross-setup. Streams: k=1, k=2 and k=8 modes, each without and with motion. Kinect 3D skeletons. Ensemble of 6 streams, k is the k-th mode representation of the skeleton.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.9
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the ablation tables on the joint stream, and results on NW-UCLA and UAV-Human. Table 8 prints the 6-stream accuracy beside the parameter count that Table 3 gives for the joint stream (2.04M).'

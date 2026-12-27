@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: Memory Attention Networks for Skeleton-based Action Recognition
+  authors:
+  - Chunyu Xie
+  - Ce Li
+  - Baochang Zhang
+  - Chen Chen
+  - Jungong Han
+  - Changqing Zou
+  - Jianzhuang Liu
+  year: 2018
+  venue: International Joint Conference on Artificial Intelligence (IJCAI)
+  doi: 10.24963/ijcai.2018/227
+  arxiv: '1804.08254'
+method: MANs
+taxonomy:
+  task: skeleton-based-action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  method: MANs-9
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Input matrices of 50 x 50.'
+  protocol_id: null
+  metric: accuracy
+  value: 83.01
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MANs-9
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Input matrices of 50 x 50.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.66
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MANs-33
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Input matrices of 50 x 50.'
+  protocol_id: null
+  metric: accuracy
+  value: 82.4
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MANs-33
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Input matrices of 50 x 50.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.94
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MANs-61
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Input matrices of 50 x 50.'
+  protocol_id: null
+  metric: accuracy
+  value: 82.42
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MANs-61
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Input matrices of 50 x 50.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.97
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MANs (DenseNet-161)
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Input matrices of 224 x 224.'
+  protocol_id: null
+  metric: accuracy
+  value: 82.67
+  source: Table 5
+  checked: false
+- dataset: NTU-RGB-D-60
+  method: MANs (DenseNet-161)
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Input matrices of 224 x 224.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.22
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. MANs (ResNet-18) is a fifth variant in the same table and is left out: it has the lowest cross-subject accuracy (79.74) and a cross-view accuracy of 91.55. Also reported and not recorded: the ablations in Table 4 and results on HDM05, SYSU-3D and UT-Kinect. The paper announces its code on the page of an organization and prints no repository.'

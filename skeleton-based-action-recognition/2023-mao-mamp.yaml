@@ -1,0 +1,51 @@
+schema: literature/1
+paper:
+  type: method
+  title: Masked Motion Predictors are Strong 3D Action Representation Learners
+  authors:
+  - Yunyao Mao
+  - Jiajun Deng
+  - Wengang Zhou
+  - Yao Fang
+  - Wanli Ouyang
+  - Houqiang Li
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.00934
+  arxiv: '2308.07092'
+method: MAMP
+taxonomy:
+  task: skeleton-based-action-recognition
+code: https://github.com/maoyunyao/MAMP
+weights: null
+tysirai_model: null
+results:
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Self-supervised pretraining, fine-tuned with all labels. Vanilla transformer, 120 frames, no multi-stream ensemble.'
+  protocol_id: null
+  metric: accuracy
+  value: 93.1
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-60
+  protocol_stated: 'Cross-view. Streams: joint. Kinect 3D skeletons. Self-supervised pretraining, fine-tuned with all labels. Vanilla transformer, 120 frames, no multi-stream ensemble.'
+  protocol_id: null
+  metric: accuracy
+  value: 97.5
+  source: Table 2
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-subject. Streams: joint. Kinect 3D skeletons. Self-supervised pretraining, fine-tuned with all labels. Vanilla transformer, 120 frames, no multi-stream ensemble.'
+  protocol_id: null
+  metric: accuracy
+  value: 90.0
+  source: Table 3
+  checked: false
+- dataset: NTU-RGB-D-120
+  protocol_stated: 'Cross-setup. Streams: joint. Kinect 3D skeletons. Self-supervised pretraining, fine-tuned with all labels. Vanilla transformer, 120 frames, no multi-stream ensemble.'
+  protocol_id: null
+  metric: accuracy
+  value: 91.3
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. Only the results after fine-tuning of the whole network are recorded; Table 4 repeats the same four values. Also reported and not recorded: linear evaluation, fine-tuning with 1% and 10% of the labels, transfer to PKU-MMD II, the transformer trained from scratch, and the SkeletonMAE that the authors implemented again.'
