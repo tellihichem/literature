@@ -19,7 +19,7 @@ tysirai_model: null
 results:
 - dataset: COCO-Detection
   method: YOLOv7-E6E
-  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Input size 1280, trained from scratch.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Input size 1280, trained from scratch.
   protocol_id: null
   metric: ap
   value: 56.8
@@ -27,7 +27,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: YOLOv7-D6
-  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Input size 1280, trained from scratch.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Input size 1280, trained from scratch.
   protocol_id: null
   metric: ap
   value: 56.6
@@ -35,7 +35,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: YOLOv7-E6
-  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Input size 1280, trained from scratch.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Input size 1280, trained from scratch.
   protocol_id: null
   metric: ap
   value: 56.0
@@ -43,7 +43,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: YOLOv7-W6
-  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. Input size 1280, trained from scratch.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Input size 1280, trained from scratch.
   protocol_id: null
   metric: ap
   value: 54.9
@@ -51,7 +51,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: YOLOv7-E6E
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. min-val, input size 1280, trained from scratch.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. min-val, input size 1280, trained from scratch.
   protocol_id: null
   metric: ap
   value: 56.8
@@ -59,7 +59,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: YOLOv7-D6
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. min-val, input size 1280, trained from scratch.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. min-val, input size 1280, trained from scratch.
   protocol_id: null
   metric: ap
   value: 56.3
@@ -67,7 +67,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: YOLOv7-E6
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. min-val, input size 1280, trained from scratch.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. min-val, input size 1280, trained from scratch.
   protocol_id: null
   metric: ap
   value: 55.9
@@ -75,7 +75,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: YOLOv7-W6
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. min-val, input size 1280, trained from scratch.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. min-val, input size 1280, trained from scratch.
   protocol_id: null
   metric: ap
   value: 54.6

@@ -10,7 +10,7 @@ One dataset and one metric are recorded:
 `protocol_stated` starts with three sentences:
 
 1. The split: `COCO val2017.` or `COCO test-dev.` Papers also write val, minival or val-5k for the same 5,000 images; the word of the paper is in the free words. The validation set of 2014 with about 40,000 images is another set, and its values are not recorded.
-2. The test scale: `Single scale.`, `Multi-scale test.` (also written as test-time augmentation or TTA) or `Test scale not stated.` `Single scale.` is also used when the paper describes its test with one image size and names no other.
+2. The test scale: `Single scale.`, `Multi-scale test.` (also written as test-time augmentation or TTA) or `Test scale not stated.` `Single scale.` is also used when the paper gives one test image size for the model, in its text or in a column of the result table, and names no other. A size that is given only for the training does not count.
 3. The extra detection data: `Extra data: Objects365.`, `Extra data: <name>.` or `No extra data stated.` The pretraining of the backbone for classification is not extra data and stands in the free words.
 
 After these sentences come words of the paper on the backbone and its pretraining, the training schedule, the input size and the number of queries.

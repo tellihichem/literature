@@ -23,7 +23,7 @@ tysirai_model: null
 results:
 - dataset: COCO-Detection
   method: YOLO26x
-  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 40 epochs.'
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 40 epochs.'
   protocol_id: null
   metric: ap
   value: 57.5
@@ -31,7 +31,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: YOLO26l
-  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 60 epochs.'
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 60 epochs.'
   protocol_id: null
   metric: ap
   value: 55.0
@@ -39,7 +39,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: YOLO26m
-  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 80 epochs.'
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 80 epochs.'
   protocol_id: null
   metric: ap
   value: 53.1
@@ -47,7 +47,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: YOLO26s
-  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 70 epochs.'
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. One-to-many branch with NMS, input 640 x 640, pretrained on Objects365-v1 for 150 epochs, fine-tuned on COCO for 70 epochs.'
   protocol_id: null
   metric: ap
   value: 48.6

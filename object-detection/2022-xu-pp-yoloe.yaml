@@ -27,7 +27,7 @@ tysirai_model: null
 results:
 - dataset: COCO-Detection
   method: PP-YOLOE+-x
-  protocol_stated: 'COCO test-dev. Test scale not stated. Extra data: Objects365. CSPRepResNet backbone, input 640 x 640, model pretrained on Objects365, COCO 2017 test-dev.'
+  protocol_stated: 'COCO test-dev. Single scale. Extra data: Objects365. CSPRepResNet backbone, input 640 x 640, model pretrained on Objects365, COCO 2017 test-dev.'
   protocol_id: null
   metric: ap
   value: 54.7
@@ -35,7 +35,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: PP-YOLOE+-l
-  protocol_stated: 'COCO test-dev. Test scale not stated. Extra data: Objects365. CSPRepResNet backbone, input 640 x 640, model pretrained on Objects365, COCO 2017 test-dev.'
+  protocol_stated: 'COCO test-dev. Single scale. Extra data: Objects365. CSPRepResNet backbone, input 640 x 640, model pretrained on Objects365, COCO 2017 test-dev.'
   protocol_id: null
   metric: ap
   value: 52.9
@@ -43,7 +43,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: PP-YOLOE-x
-  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. CSPRepResNet backbone, input 640 x 640, 300 epochs, COCO 2017 test-dev.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. CSPRepResNet backbone, input 640 x 640, 300 epochs, COCO 2017 test-dev.
   protocol_id: null
   metric: ap
   value: 52.2
@@ -51,7 +51,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: PP-YOLOE-l
-  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. CSPRepResNet backbone, input 640 x 640, 300 epochs, COCO 2017 test-dev.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. CSPRepResNet backbone, input 640 x 640, 300 epochs, COCO 2017 test-dev.
   protocol_id: null
   metric: ap
   value: 51.4

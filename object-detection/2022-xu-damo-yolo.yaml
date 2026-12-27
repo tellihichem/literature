@@ -22,7 +22,7 @@ tysirai_model: null
 results:
 - dataset: COCO-Detection
   method: DAMO-YOLO-L
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, with distillation, paper says MSCOCO validation set.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, with distillation, paper says MSCOCO validation set.
   protocol_id: null
   metric: ap
   value: 51.9
@@ -30,7 +30,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: DAMO-YOLO-L
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, without distillation, paper says MSCOCO validation set.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, without distillation, paper says MSCOCO validation set.
   protocol_id: null
   metric: ap
   value: 50.8
@@ -38,7 +38,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: DAMO-YOLO-M
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, with distillation, paper says MSCOCO validation set.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, with distillation, paper says MSCOCO validation set.
   protocol_id: null
   metric: ap
   value: 50.4
@@ -47,7 +47,7 @@ results:
   notes: The abstract prints 50.2 for DAMO-YOLO-M.
 - dataset: COCO-Detection
   method: DAMO-YOLO-M
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, without distillation, paper says MSCOCO validation set.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. MAE-CSP backbone, input 640 x 640, 300 epochs, without distillation, paper says MSCOCO validation set.
   protocol_id: null
   metric: ap
   value: 49.2

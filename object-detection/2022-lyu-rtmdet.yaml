@@ -24,7 +24,7 @@ tysirai_model: null
 results:
 - dataset: COCO-Detection
   method: RTMDet-x
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
   protocol_id: null
   metric: ap
   value: 52.8
@@ -32,7 +32,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: RTMDet-l
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
   protocol_id: null
   metric: ap
   value: 51.5
@@ -40,7 +40,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: RTMDet-m
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
   protocol_id: null
   metric: ap
   value: 49.4
@@ -48,7 +48,7 @@ results:
   checked: false
 - dataset: COCO-Detection
   method: RTMDet-s
-  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Input 640 x 640, 300 epochs, backbone pretrained on ImageNet, no distillation, paper states no extra detection data.
   protocol_id: null
   metric: ap
   value: 44.6
