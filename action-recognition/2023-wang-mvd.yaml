@@ -1,0 +1,90 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Masked Video Distillation: Rethinking Masked Feature Modeling for Self-supervised Video Representation Learning'
+  authors:
+  - Rui Wang
+  - Dongdong Chen
+  - Zuxuan Wu
+  - Yinpeng Chen
+  - Xiyang Dai
+  - Mengchen Liu
+  - Lu Yuan
+  - Yu-Gang Jiang
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.00611
+  arxiv: '2212.04500'
+  coverage: partial
+method: MVD
+taxonomy:
+  task: action-recognition
+code: https://github.com/ruiwang2021/mvd
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: MVD-H (Teacher-H)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-H, 16 frames, 3 spatial crops, 5 temporal clips, self-supervised pretraining by masked video distillation for 800 epochs, ViT-H teachers, image teacher pretrained on ImageNet-1K.
+  protocol_id: null
+  metric: accuracy
+  value: 87.2
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: MVD-L (Teacher-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-L, 16 frames, 3 spatial crops, 5 temporal clips, self-supervised pretraining by masked video distillation for 800 epochs, ViT-L teachers, image teacher pretrained on ImageNet-1K.
+  protocol_id: null
+  metric: accuracy
+  value: 86.4
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: MVD-L (Teacher-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-L, 16 frames, 3 spatial crops, 5 temporal clips, self-supervised pretraining by masked video distillation for 400 epochs, ViT-L teachers, image teacher pretrained on ImageNet-1K.
+  protocol_id: null
+  metric: accuracy
+  value: 86.0
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: MVD-B (Teacher-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-B, 16 frames, 3 spatial crops, 5 temporal clips, self-supervised pretraining by masked video distillation for 400 epochs, ViT-L teachers, image teacher pretrained on ImageNet-1K.
+  protocol_id: null
+  metric: accuracy
+  value: 83.4
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: MVD-H (Teacher-H)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-H, 16 frames, 3 spatial crops, 2 temporal clips, self-supervised pretraining by masked video distillation for 800 epochs, ViT-H teachers, image teacher pretrained on ImageNet-1K.
+  protocol_id: null
+  metric: accuracy
+  value: 77.3
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: MVD-L (Teacher-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-L, 16 frames, 3 spatial crops, 2 temporal clips, self-supervised pretraining by masked video distillation for 800 epochs, ViT-L teachers, image teacher pretrained on ImageNet-1K.
+  protocol_id: null
+  metric: accuracy
+  value: 76.7
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: MVD-L (Teacher-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-L, 16 frames, 3 spatial crops, 2 temporal clips, self-supervised pretraining by masked video distillation for 400 epochs, ViT-L teachers, image teacher pretrained on ImageNet-1K.
+  protocol_id: null
+  metric: accuracy
+  value: 76.1
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: MVD-B (Teacher-L)
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-B, 16 frames, 3 spatial crops, 2 temporal clips, self-supervised pretraining by masked video distillation for 400 epochs, ViT-L teachers, image teacher pretrained on ImageNet-1K.
+  protocol_id: null
+  metric: accuracy
+  value: 73.7
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. The parts on Kinetics-400 and Something-Something V2 were read for this file. Also reported and not recorded: ViT-S students and a ViT-B student with ViT-B teachers on both datasets, the top-5 accuracy, and results on UCF101, HMDB51, AVA v2.2 and ImageNet-1K. The tables list ImageNet-1K as extra data, which is only used to train the image teachers; the student starts from scratch on Kinetics-400.'

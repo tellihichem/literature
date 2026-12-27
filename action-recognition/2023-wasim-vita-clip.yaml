@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Vita-CLIP: Video and text adaptive CLIP via Multimodal Prompting'
+  authors:
+  - Syed Talal Wasim
+  - Muzammal Naseer
+  - Salman Khan
+  - Fahad Shahbaz Khan
+  - Mubarak Shah
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.02206
+  arxiv: '2304.03307'
+method: Vita-CLIP
+taxonomy:
+  task: action-recognition
+code: https://github.com/TalalWasim/Vita-CLIP
+weights: https://github.com/TalalWasim/Vita-CLIP
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: Vita-CLIP B/16
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. B/16, 16 frames, 4 x 3 views, CLIP-400M, frozen backbone, trained prompts.
+  protocol_id: null
+  metric: accuracy
+  value: 82.9
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: Vita-CLIP B/16
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. B/16, 8 frames, 4 x 3 views, CLIP-400M, frozen backbone, trained prompts.
+  protocol_id: null
+  metric: accuracy
+  value: 81.8
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: Vita-CLIP B/16
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. B/16, 8 frames, 1 x 1 views, CLIP-400M, frozen backbone, trained prompts.
+  protocol_id: null
+  metric: accuracy
+  value: 80.5
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: Vita-CLIP B/16
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. B/16, 8 frames, a single view, CLIP-400M, frozen backbone, trained prompts.
+  protocol_id: null
+  metric: accuracy
+  value: 48.7
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the zero-shot results on HMDB51, UCF101 and Kinetics-600, the ablations and top-5 accuracy. The ablation prints 80.51 for the complete model with 8 frames, and Table 1 prints 80.5. Table 2 does not state frames, views and pretraining; they come from the setup, which names a single view of 8 frames for the supervised setting, and from the description of the method.'

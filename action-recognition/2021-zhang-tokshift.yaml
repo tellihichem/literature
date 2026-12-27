@@ -1,0 +1,52 @@
+schema: literature/1
+paper:
+  type: method
+  title: Token Shift Transformer for Video Classification
+  authors:
+  - Hao Zhang
+  - Yanbin Hao
+  - Chong-Wah Ngo
+  year: 2021
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3474085.3475272
+  arxiv: '2108.02432'
+method: TokShift
+taxonomy:
+  task: action-recognition
+code: https://github.com/VideoNetworks/TokShift-Transformer
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: TokShift-Large (HR)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT Large-16, 12 frames, 3 crops, 10 clips (30 views), 384 x 384.
+  protocol_id: null
+  metric: accuracy
+  value: 80.4
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: TokShift-Large (HR)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT Large-16, 8 frames with step 32, 3 crops, 10 clips (30 views), 384 x 384.
+  protocol_id: null
+  metric: accuracy
+  value: 79.83
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: TokShift
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT Base-16, 16 frames with step 32, 3 crops, 10 clips (30 views), 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 78.18
+  source: Table 7
+  checked: false
+- dataset: Kinetics-400
+  method: TokShift (HR)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-21K. ViT Base-16, 8 frames with step 32, 3 crops, 10 clips (30 views), 384 x 384.
+  protocol_id: null
+  metric: accuracy
+  value: 78.14
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v1. Table 7 has two more variants on Kinetics-400 with lower values (Base-16 with 8 frames at 224 and at 256). Also reported and not recorded: the hybrid backbone of Table 6, which is not in the comparison table, and EGTEA Gaze+ and UCF101.'

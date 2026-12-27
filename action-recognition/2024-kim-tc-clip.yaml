@@ -1,0 +1,28 @@
+schema: literature/1
+paper:
+  type: method
+  title: Leveraging Temporal Contextualization for Video Action Recognition
+  authors:
+  - Minji Kim
+  - Dongyoon Han
+  - Taekyung Kim
+  - Bohyung Han
+  year: 2024
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-72664-4_5
+  arxiv: '2404.09490'
+method: TC-CLIP
+taxonomy:
+  task: action-recognition
+code: https://github.com/naver-ai/tc-clip
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-B/16, 16 frames, 3 crops, 4 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 85.2
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the zero-shot, few-shot and base-to-novel results on Kinetics-400, Kinetics-600, HMDB-51, UCF-101 and Something-Something V2, and top-5 accuracy. Table 6 also prints 84.9 in the fully supervised setting for a lighter version with temporal contextualization in three layers; its views are not given next to it.'

@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: Non-local Neural Networks
+  authors:
+  - Xiaolong Wang
+  - Ross Girshick
+  - Abhinav Gupta
+  - Kaiming He
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00813
+  arxiv: '1711.07971'
+  coverage: partial
+method: Non-local Neural Networks
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/video-nonlocal-net
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: NL I3D (ResNet-50)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-50, 128-frame clips, spatially fully-convolutional test on a shorter side of 256, 10 clips, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 76.5
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: NL I3D (ResNet-101)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet-101, 128-frame clips, spatially fully-convolutional test on a shorter side of 256, 10 clips, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 77.7
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v3. Only the video classification on Kinetics is recorded. Also reported and not recorded: the ablations of Table 2 with 32-frame clips, the mean of top-1 and top-5 on the test set, Charades, and detection, segmentation and keypoints on COCO.'

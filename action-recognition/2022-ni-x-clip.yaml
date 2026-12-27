@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: Expanding Language-Image Pretrained Models for General Video Recognition
+  authors:
+  - Bolin Ni
+  - Houwen Peng
+  - Minghao Chen
+  - Songyang Zhang
+  - Gaofeng Meng
+  - Jianlong Fu
+  - Shiming Xiang
+  - Haibin Ling
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-19772-7_1
+  arxiv: '2208.02816'
+method: X-CLIP
+taxonomy:
+  task: action-recognition
+code: https://github.com/microsoft/VideoX/tree/master/X-CLIP
+weights: https://github.com/microsoft/VideoX/tree/master/X-CLIP
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: X-CLIP-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 16 frames, 3 crops, 4 clips, 336 x 336, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 87.7
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: X-CLIP-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 8 frames, 3 crops, 4 clips, 224 x 224, the paper writes CLIP-400M.
+  protocol_id: null
+  metric: accuracy
+  value: 87.1
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: X-Florence
+  protocol_stated: Validation set. RGB only. Pretrained on FLD-900M. 32 frames, 3 crops, 4 clips.
+  protocol_id: null
+  metric: accuracy
+  value: 86.5
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: X-Florence
+  protocol_stated: Validation set. RGB only. Pretrained on FLD-900M. 8 frames, 3 crops, 4 clips, 384 x 384.
+  protocol_id: null
+  metric: accuracy
+  value: 86.2
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. The B/32 and B/16 models (80.4 to 84.7), one of them from ImageNet-21K weights, are left out because of the limit of four variants. Also reported and not recorded: Kinetics-600, zero-shot and few-shot accuracy on HMDB51, UCF101 and Kinetics-600, and ablation rows on Kinetics-400. The text gives 8 or 16 frames for the supervised experiments, while Table 1 has an X-Florence row with 32 frames.'

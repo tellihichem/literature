@@ -1,0 +1,102 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'InternVideo2: Scaling Foundation Models for Multimodal Video Understanding'
+  authors:
+  - Yi Wang
+  - Kunchang Li
+  - Xinhao Li
+  - Jiashuo Yu
+  - Yinan He
+  - Chenting Wang
+  - Guo Chen
+  - Baoqi Pei
+  - Ziang Yan
+  - Rongkun Zheng
+  - Jilan Xu
+  - Zun Wang
+  - Yansong Shi
+  - Tianxiang Jiang
+  - Songze Li
+  - Hongjie Zhang
+  - Yifei Huang
+  - Yu Qiao
+  - Yali Wang
+  - Limin Wang
+  year: 2024
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-73013-9_23
+  arxiv: '2403.15377'
+  coverage: partial
+method: InternVideo2
+taxonomy:
+  task: action-recognition
+code: https://github.com/OpenGVLab/InternVideo/tree/main/InternVideo2
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: InternVideo2s1-6B
+  protocol_stated: Split not stated. RGB only. Pretrained on K-Mash. ViT-6B, 16 frames, 224 x 224, K-Mash2M, self-supervised pretraining with InternVL-6B and VideoMAEv2-g as teachers, end-to-end finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 92.1
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: InternVideo2s1-6B
+  protocol_stated: Split not stated. RGB only. Pretrained on K-Mash. ViT-6B, 8 frames, 224 x 224, K-Mash2M, self-supervised pretraining with InternVL-6B and VideoMAEv2-g as teachers, end-to-end finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 91.9
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: InternVideo2s1-1B
+  protocol_stated: Split not stated. RGB only. Pretrained on K-Mash. ViT-1B, 16 frames, 224 x 224, K-Mash1.1M, self-supervised pretraining with InternVL-6B and VideoMAEv2-g as teachers, end-to-end finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 91.6
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: InternVideo2s1-1B
+  protocol_stated: Split not stated. RGB only. Pretrained on K-Mash. ViT-1B, 8 frames, 224 x 224, K-Mash1.1M, self-supervised pretraining with InternVL-6B and VideoMAEv2-g as teachers, end-to-end finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 91.3
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: InternVideo2s1-6B
+  protocol_stated: Split not stated. RGB only. Pretrained on K-Mash. ViT-6B, 8 frames, 224 x 224, K-Mash2M, self-supervised pretraining with InternVL-6B and VideoMAEv2-g as teachers, end-to-end finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 77.5
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: InternVideo2s1-6B
+  protocol_stated: Split not stated. RGB only. Pretrained on K-Mash. ViT-6B, 16 frames, 224 x 224, K-Mash2M, self-supervised pretraining with InternVL-6B and VideoMAEv2-g as teachers, end-to-end finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 77.4
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: InternVideo2s1-1B
+  protocol_stated: Split not stated. RGB only. Pretrained on K-Mash. ViT-1B, 16 frames, 224 x 224, K-Mash1.1M, self-supervised pretraining with InternVL-6B and VideoMAEv2-g as teachers, end-to-end finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 77.1
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: InternVideo2s1-1B
+  protocol_stated: Split not stated. RGB only. Pretrained on K-Mash. ViT-1B, 8 frames, 224 x 224, K-Mash1.1M, self-supervised pretraining with InternVL-6B and VideoMAEv2-g as teachers, end-to-end finetuning.
+  protocol_id: null
+  metric: accuracy
+  value: 77.1
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v4. The part on action recognition is Section 5.1.1; the rest is on localization, segmentation, retrieval, question answering, audio tasks and video dialogue. Spatial crops and temporal clips of the test are not given. Also reported and not recorded: attentive probing, linear probing and zero-shot results on Kinetics-400 and SSv2, Kinetics-600, Kinetics-700, Moments in Time, ActivityNet and HACS, and the ablation in Table 16 with a ViT-L.'

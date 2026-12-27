@@ -1,0 +1,24 @@
+schema: literature/1
+paper:
+  type: method
+  title: Temporal Segment Networks for Action Recognition in Videos
+  authors:
+  - Limin Wang
+  - Yuanjun Xiong
+  - Zhe Wang
+  - Yu Qiao
+  - Dahua Lin
+  - Xiaoou Tang
+  - Luc Van Gool
+  year: 2019
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2018.2868668
+  arxiv: '1705.02953'
+method: TSN
+taxonomy:
+  task: action-recognition
+code: https://github.com/yjxiong/temporal-segment-networks/
+weights: https://github.com/yjxiong/temporal-segment-networks/
+tysirai_model: null
+results: []
+notes: Read arXiv v1. This journal version of the temporal segment network reports accuracy on UCF101 and HMDB51 and mean average precision on THUMOS14, ActivityNet v1.2 and ActivityNet v1.3. It has no value on Kinetics-400 or Something-Something V2, so nothing is recorded.

@@ -119,6 +119,10 @@
     "query": "(cat:cs.CV OR cat:cs.CL OR cat:cs.AI) AND (abs:\"Charades-STA\" OR abs:\"video temporal grounding\") AND (abs:\"language model\" OR abs:multimodal OR abs:\"vision-language\")",
     "words": ["charades-sta", "temporal grounding"]
   },
+  "action-recognition": {
+    "query": "cat:cs.CV AND (ti:\"action recognition\" OR ti:\"video recognition\" OR ti:\"video classification\" OR abs:\"action recognition\") AND (abs:\"Kinetics-400\" OR abs:Kinetics OR abs:\"Something-Something\")",
+    "words": ["action recognition", "video recognition", "video classification", "video understanding"]
+  },
   "scene-text-visual-question-answering": {
     "query": "(cat:cs.CV OR cat:cs.CL OR cat:cs.AI) AND (abs:TextVQA OR abs:\"ST-VQA\" OR abs:DocVQA)",
     "words": ["textvqa", "st-vqa", "docvqa"]

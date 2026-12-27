@@ -1,0 +1,72 @@
+schema: literature/1
+paper:
+  type: method
+  title: A Renaissance of Explicit Motion Information Mining from Transformers for Action Recognition
+  authors:
+  - Peiqin Zhuang
+  - Lei Bai
+  - Yichao Wu
+  - Ding Liang
+  - Luping Zhou
+  - Yali Wang
+  - Wanli Ouyang
+  year: 2026
+  venue: Pattern Recognition
+  doi: 10.1016/j.patcog.2025.112645
+  arxiv: '2510.18705'
+method: EMIM
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: EMIM-B (32 frames)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. Uniformer backbone, 32 frames, 4 x 3 views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 83.4
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: EMIM-B (16 frames)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. Uniformer backbone, 16 frames, 4 x 3 views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 82.7
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: EMIM-S (16 frames)
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. Uniformer backbone, 16 frames, 4 x 1 views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 81.3
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: EMIM-B (32 frames)
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. Uniformer backbone, 32 frames, 1 x 3 views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 73.2
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: EMIM-B (16 frames)
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. Uniformer backbone, 16 frames, 1 x 3 views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 72.5
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: EMIM-S (16 frames)
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. Uniformer backbone, 16 frames, 1 x 3 views, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 71.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the values on Something-Something V1 in the same table, the top-5 accuracy, results on Diving-48 V2, ablations on Something-Something V1, and an image classification test on ImageNet-1K. The table of Kinetics-400 prints one crop for EMIM-S, and the text on testing names three crops in general.'

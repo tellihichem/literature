@@ -1,0 +1,71 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TEA: Temporal Excitation and Aggregation for Action Recognition'
+  authors:
+  - Yan Li
+  - Bin Ji
+  - Xintian Shi
+  - Jianguo Zhang
+  - Bin Kang
+  - Limin Wang
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00099
+  arxiv: '2004.01398'
+method: TEA
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: TEA
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, 16 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 76.1
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TEA
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, 8 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 75.0
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TEA
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, 16 frames, 1 crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 74.0
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TEA
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, 8 frames, 1 crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 72.5
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: TEA
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, 16 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 65.1
+  source: Table 8
+  checked: false
+- dataset: Something-Something-V2
+  method: TEA
+  protocol_stated: Test set. RGB only. Pretrained on ImageNet. ResNet50, 16 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 63.2
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: Something-Something V1 (validation and test), HMDB51 and UCF101, the ablations and top-5 accuracy. The tables name ResNet50 as the backbone, and the supplement says that the network starts from a Res2Net50 model trained on ImageNet. The paper announces the code and prints no link to it.'

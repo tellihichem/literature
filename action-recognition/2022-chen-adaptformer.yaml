@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'AdaptFormer: Adapting Vision Transformers for Scalable Visual Recognition'
+  authors:
+  - Shoufa Chen
+  - Chongjian Ge
+  - Zhan Tong
+  - Jiangliu Wang
+  - Yibing Song
+  - Jue Wang
+  - Ping Luo
+  year: 2022
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: 10.52202/068431-1212
+  arxiv: '2205.13535'
+  coverage: partial
+method: AdaptFormer
+taxonomy:
+  task: action-recognition
+code: https://github.com/ShoufaChen/AdaptFormer
+weights: null
+tysirai_model: null
+results:
+- dataset: Something-Something-V2
+  method: AdaptFormer-64
+  protocol_stated: Split not stated. RGB only. Pretrained on Kinetics-400. ViT-B/16, middle dimension 64, supervised pretraining, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 60.18
+  source: Table 6
+  checked: false
+- dataset: Something-Something-V2
+  method: AdaptFormer-64
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-B/16, middle dimension 64, self-supervised pretraining (VideoMAE), frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 59.02
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: AdaptFormer-4
+  protocol_stated: Validation set. RGB only. Pretrained on Kinetics-400. ViT-B/16, middle dimension 4, self-supervised pretraining (VideoMAE), frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 54.7
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: AdaptFormer-Swin
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-21K and Kinetics-600. Video Swin-B, frozen backbone, trained adapters.
+  protocol_id: null
+  metric: accuracy
+  value: 54.09
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v3. Only the results on Something-Something V2 of this adapter method for images and videos are recorded; AdaptFormer-1 (50.03) and a model pretrained on ImageNet-21K (46.06, Table 4) are left out because of the limit of four. Also reported and not recorded: CIFAR-100, SVHN, Food-101, NUS-WIDE, ImageNet-1K and HMDB51, and the rows of full tuning, linear probing and VPT. The number of input frames and the views at test time are not given for the tables, and the two checkpoint links in footnote 7 are printed under the opposite labels (image and video).'

@@ -1,0 +1,34 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Revisiting Classifier: Transferring Vision-Language Models for Video Recognition'
+  authors:
+  - Wenhao Wu
+  - Zhun Sun
+  - Wanli Ouyang
+  year: 2023
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v37i3.25386
+  arxiv: '2207.01297'
+method: Text4Vis
+taxonomy:
+  task: action-recognition
+code: https://github.com/whwu95/Text4Vis
+weights: https://github.com/whwu95/Text4Vis
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 3 crops, 1 clip, 336 x 336, WIT-400M, visual encoder fine-tuned, classifier frozen from the text embeddings of the class names.
+  protocol_id: null
+  metric: accuracy
+  value: 87.8
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 3 crops, 4 clips, 224 x 224, WIT-400M, visual encoder fine-tuned, classifier frozen from the text embeddings of the class names.
+  protocol_id: null
+  metric: accuracy
+  value: 87.1
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v4. The tables call the method Ours; the name Text4Vis is the name of the code repository. Also reported and not recorded: top-5 accuracy, ablations on Kinetics-400 with ViT-B/32, ViT-B/16, ViT-L/14 and ResNet-50, few-shot and zero-shot results, ActivityNet, UCF101 and HMDB51. The text says that Table 1 uses four clips with three crops, while the table prints one clip with three crops for the 336 x 336 model; the views of the table are used.'

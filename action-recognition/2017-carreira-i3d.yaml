@@ -1,0 +1,51 @@
+schema: literature/1
+paper:
+  type: method
+  title: Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset
+  authors:
+  - Joao Carreira
+  - Andrew Zisserman
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.502
+  arxiv: '1705.07750'
+method: I3D
+taxonomy:
+  task: action-recognition
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: Two-Stream I3D
+  protocol_stated: Test set. RGB and optical flow. Pretrained on ImageNet. Inflated Inception-V1, 64 frames in training, 250 RGB and 250 flow frames at test time, applied convolutionally over the whole video, 224 x 224 center crop, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 74.2
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: Two-Stream I3D
+  protocol_stated: Test set. RGB and optical flow. No pretraining. Inflated Inception-V1, 64 frames in training, 250 RGB and 250 flow frames at test time, applied convolutionally over the whole video, 224 x 224 center crop, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 71.6
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: RGB-I3D
+  protocol_stated: Test set. RGB only. Pretrained on ImageNet. Inflated Inception-V1, 64 frames in training, 250 RGB frames at test time, applied convolutionally over the whole video, 224 x 224 center crop, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 71.1
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: RGB-I3D
+  protocol_stated: Test set. RGB only. No pretraining. Inflated Inception-V1, 64 frames in training, 250 RGB frames at test time, applied convolutionally over the whole video, 224 x 224 center crop, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 68.4
+  source: Table 3
+  checked: false
+notes: Read arXiv v3. The flow stream alone (63.4 with ImageNet, 61.5 from scratch) is left out because of the limit of four variants. The authors also trained four older architectures on Kinetics for comparison (LSTM, 3D-ConvNet, Two-Stream, 3D-Fused), which are not recorded because they are not the proposed method. UCF-101 and HMDB-51 are not recorded.

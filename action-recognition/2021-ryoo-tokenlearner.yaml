@@ -1,0 +1,55 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TokenLearner: What Can 8 Learned Tokens Do for Images and Videos?'
+  authors:
+  - Michael S. Ryoo
+  - AJ Piergiovanni
+  - Anurag Arnab
+  - Mostafa Dehghani
+  - Anelia Angelova
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2106.11297'
+  coverage: partial
+method: TokenLearner
+taxonomy:
+  task: action-recognition
+code: https://github.com/google-research/scenic/tree/main/scenic/projects/token_learner
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: TokenLearner 16at12 (L/16)
+  protocol_stated: Validation set. RGB only. Pretrained on JFT-300M. ViViT with ViT-L/16, 12 views.
+  protocol_id: null
+  metric: accuracy
+  value: 83.5
+  source: Table 8
+  checked: false
+- dataset: Kinetics-400
+  method: TokenLearner 8at18 (L/16)
+  protocol_stated: Validation set. RGB only. Pretrained on JFT-300M. ViViT with ViT-L/16, 12 views.
+  protocol_id: null
+  metric: accuracy
+  value: 84.5
+  source: Table 8
+  checked: false
+- dataset: Kinetics-400
+  method: TokenLearner 16at18 (L/14)
+  protocol_stated: Validation set. RGB only. Pretrained on JFT-300M. ViViT with ViT-L/14, 12 views.
+  protocol_id: null
+  metric: accuracy
+  value: 84.7
+  source: Table 8
+  checked: false
+- dataset: Kinetics-400
+  method: TokenLearner 16at18 (L/10)
+  protocol_stated: Validation set. RGB only. Pretrained on JFT-300M. ViViT with ViT-L/10, 12 views.
+  protocol_id: null
+  metric: accuracy
+  value: 85.4
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v4. A module for image and video models; only the Kinetics-400 part (Section 5) is recorded. Also reported and not recorded: two rows of Table 8 with 6 views, the ViViT baseline that the authors ran, Kinetics-600, Charades, AViD, top-5 accuracy, and image classification. The number of input frames and the input size of the Kinetics models are not given.'

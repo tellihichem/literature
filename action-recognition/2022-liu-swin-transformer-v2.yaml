@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Swin Transformer V2: Scaling Up Capacity and Resolution'
+  authors:
+  - Ze Liu
+  - Han Hu
+  - Yutong Lin
+  - Zhuliang Yao
+  - Zhenda Xie
+  - Yixuan Wei
+  - Jia Ning
+  - Yue Cao
+  - Zheng Zhang
+  - Li Dong
+  - Furu Wei
+  - Baining Guo
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.01170
+  arxiv: '2111.09883'
+  coverage: partial
+method: Swin Transformer V2
+taxonomy:
+  task: action-recognition
+code: https://github.com/microsoft/Swin-Transformer
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: Video-SwinV2-G
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet-22K-ext. SwinV2-G, 8 frames, 4 x 5 views, 384 x 384 at test time (trained at 320 x 320), self-supervised pretraining (20 epochs), then supervised pretraining (30 epochs) on the same data.
+  protocol_id: null
+  metric: accuracy
+  value: 86.8
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. A general vision backbone; only the experiment on Kinetics-400 is recorded. Table 5 also has the same model with 1 x 1 view, 83.2 at 320 x 320 and 83.4 at 384 x 384. ImageNet-22K-ext is a private set of 70 million images. Also reported and not recorded: ImageNet classification, object detection on COCO and segmentation on ADE20K.'

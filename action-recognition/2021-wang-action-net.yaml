@@ -1,0 +1,48 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ACTION-Net: Multipath Excitation for Action Recognition'
+  authors:
+  - Zhengwei Wang
+  - Qi She
+  - Aljosa Smolic
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.01301
+  arxiv: '2103.07372'
+method: ACTION-Net
+taxonomy:
+  task: action-recognition
+code: https://github.com/V-Sense/ACTION-Net
+weights: null
+tysirai_model: null
+results:
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. ResNet-50, 16 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 64.0
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. ResNet-50, 8 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 62.5
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. MobileNet V2, 8 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 58.5
+  source: Table 5
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. BNInception, 8 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 56.7
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. The paper lists training, validation and testing videos of SSv2 and does not say which set the values are from. The models are trained with 224 x 224 crops and tested with 256 x 256 crops. Also reported and not recorded: top-5 accuracy, Jester and EgoGesture. There is no result on Kinetics-400.'

@@ -1,0 +1,58 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'InternVideo: General Video Foundation Models via Generative and Discriminative Learning'
+  authors:
+  - Yi Wang
+  - Kunchang Li
+  - Yizhuo Li
+  - Yinan He
+  - Bingkun Huang
+  - Zhiyu Zhao
+  - Hongjie Zhang
+  - Jilan Xu
+  - Yi Liu
+  - Zun Wang
+  - Sen Xing
+  - Guo Chen
+  - Junting Pan
+  - Jiashuo Yu
+  - Yali Wang
+  - Limin Wang
+  - Yu Qiao
+  year: 2022
+  venue: null
+  doi: null
+  arxiv: '2212.03191'
+  coverage: partial
+method: InternVideo
+taxonomy:
+  task: action-recognition
+code: https://github.com/OpenGVLab/InternVideo
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: InternVideo-T
+  protocol_stated: Split not stated. RGB only. Pretrained on UnlabeledHybrid, CLIP data, WebVid2M, WebVid10M, HowTo100M, LAION-400M and Kinetics-710. Ensemble of InternVideo-D and a multimodal-pretrained UniFormerV2-L, self-supervised masked video pretraining, then supervised training on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 91.1
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: InternVideo-D
+  protocol_stated: Split not stated. RGB only. Pretrained on UnlabeledHybrid, CLIP data and Kinetics-710. Ensemble of a ViT-H masked video encoder and a CLIP-pretrained UniFormerV2-L, self-supervised masked video pretraining, then supervised training on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 90.9
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  protocol_stated: Split not stated. RGB only. Pretrained on UnlabeledHybrid, CLIP data and Kinetics-710. Ensemble of a masked video encoder and a multimodal video encoder, self-supervised masked video pretraining, then supervised training on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 77.2
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. The part on action recognition is Section 4.3.1 with Tables 2 and 3; the rest is on action localization, video-language tasks, visual navigation, and zero-shot and open-set recognition. Frames, crops and clips of the test are not given for these values. Also reported and not recorded: Kinetics-600, Kinetics-700, Something-Something V1, ActivityNet, HACS, HMDB51, zero-shot accuracy on Kinetics-400, and the accuracy of the masked video encoder alone on Kinetics-400 (in the introduction).'

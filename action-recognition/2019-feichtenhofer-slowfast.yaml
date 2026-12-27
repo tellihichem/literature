@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: SlowFast Networks for Video Recognition
+  authors:
+  - Christoph Feichtenhofer
+  - Haoqi Fan
+  - Jitendra Malik
+  - Kaiming He
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00630
+  arxiv: '1812.03982'
+  coverage: partial
+method: SlowFast
+taxonomy:
+  task: action-recognition
+code: https://github.com/facebookresearch/SlowFast
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: SlowFast 16×8, R101+NL
+  protocol_stated: Validation set. RGB only. No pretraining. ResNet-101 with non-local blocks, Slow pathway 16 frames with stride 8, 10 clips x 3 crops (30 views), 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 79.8
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: SlowFast 16×8, R101
+  protocol_stated: Validation set. RGB only. No pretraining. ResNet-101, Slow pathway 16 frames with stride 8, 10 clips x 3 crops (30 views), 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 78.9
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: SlowFast 8×8, R101
+  protocol_stated: Validation set. RGB only. No pretraining. ResNet-101, Slow pathway 8 frames with stride 8, 10 clips x 3 crops (30 views), 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 77.9
+  source: Table 2
+  checked: false
+- dataset: Kinetics-400
+  method: SlowFast 8×8, R50
+  protocol_stated: Validation set. RGB only. No pretraining. ResNet-50, Slow pathway 8 frames with stride 8, 10 clips x 3 crops (30 views), 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 77.0
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v3. The part on action classification is Section 4; Section 5 is on action detection (AVA). A fifth model of Table 2, SlowFast 4×16 with ResNet-50, is left out because of the limit of four variants. Also reported and not recorded: top-5 accuracy, Kinetics-600, Charades, AVA and the ablations on Kinetics-400.'

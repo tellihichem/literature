@@ -1,0 +1,88 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'UniFormerV2: Spatiotemporal Learning by Arming Image ViTs with Video UniFormer'
+  authors:
+  - Kunchang Li
+  - Yali Wang
+  - Yinan He
+  - Yizhuo Li
+  - Yi Wang
+  - Limin Wang
+  - Yu Qiao
+  year: 2022
+  venue: null
+  doi: null
+  arxiv: '2211.09552'
+method: UniFormerV2
+taxonomy:
+  task: action-recognition
+code: https://github.com/OpenGVLab/UniFormerV2
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: UniFormerV2-L/14 336
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data and Kinetics-710. ViT-L/14, 64 frames, 3 crops, 2 clips, input resolution 336, CLIP-400M in the table, then supervised post-pretraining on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 90.0
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: UniFormerV2-L/14 336
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data and Kinetics-710. ViT-L/14, 32 frames, 3 crops, 2 clips, input resolution 336, CLIP-400M in the table, then supervised post-pretraining on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 89.7
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: UniFormerV2-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data and Kinetics-710. ViT-L/14, 32 frames, 3 crops, 2 clips, input resolution 224, CLIP-400M in the table, then supervised post-pretraining on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 89.3
+  source: Table 1
+  checked: false
+- dataset: Kinetics-400
+  method: UniFormerV2-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data and Kinetics-710. ViT-L/14, 8 frames, 3 crops, 4 clips, input resolution 224, CLIP-400M in the table, then supervised post-pretraining on Kinetics-710.
+  protocol_id: null
+  metric: accuracy
+  value: 88.8
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: UniFormerV2-B/16
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-B/16, 16 frames, 3 crops, 1 clip, input resolution 224, CLIP-400M in the table.
+  protocol_id: null
+  metric: accuracy
+  value: 69.5
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: UniFormerV2-B/16
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-B/16, 32 frames, 3 crops, 1 clip, input resolution 224, CLIP-400M in the table.
+  protocol_id: null
+  metric: accuracy
+  value: 70.7
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: UniFormerV2-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 16 frames, 3 crops, 1 clip, input resolution 224, CLIP-400M in the table.
+  protocol_id: null
+  metric: accuracy
+  value: 72.1
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: UniFormerV2-L/14
+  protocol_stated: Validation set. RGB only. Pretrained on CLIP data. ViT-L/14, 32 frames, 3 crops, 1 clip, input resolution 224, CLIP-400M in the table.
+  protocol_id: null
+  metric: accuracy
+  value: 73.0
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Table 1 has more variants on Kinetics-400 (ViT-B/16, ImageNet pretraining, a frozen backbone); the frozen ViT-L/14 at 336 with 32 frames has the same value as the fourth recorded one. Also reported and not recorded: other numbers of views in Tables 16 and 18, Kinetics-600 and -700, Moments in Time, Something-Something V1, ActivityNet and HACS.'

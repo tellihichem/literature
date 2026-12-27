@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TDN: Temporal Difference Networks for Efficient Action Recognition'
+  authors:
+  - Limin Wang
+  - Zhan Tong
+  - Bin Ji
+  - Gangshan Wu
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00193
+  arxiv: '2012.10071'
+method: TDN
+taxonomy:
+  task: action-recognition
+code: https://github.com/MCG-NJU/TDN
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: TDN-ResNet101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet101, 8+16 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 79.4
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TDN-ResNet101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet101, 16 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 78.5
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TDN-ResNet50
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, 8+16 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 78.4
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TDN-ResNet101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet101, 8 frames, 3 crops, 10 clips, 256 x 256.
+  protocol_id: null
+  metric: accuracy
+  value: 77.5
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: TDN-ResNet101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet101, 8+16 frames, center crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 68.2
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: TDN-ResNet50
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet50, 8+16 frames, center crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 67.0
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: TDN-ResNet101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet101, 16 frames, center crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 66.9
+  source: Table 2
+  checked: false
+- dataset: Something-Something-V2
+  method: TDN-ResNet101
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. ResNet101, 8 frames, center crop, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 65.8
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Six models are printed for each dataset and the four best are recorded; on Kinetics-400 the ResNet50 with 16 frames has the same 77.5 as the recorded ResNet101 with 8 frames, and the ResNet50 with 8 frames has 76.6. On Something-Something V2 the ResNet50 rows with 16 and 8 frames (65.3 and 64.0) are left out. Also reported and not recorded: Something-Something V1, UCF101, HMDB51, top-5 accuracy.'

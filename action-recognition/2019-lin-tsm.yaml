@@ -1,0 +1,93 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TSM: Temporal Shift Module for Efficient Video Understanding'
+  authors:
+  - Ji Lin
+  - Chuang Gan
+  - Song Han
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00718
+  arxiv: '1811.08383'
+  coverage: partial
+method: TSM
+taxonomy:
+  task: action-recognition
+code: https://github.com/mit-han-lab/temporal-shift-module
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: TSM ResNext-101
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. ResNext-101, the table does not state frames, clips and crops, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 76.3
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TSM NL ResNet-50
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. ResNet-50 with Non-local module, the table does not state frames, clips and crops, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 75.7
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: TSM ResNet-50
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. ResNet-50, 16 frames, the table does not state clips and crops, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 74.7
+  source: Table 5
+  checked: false
+- dataset: Kinetics-400
+  method: TSM ResNet-50
+  protocol_stated: Split not stated. RGB only. Pretrained on ImageNet. ResNet-50, 8 frames, 10 clips, full-resolution, the paper writes Kinetics.
+  protocol_id: null
+  metric: accuracy
+  value: 74.1
+  source: Table 1
+  checked: false
+- dataset: Something-Something-V2
+  method: TSM RGB+Flow
+  protocol_stated: Validation set. RGB and optical flow. Pretrained on ImageNet. Two-stream, the table does not state clips and crops.
+  protocol_id: null
+  metric: accuracy
+  value: 66.0
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: TSM 16F
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. 16 frames, the table does not state clips and crops.
+  protocol_id: null
+  metric: accuracy
+  value: 63.4
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: TSM 8F
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet. 8 frames, the table does not state clips and crops.
+  protocol_id: null
+  metric: accuracy
+  value: 59.1
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: TSM RGB+Flow
+  protocol_stated: Test set. RGB and optical flow. Pretrained on ImageNet. Two-stream, the table does not state clips and crops.
+  protocol_id: null
+  metric: accuracy
+  value: 66.6
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: TSM 16F
+  protocol_stated: Test set. RGB only. Pretrained on ImageNet. 16 frames, the table does not state clips and crops.
+  protocol_id: null
+  metric: accuracy
+  value: 64.3
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v3. Only the part on action recognition is used; the paper also reports video object detection on ImageNet-VID and latency. Not recorded: Something-Something V1, UCF101, HMDB51, Jester, the MobileNet-V2 backbone and the online model on Kinetics, and top-5 accuracy. Table 1 prints 61.7 for the 8-frame model on Something-Something V2 with 2 clips at full resolution, and Table 4 prints 59.1 for the 8-frame model on the validation set. The paper says that most datasets are fine-tuned from ImageNet weights and names only HMDB-51 and UCF-101 as exceptions.'

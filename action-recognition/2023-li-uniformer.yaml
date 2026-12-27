@@ -1,0 +1,90 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'UniFormer: Unifying Convolution and Self-attention for Visual Recognition'
+  authors:
+  - Kunchang Li
+  - Yali Wang
+  - Junhao Zhang
+  - Peng Gao
+  - Guanglu Song
+  - Yu Liu
+  - Hongsheng Li
+  - Yu Qiao
+  year: 2023
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2023.3282631
+  arxiv: '2201.09450'
+  coverage: partial
+method: UniFormer
+taxonomy:
+  task: action-recognition
+code: https://github.com/Sense-X/UniFormer
+weights: null
+tysirai_model: null
+results:
+- dataset: Kinetics-400
+  method: UniFormer-S
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. 16 frames, 1 crop, 4 clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 80.8
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: UniFormer-B
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. 16 frames, 1 crop, 4 clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 82.0
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: UniFormer-B
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. 32 frames, 1 crop, 4 clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 82.9
+  source: Table 3
+  checked: false
+- dataset: Kinetics-400
+  method: UniFormer-B
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K. 32 frames, 3 crops, 4 clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 83.0
+  source: Table 3
+  checked: false
+- dataset: Something-Something-V2
+  method: UniFormer-B
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K and Kinetics-400. 32 frames, 3 crops, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 71.2
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: UniFormer-B
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K and Kinetics-600. 32 frames, 3 crops, 1 clip, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 71.2
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: UniFormer-B
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K and Kinetics-400. 32 frames, 3 crops, 2 clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 71.4
+  source: Table 4
+  checked: false
+- dataset: Something-Something-V2
+  method: UniFormer-B
+  protocol_stated: Validation set. RGB only. Pretrained on ImageNet-1K and Kinetics-600. 32 frames, 3 crops, 2 clips, 224 x 224.
+  protocol_id: null
+  metric: accuracy
+  value: 71.3
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v3. General backbone; only the video classification part (Section 6.2) is recorded. Also reported and not recorded: the other UniFormer-S and UniFormer-B rows on Something-Something V2, the light models UniFormer-XXS and UniFormer-XS on Kinetics-400 (Table 12), Kinetics-600, Something-Something V1, UCF101, HMDB51, top-5 accuracy, and the image tasks. Table 4 names only the Kinetics dataset as the pretraining for Something-Something; the text says that these weights start from ImageNet-1K.'
