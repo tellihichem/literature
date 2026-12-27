@@ -1,0 +1,70 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'K-Net: Towards Unified Image Segmentation'
+  authors:
+  - Wenwei Zhang
+  - Jiangmiao Pang
+  - Kai Chen
+  - Chen Change Loy
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2106.14855'
+  coverage: partial
+method: K-Net
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/ZwwWayne/K-Net/
+weights: https://github.com/ZwwWayne/K-Net/
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: K-Net-N256
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. R-50-FPN, 256 instance kernels, 36 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 38.6
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  method: K-Net
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. R-50-FPN, 100 instance kernels, 36 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 37.8
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  method: K-Net-N256
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. R-101-FPN, 256 instance kernels, 36 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 40.6
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  method: K-Net
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. R-101-FPN, 100 instance kernels, 36 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 40.1
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  method: K-Net-N256
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. R-50-FPN, 256 instance kernels, 36 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 39.1
+  source: Table 2
+  checked: false
+- dataset: COCO-Instance
+  method: K-Net
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. R-50-FPN, 100 instance kernels, 36 epochs, multi-scale training.
+  protocol_id: null
+  metric: ap
+  value: 38.4
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The part on this task is Section 4.1 (Table 2) and the ablation of Section 4.2; the paper also covers panoptic segmentation on COCO and semantic segmentation on ADE20K. Not recorded: the ablations with 12 epochs (Table 4), the panoptic quality, the mIoU and the speed. The image size is given for training only, and the paper does not say how the backbone is pretrained.'

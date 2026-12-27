@@ -1,0 +1,70 @@
+schema: literature/1
+paper:
+  type: method
+  title: Mask R-CNN
+  authors:
+  - Kaiming He
+  - Georgia Gkioxari
+  - Piotr Dollár
+  - Ross Girshick
+  year: 2017
+  venue: IEEE International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2017.322
+  arxiv: '1703.06870'
+method: Mask R-CNN
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/facebookresearch/Detectron
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNeXt-101-FPN, trained on trainval35k, 160k iterations, shorter edge 800 pixels.
+  protocol_id: null
+  metric: ap
+  value: 37.1
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-FPN, trained on trainval35k, 160k iterations, shorter edge 800 pixels.
+  protocol_id: null
+  metric: ap
+  value: 35.7
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. ResNet-101-C4, trained on trainval35k, 160k iterations, shorter edge 800 pixels.
+  protocol_id: null
+  metric: ap
+  value: 33.1
+  source: Table 1
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. The paper writes minival, ResNeXt-152-FPN with a non-local model, pretrained on ImageNet-5k, end-to-end training, train-time scale augmentation, 260k iterations, scales 400 to 1200 pixels and horizontal flips.
+  protocol_id: null
+  metric: ap
+  value: 41.8
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Single scale. No extra data stated. The paper writes minival, ResNeXt-152-FPN with a non-local model, pretrained on ImageNet-5k, end-to-end training, train-time scale augmentation, 260k iterations, no test-time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 40.3
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Single scale. No extra data stated. The paper writes minival, ResNeXt-101-FPN, trained on trainval35k, 160k iterations, shorter edge 800 pixels.
+  protocol_id: null
+  metric: ap
+  value: 36.7
+  source: Table 2 (a)
+  checked: false
+- dataset: COCO-Instance
+  protocol_stated: COCO val2017. Single scale. No extra data stated. The paper writes minival, ResNet-101-FPN, trained on trainval35k, 160k iterations, shorter edge 800 pixels.
+  protocol_id: null
+  metric: ap
+  value: 35.4
+  source: Table 2 (a)
+  checked: false
+notes: 'Read arXiv v3. On minival the two models of Table 1 with the best values and the complete enhanced model of Appendix B, without and with test-time augmentation, are recorded. Not recorded: the steps between the original baseline and the complete enhanced model in Table 8 (37.0 to 39.7), the ResNet-50 and C4 models of Table 2 (a) and the other ablations. The paper also reports the box AP, the keypoint AP, the person mask AP of Table 5 and results on Cityscapes, which are not recorded here.'

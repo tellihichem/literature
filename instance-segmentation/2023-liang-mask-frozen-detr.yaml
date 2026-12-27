@@ -1,0 +1,59 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Mask Frozen-DETR: High Quality Instance Segmentation with One GPU'
+  authors:
+  - Zhanhao Liang
+  - Yuhui Yuan
+  year: 2023
+  venue: null
+  doi: null
+  arxiv: '2308.03747'
+method: Mask Frozen-DETR
+taxonomy:
+  task: instance-segmentation
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: Mask Frozen-DINO-DETR
+  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. FocalNet-L backbone, frozen detector DINO-DETR, 6 epochs.'
+  protocol_id: null
+  metric: ap
+  value: 54.9
+  source: Table 7
+  checked: false
+- dataset: COCO-Instance
+  method: Mask Frozen-H-DETR
+  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. Swin-L backbone, frozen detector H-DETR, 6 epochs.'
+  protocol_id: null
+  metric: ap
+  value: 54.0
+  source: Table 7
+  checked: false
+- dataset: COCO-Instance
+  method: Mask Frozen-H-DETR
+  protocol_stated: COCO val2017. Test scale not stated. No extra data stated. Swin-L backbone, frozen detector H-DETR, 6 epochs.
+  protocol_id: null
+  metric: ap
+  value: 51.9
+  source: Table 7
+  checked: false
+- dataset: COCO-Instance
+  method: Mask Frozen-H-DETR
+  protocol_stated: 'COCO val2017. Test scale not stated. Extra data: Objects365. ResNet-50 backbone, frozen detector H-DETR, 6 epochs.'
+  protocol_id: null
+  metric: ap
+  value: 45.7
+  source: Table 7
+  checked: false
+- dataset: COCO-Instance
+  method: Mask Frozen-DINO-DETR
+  protocol_stated: 'COCO test-dev. Test scale not stated. Extra data: Objects365. FocalNet-L backbone, frozen detector DINO-DETR, 6 epochs.'
+  protocol_id: null
+  metric: ap
+  value: 55.3
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the ResNet-50 model without Objects365 on the validation set (lower than the four recorded values), the box AP of the frozen detectors, AP at single thresholds and by object size, GPU hours, and ablations in which some variants are up to 0.3 higher than the rows of Table 7. The text of Section 4 names Swin-L for the DINO-DETR model in one place, while the tables and the rest of the text name FocalNet-L. Section 5 says that the test-dev model has an image feature encoder of depth 3.'

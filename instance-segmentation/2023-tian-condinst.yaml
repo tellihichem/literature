@@ -1,0 +1,63 @@
+schema: literature/1
+paper:
+  type: method
+  title: Instance and Panoptic Segmentation Using Conditional Convolutions
+  authors:
+  - Zhi Tian
+  - Bowen Zhang
+  - Hao Chen
+  - Chunhua Shen
+  year: 2023
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2022.3145407
+  arxiv: '2102.03026'
+  coverage: partial
+method: CondInst
+taxonomy:
+  task: instance-segmentation
+code: https://git.io/AdelaiDet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: CondInst w/ sem.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. DCN-101-BiFPN backbone, 3x schedule, multi-scale training, auxiliary semantic segmentation loss, test with the shorter side at 800.
+  protocol_id: null
+  metric: ap
+  value: 41.3
+  source: Table 7
+  checked: false
+- dataset: COCO-Instance
+  method: CondInst w/ sem.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. R-101-BiFPN backbone, 3x schedule, multi-scale training, auxiliary semantic segmentation loss, test with the shorter side at 800.
+  protocol_id: null
+  metric: ap
+  value: 40.5
+  source: Table 7
+  checked: false
+- dataset: COCO-Instance
+  method: CondInst w/ sem.
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. R-101-FPN backbone, 3x schedule, multi-scale training, auxiliary semantic segmentation loss, test with the shorter side at 800.
+  protocol_id: null
+  metric: ap
+  value: 40.0
+  source: Table 7
+  checked: false
+- dataset: COCO-Instance
+  method: CondInst
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. R-101-FPN backbone, 3x schedule, multi-scale training, test with the shorter side at 800.
+  protocol_id: null
+  metric: ap
+  value: 39.1
+  source: Table 7
+  checked: false
+- dataset: COCO-Instance
+  method: CondInst
+  protocol_stated: COCO val2017. Single scale. No extra data stated. ResNet-50 backbone pretrained on ImageNet, 90K iterations, test with the shorter side at 800.
+  protocol_id: null
+  metric: ap
+  value: 35.6
+  source: Table 3
+  checked: false
+  notes: Default model of the ablation study, with relative coordinates and bottom features. No comparison table of the paper uses val2017.
+notes: 'Read arXiv v5. The paper also covers panoptic segmentation; only the instance segmentation part is recorded. Also reported and not recorded: ResNet-50 models on test-dev (up to 38.6), the real-time CondInst-RT models on test-dev (up to 36.3), further ablation rows on val2017 (36.0 with P2 features in the bottom module), instance segmentation on Cityscapes and PQ on COCO and Cityscapes. The code link is a short link that the paper prints.'

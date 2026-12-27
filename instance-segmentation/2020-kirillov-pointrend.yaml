@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PointRend: Image Segmentation as Rendering'
+  authors:
+  - Alexander Kirillov
+  - Yuxin Wu
+  - Kaiming He
+  - Ross Girshick
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00982
+  arxiv: '1912.08193'
+  coverage: partial
+method: PointRend
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/facebookresearch/detectron2/tree/master/projects/PointRend
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: PointRend (X101-FPN)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Added to Mask R-CNN, X101-FPN backbone pretrained on ImageNet, 3x schedule, shorter edge 800, median of 3 runs.
+  protocol_id: null
+  metric: ap
+  value: 40.9
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  method: PointRend (R101-FPN)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Added to Mask R-CNN, R101-FPN backbone pretrained on ImageNet, 3x schedule, shorter edge 800, median of 3 runs.
+  protocol_id: null
+  metric: ap
+  value: 39.8
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  method: PointRend (R50-FPN)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Added to Mask R-CNN, R50-FPN backbone pretrained on ImageNet, 3x schedule, shorter edge 800, median of 3 runs.
+  protocol_id: null
+  metric: ap
+  value: 38.2
+  source: Table 5
+  checked: false
+- dataset: COCO-Instance
+  method: PointRend (R50-FPN)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Added to Mask R-CNN, R50-FPN backbone pretrained on ImageNet, 1x schedule, shorter edge 800, median of 3 runs.
+  protocol_id: null
+  metric: ap
+  value: 36.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. The paper covers instance and semantic segmentation; the part on this task is Section 4. Also reported and not recorded: the AP of the same models against the LVIS annotations of the COCO categories, the 28x28 output resolution (36.1, Table 1), Cityscapes instance segmentation, the ablations of Tables 3 and 4, and semantic segmentation on Cityscapes.'

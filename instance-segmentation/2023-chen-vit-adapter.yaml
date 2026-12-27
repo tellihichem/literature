@@ -1,0 +1,89 @@
+schema: literature/1
+paper:
+  type: method
+  title: Vision Transformer Adapter for Dense Predictions
+  authors:
+  - Zhe Chen
+  - Yuchen Duan
+  - Wenhai Wang
+  - Junjun He
+  - Tong Lu
+  - Jifeng Dai
+  - Yu Qiao
+  year: 2023
+  venue: International Conference on Learning Representations (ICLR)
+  doi: null
+  arxiv: '2205.08534'
+  coverage: partial
+method: ViT-Adapter
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/czczup/ViT-Adapter
+weights: https://github.com/czczup/ViT-Adapter
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: ViT-Adapter-L (w/ BEiTv2)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. HTC++, 36 epochs, BEiTv2 multi-modal pretraining, trained without extra detection datasets.
+  protocol_id: null
+  metric: ap
+  value: 51.1
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: ViT-Adapter-L (w/ BEiTv2)
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. HTC++, 36 epochs, BEiTv2 multi-modal pretraining, trained without extra detection datasets.
+  protocol_id: null
+  metric: ap
+  value: 52.5
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: ViT-Adapter-L (w/ BEiT)
+  protocol_stated: COCO val2017. Single scale. No extra data stated. HTC++, 36 epochs, BEiT pretraining on ImageNet-22K, trained without extra detection datasets.
+  protocol_id: null
+  metric: ap
+  value: 50.8
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: ViT-Adapter-L (w/ BEiT)
+  protocol_stated: COCO val2017. Multi-scale test. No extra data stated. HTC++, 36 epochs, BEiT pretraining on ImageNet-22K, trained without extra detection datasets.
+  protocol_id: null
+  metric: ap
+  value: 52.2
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: ViT-Adapter-L (w/ BEiTv2)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. HTC++, 36 epochs, BEiTv2 multi-modal pretraining, trained without extra detection datasets.
+  protocol_id: null
+  metric: ap
+  value: 51.8
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: ViT-Adapter-L (w/ BEiTv2)
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. HTC++, 36 epochs, BEiTv2 multi-modal pretraining, trained without extra detection datasets.
+  protocol_id: null
+  metric: ap
+  value: 53.0
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: ViT-Adapter-L (w/ BEiT)
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. HTC++, 36 epochs, BEiT pretraining on ImageNet-22K, trained without extra detection datasets.
+  protocol_id: null
+  metric: ap
+  value: 51.3
+  source: Table 8
+  checked: false
+- dataset: COCO-Instance
+  method: ViT-Adapter-L (w/ BEiT)
+  protocol_stated: COCO test-dev. Multi-scale test. No extra data stated. HTC++, 36 epochs, BEiT pretraining on ImageNet-22K, trained without extra detection datasets.
+  protocol_id: null
+  metric: ap
+  value: 52.5
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v4. The part on this task is Section 4.1 and Appendix A.1; the paper also covers semantic segmentation. Not recorded because of the limit of four variants: ViT-Adapter-L with supervised ImageNet-22K pretraining (Table 8) and the T, S, B and L models with Mask R-CNN on val2017 (Tables 1 and 4). The box AP is also reported and not recorded here.'

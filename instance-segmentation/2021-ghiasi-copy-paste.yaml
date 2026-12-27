@@ -1,0 +1,57 @@
+schema: literature/1
+paper:
+  type: method
+  title: Simple Copy-Paste is a Strong Data Augmentation Method for Instance Segmentation
+  authors:
+  - Golnaz Ghiasi
+  - Yin Cui
+  - Aravind Srinivas
+  - Rui Qian
+  - Tsung-Yi Lin
+  - Ekin D. Cubuk
+  - Quoc V. Le
+  - Barret Zoph
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00294
+  arxiv: '2012.07177'
+method: Copy-Paste
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/tensorflow/tpu/tree/master/models/official/detection/projects/copy_paste
+weights: https://github.com/tensorflow/tpu/tree/master/models/official/detection/projects/copy_paste
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: Cascade Eff-B7 NAS-FPN w/ self-training Copy-Paste
+  protocol_stated: 'COCO val2017. Single scale. Extra data: Objects365. Cascade Mask R-CNN, EfficientNet-B7 backbone with NAS-FPN, backbone initialized from an ImageNet checkpoint pretrained with self-training, input size 1280, self-training with pseudo labels on unlabeled COCO and unlabeled Objects365 images, w/o test time augmentation.'
+  protocol_id: null
+  metric: ap
+  value: 48.9
+  source: Table 4
+  checked: false
+- dataset: COCO-Instance
+  method: Cascade Eff-B7 NAS-FPN w/ Copy-Paste
+  protocol_stated: COCO val2017. Single scale. No extra data stated. Cascade Mask R-CNN, EfficientNet-B7 backbone with NAS-FPN, backbone initialized from an ImageNet checkpoint pretrained with self-training, input size 1280, w/o test time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 47.2
+  source: Table 4
+  checked: false
+- dataset: COCO-Instance
+  method: Cascade Eff-B7 NAS-FPN w/ self-training Copy-Paste
+  protocol_stated: 'COCO test-dev. Single scale. Extra data: Objects365. Cascade Mask R-CNN, EfficientNet-B7 backbone with NAS-FPN, backbone initialized from an ImageNet checkpoint pretrained with self-training, input size 1280, self-training with pseudo labels on unlabeled COCO and unlabeled Objects365 images, w/o test time augmentation.'
+  protocol_id: null
+  metric: ap
+  value: 49.1
+  source: Table 4
+  checked: false
+- dataset: COCO-Instance
+  method: Cascade Eff-B7 NAS-FPN w/ Copy-Paste
+  protocol_stated: COCO test-dev. Single scale. No extra data stated. Cascade Mask R-CNN, EfficientNet-B7 backbone with NAS-FPN, backbone initialized from an ImageNet checkpoint pretrained with self-training, input size 1280, w/o test time augmentation.
+  protocol_id: null
+  metric: ap
+  value: 47.4
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. A data augmentation that is added to Mask R-CNN and Cascade Mask R-CNN models. The mask AP of seven models with ResNet and EfficientNet backbones (Table 1) and of the self-training study (Tables 2 and 3) is not recorded, because the paper does not name the split of these tables. Also reported and not recorded: box AP, AP by object size, training on fractions of COCO, LVIS v1.0, and PASCAL VOC detection and semantic segmentation.'

@@ -1,0 +1,44 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'FourierNet: Compact mask representation for instance segmentation using differentiable shape decoders'
+  authors:
+  - Hamd ul Moqeet Riaz
+  - Nuri Benbarka
+  - Andreas Zell
+  year: 2020
+  venue: 25th International Conference on Pattern Recognition (ICPR)
+  doi: 10.1109/icpr48806.2021.9413048
+  arxiv: '2002.02709'
+method: FourierNet
+taxonomy:
+  task: instance-segmentation
+code: https://github.com/cogsys-tuebingen/FourierNet
+weights: null
+tysirai_model: null
+results:
+- dataset: COCO-Instance
+  method: FourierNet
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. ResNeXt-101 backbone, 90 contour points, 36 parameters for each mask, images resized to 1280 x 768.
+  protocol_id: null
+  metric: ap
+  value: 30.6
+  source: Table II
+  checked: false
+- dataset: COCO-Instance
+  method: FourierNet
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. ResNeXt-101 backbone, 90 contour points, 8 parameters for each mask, images resized to 1280 x 768.
+  protocol_id: null
+  metric: ap
+  value: 23.3
+  source: Table II
+  checked: false
+- dataset: COCO-Instance
+  method: FourierNet-640
+  protocol_stated: COCO test-dev. Test scale not stated. No extra data stated. ResNet-50 backbone pretrained on ImageNet, 20 parameters for each mask, trained with images of 640 x 360.
+  protocol_id: null
+  metric: ap
+  value: 24.3
+  source: Table II
+  checked: false
+notes: 'Read arXiv v2. The paper calls the mask AP averaged over the IoU thresholds mAP. Also reported and not recorded: the speed and ablation results with ResNet-50 (up to 28.0 mAP), for which the split is not named next to the tables. The number of parameters is the number of Fourier values that are kept for each mask.'
