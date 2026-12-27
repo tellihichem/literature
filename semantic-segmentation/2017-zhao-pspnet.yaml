@@ -44,11 +44,11 @@ results:
   source: Table 3
   checked: false
 - dataset: ADE20K
-  method: PSPNet(101)
-  protocol_stated: Validation set. Multi-scale test. Pretraining not stated. ResNet101 backbone, 150K iterations. The ResNet is pretrained, the pretraining data is not named.
+  method: PSPNet(152)
+  protocol_stated: Validation set. Single scale. Pretraining not stated. ResNet152 backbone, 150K iterations. The ResNet is pretrained, the pretraining data is not named.
   protocol_id: null
   metric: miou
-  value: 43.29
+  value: 42.62
   source: Table 3
   checked: false
 - dataset: Cityscapes
@@ -65,4 +65,4 @@ results:
   value: 80.2
   source: Table 7
   checked: false
-notes: 'Read arXiv v2. Four of the eight ADE20K variants of Table 3 are recorded, those with the highest mean IoU; the ResNet50 results and the single-scale results of ResNet101 and ResNet152 are left out. Also reported and not recorded: pixel accuracy, the ADE20K challenge score on the test set (a mean of mean IoU and pixel accuracy), PASCAL VOC 2012, and the instance-level, category and per-class IoU on Cityscapes.'
+notes: 'Read arXiv v2. On ADE20K (Table 3) the two best models are recorded with both test scales; the results with ResNet50 and ResNet101 are left out. Also reported and not recorded: pixel accuracy, the ADE20K challenge score on the test set (a mean of mean IoU and pixel accuracy), PASCAL VOC 2012, and the instance-level, category and per-class IoU on Cityscapes.'

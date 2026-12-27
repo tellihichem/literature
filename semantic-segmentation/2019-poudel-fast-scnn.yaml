@@ -7,7 +7,7 @@ paper:
   - Stephan Liwicki
   - Roberto Cipolla
   year: 2019
-  venue: null
+  venue: British Machine Vision Conference (BMVC)
   doi: null
   arxiv: '1902.04502'
 method: Fast-SCNN
