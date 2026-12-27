@@ -1,0 +1,30 @@
+schema: literature/1
+paper:
+  type: method
+  title: Pyramid Mask Text Detector
+  authors:
+  - Jingchao Liu
+  - Xuebo Liu
+  - Jie Sheng
+  - Ding Liang
+  - Xin Li
+  - Qingjie Liu
+  year: 2019
+  venue: null
+  doi: null
+  arxiv: '1903.11800'
+method: PMTD
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'IoU 0.5. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, backbone pretrained on ImageNet, long side 1920.'
+  protocol_id: null
+  metric: f1
+  value: 89.33
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: ICDAR 2017 MLT, ICDAR 2013, the F-measure on ICDAR 2015 at IoU thresholds from 0.6 to 0.9 (Table 5), and the Mask R-CNN baseline of the authors.'

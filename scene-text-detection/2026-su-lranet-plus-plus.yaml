@@ -1,0 +1,99 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'LRANet++: Low-Rank Approximation Network for Accurate and Efficient Text Spotting'
+  authors:
+  - Yuchen Su
+  - Zhineng Chen
+  - Yongkun Du
+  - Zuxuan Wu
+  - Hongtao Xie
+  - Yu-Gang Jiang
+  year: 2026
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2026.3650769
+  arxiv: '2511.05818'
+  coverage: partial
+method: LRANet++
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/ychensu/LRANet-PP
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: LRANet++
+  protocol_stated: IoU 0.5. No extra data. Single scale. ResNet-50 with deformable convolutions, short side 1440, detection only.
+  protocol_id: null
+  metric: f1
+  value: 88.1
+  source: Table 12
+  checked: false
+- dataset: IC15-Detection
+  method: LRANet++
+  protocol_stated: 'IoU 0.5. Extra data: Synth150K. Single scale. ResNet-50 with deformable convolutions, short side 1440, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 89.5
+  source: Table 12
+  checked: false
+- dataset: IC15-Detection
+  method: LRANet++*
+  protocol_stated: IoU 0.5. Extra data not stated. Single scale. ResNet-50 with deformable convolutions, short side 1440, with the recognition branch, extra data marked in the table without its name.
+  protocol_id: null
+  metric: f1
+  value: 90.9
+  source: Table 12
+  checked: false
+  notes: The table marks extra data for this row. The paper describes two pretraining sets for text spotting and does not say which one belongs to this row.
+- dataset: Total-Text-Detection
+  method: LRANet++
+  protocol_stated: IoU 0.5. No extra data. Single scale. ResNet-50 with deformable convolutions, short side 1000, detection only.
+  protocol_id: null
+  metric: f1
+  value: 88.1
+  source: Table 12
+  checked: false
+- dataset: Total-Text-Detection
+  method: LRANet++
+  protocol_stated: 'IoU 0.5. Extra data: Synth150K. Single scale. ResNet-50 with deformable convolutions, short side 1000, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 89.6
+  source: Table 12
+  checked: false
+- dataset: Total-Text-Detection
+  method: LRANet++*
+  protocol_stated: IoU 0.5. Extra data not stated. Single scale. ResNet-50 with deformable convolutions, short side 1000, with the recognition branch, extra data marked in the table without its name.
+  protocol_id: null
+  metric: f1
+  value: 90.8
+  source: Table 12
+  checked: false
+  notes: The table marks extra data for this row. The paper describes two pretraining sets for text spotting and does not say which one belongs to this row.
+- dataset: CTW1500-Detection
+  method: LRANet++
+  protocol_stated: IoU 0.5. No extra data. Single scale. ResNet-50 with deformable convolutions, short side 736, detection only.
+  protocol_id: null
+  metric: f1
+  value: 87.2
+  source: Table 12
+  checked: false
+- dataset: CTW1500-Detection
+  method: LRANet++
+  protocol_stated: 'IoU 0.5. Extra data: Synth150K. Single scale. ResNet-50 with deformable convolutions, short side 736, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 88.9
+  source: Table 12
+  checked: false
+- dataset: CTW1500-Detection
+  method: LRANet++*
+  protocol_stated: IoU 0.5. Extra data not stated. Single scale. ResNet-50 with deformable convolutions, short side 736, with the recognition branch, extra data marked in the table without its name.
+  protocol_id: null
+  metric: f1
+  value: 90.3
+  source: Table 12
+  checked: false
+  notes: The table marks extra data for this row. The paper describes two pretraining sets for text spotting and does not say which one belongs to this row.
+notes: 'Read arXiv v2. A text spotter; the recorded part is the text detection of Table 12, and the asterisk marks the model trained end to end with the recognition head. Also reported and not recorded: detection on MSRA-TD500 and ReCTS, the ablation tables, and the end-to-end results on CTW1500, Total-Text, Inverse-Text, ICDAR 2015, RoIC13, ReCTS and VinText. The paper gives 1,000 training and 255 test images for Total-Text.'

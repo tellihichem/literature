@@ -1,0 +1,44 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TextSnake: A Flexible Representation for Detecting Text of Arbitrary Shapes'
+  authors:
+  - Shangbang Long
+  - Jiaqiang Ruan
+  - Wenjie Zhang
+  - Xin He
+  - Wenhao Wu
+  - Cong Yao
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01216-8_2
+  arxiv: '1807.01544'
+method: TextSnake
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. VGG-16, 1280 x 768.'
+  protocol_id: null
+  metric: f1
+  value: 82.6
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: 'DetEval. Extra data: SynthText. Single scale. VGG-16, 512 x 512.'
+  protocol_id: null
+  metric: f1
+  value: 78.4
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. VGG-16, test images not resized.'
+  protocol_id: null
+  metric: f1
+  value: 75.6
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The model is pretrained on SynthText for one epoch and fine-tuned on each dataset. Also reported and not recorded: MSRA-TD500, and a cross-dataset test of the model fine-tuned on ICDAR 2015 on Total-Text and CTW1500 (Table 5).'

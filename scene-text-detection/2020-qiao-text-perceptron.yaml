@@ -1,0 +1,73 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Text Perceptron: Towards End-to-End Arbitrary-Shaped Text Spotting'
+  authors:
+  - Liang Qiao
+  - Sanli Tang
+  - Zhanzhan Cheng
+  - Yunlu Xu
+  - Yi Niu
+  - Shiliang Pu
+  - Fei Wu
+  year: 2020
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v34i07.6864
+  arxiv: '2002.06820'
+  coverage: partial
+method: Text Perceptron
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: Text Perceptron (2-stage)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with atrous convolutions, long side 2000, two-stage version of the spotter.'
+  protocol_id: null
+  metric: f1
+  value: 86.4
+  source: Table 1
+  checked: false
+- dataset: IC15-Detection
+  method: Text Perceptron (End-to-end)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with atrous convolutions, long side 2000, trained end-to-end with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 87.1
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: Text Perceptron (2-stage)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with atrous convolutions, long side 1350, two-stage version of the spotter.'
+  protocol_id: null
+  metric: f1
+  value: 83.3
+  source: Table 2
+  checked: false
+- dataset: Total-Text-Detection
+  method: Text Perceptron (End-to-end)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with atrous convolutions, long side 1350, trained end-to-end with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 85.2
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: Text Perceptron (2-stage)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with atrous convolutions, long side 1250, two-stage version of the spotter.'
+  protocol_id: null
+  metric: f1
+  value: 83.1
+  source: Table 3
+  checked: false
+- dataset: CTW1500-Detection
+  method: Text Perceptron (End-to-end)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with atrous convolutions, long side 1250, trained end-to-end with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 84.6
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. The paper is about text spotting; only the detection columns are recorded. Also reported and not recorded: the end-to-end and word spotting results, the results on ICDAR 2013, and the ablation of the number of fiducial points. The code is announced without a link.'

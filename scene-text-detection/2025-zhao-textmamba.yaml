@@ -1,0 +1,34 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TextMamba: Scene Text Detector with Mamba'
+  authors:
+  - Qiyan Zhao
+  - Yue Yan
+  - Da-Han Wang
+  year: 2025
+  venue: International Joint Conference on Neural Networks (IJCNN)
+  doi: 10.1109/ijcnn64981.2025.11227846
+  arxiv: '2512.06657'
+method: TextMamba
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText and ICDAR 2017 MLT. Test scale not stated. ResNet-50.'
+  protocol_id: null
+  metric: f1
+  value: 89.7
+  source: Table I
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText and ICDAR 2017 MLT. Test scale not stated. ResNet-50.'
+  protocol_id: null
+  metric: f1
+  value: 89.2
+  source: Table I
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: ICDAR 2019 ArT, speed, parameters, and the ablation tables, which do not name their dataset. The paper promises code and prints no link.'

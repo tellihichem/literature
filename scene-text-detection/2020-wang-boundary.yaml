@@ -1,0 +1,59 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'All You Need Is Boundary: Toward Arbitrary-Shaped Text Spotting'
+  authors:
+  - Hao Wang
+  - Pu Lu
+  - Hui Zhang
+  - Mingkun Yang
+  - Xiang Bai
+  - Yongchao Xu
+  - Mengchao He
+  - Yongpan Wang
+  - Wenyu Liu
+  year: 2020
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v34i07.6896
+  arxiv: '1911.09550'
+  coverage: partial
+method: Boundary
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: Boundary (det only)
+  protocol_stated: 'Matching not stated. Extra data: SynthText, ICDAR2013 and ICDAR2015. Single scale. ResNet-50 with FPN, long side 1100, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 84.3
+  source: Table 2
+  checked: false
+- dataset: Total-Text-Detection
+  method: Boundary (end-to-end)
+  protocol_stated: 'Matching not stated. Extra data: SynthText, ICDAR2013 and ICDAR2015. Single scale. ResNet-50 with FPN, long side 1100, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 87.0
+  source: Table 2
+  checked: false
+- dataset: IC15-Detection
+  method: Boundary (det only)
+  protocol_stated: 'Matching not stated. Extra data: SynthText, ICDAR2013 and TotalText. Single scale. ResNet-50 with FPN, 1080 x 1920, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 85.0
+  source: Table 3
+  checked: false
+- dataset: IC15-Detection
+  method: Boundary (end-to-end)
+  protocol_stated: 'Matching not stated. Extra data: SynthText, ICDAR2013 and TotalText. Single scale. ResNet-50 with FPN, 1080 x 1920, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 88.6
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. A text spotting paper: only the detection columns are used. Also reported and not recorded: the end-to-end results, ICDAR 2013, COCO-Text and an ablation with axis-aligned proposals (Table 5).'

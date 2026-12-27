@@ -1,0 +1,104 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Language Matters: A Weakly Supervised Vision-Language Pre-training Approach for Scene Text Detection and Spotting'
+  authors:
+  - Chuhui Xue
+  - Wenqing Zhang
+  - Yu Hao
+  - Shijian Lu
+  - Philip Torr
+  - Song Bai
+  year: 2022
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-031-19815-1_17
+  arxiv: '2203.03911'
+  coverage: partial
+method: oCLIP
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: PSENet+oCLIP[SynthText]
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. Backbone pretrained with oCLIP, fine-tuned on Total-Text.'
+  protocol_id: null
+  metric: f1
+  value: 85.5
+  source: Table 4
+  checked: false
+- dataset: Total-Text-Detection
+  method: PSENet+oCLIP[Web Images]
+  protocol_stated: 'Matching not stated. Extra data: 40 million web images. Test scale not stated. Backbone pretrained with oCLIP on texts found by an existing detector and recognizer, fine-tuned on Total-Text.'
+  protocol_id: null
+  metric: f1
+  value: 87.0
+  source: Table 4
+  checked: false
+- dataset: Total-Text-Detection
+  method: DB-RN50+oCLIP
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50 pretrained with oCLIP, fine-tuned on Total-Text.'
+  protocol_id: null
+  metric: f1
+  value: 84.1
+  source: Table 6
+  checked: false
+- dataset: Total-Text-Detection
+  method: TextBPN+oCLIP
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. Backbone pretrained with oCLIP, fine-tuned on Total-Text.'
+  protocol_id: null
+  metric: f1
+  value: 87.1
+  source: Table 6
+  checked: false
+- dataset: CTW1500-Detection
+  method: PSENet+oCLIP[SynthText]
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. Backbone pretrained with oCLIP, fine-tuned on CTW1500.'
+  protocol_id: null
+  metric: f1
+  value: 82.8
+  source: Table 4
+  checked: false
+- dataset: CTW1500-Detection
+  method: PSENet+oCLIP[Web Images]
+  protocol_stated: 'Matching not stated. Extra data: 40 million web images. Test scale not stated. Backbone pretrained with oCLIP on texts found by an existing detector and recognizer, fine-tuned on CTW1500.'
+  protocol_id: null
+  metric: f1
+  value: 83.5
+  source: Table 4
+  checked: false
+- dataset: CTW1500-Detection
+  method: DB-RN50+oCLIP
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50 pretrained with oCLIP, fine-tuned on CTW1500.'
+  protocol_id: null
+  metric: f1
+  value: 82.0
+  source: Table 5
+  checked: false
+- dataset: CTW1500-Detection
+  method: FCENet-RN50+oCLIP
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50 pretrained with oCLIP, fine-tuned on CTW1500.'
+  protocol_id: null
+  metric: f1
+  value: 85.6
+  source: Table 5
+  checked: false
+- dataset: IC15-Detection
+  method: DB-RN50+oCLIP
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50 pretrained with oCLIP, fine-tuned on ICDAR 2015.'
+  protocol_id: null
+  metric: f1
+  value: 85.4
+  source: Table 7
+  checked: false
+- dataset: IC15-Detection
+  method: FCENet-RN50+oCLIP
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50 pretrained with oCLIP, fine-tuned on ICDAR 2015.'
+  protocol_id: null
+  metric: f1
+  value: 86.7
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v3. The paper pretrains a backbone for existing text detectors and text spotters; only the detection part is recorded, as the detectors with oCLIP. Also reported and not recorded: detection and spotting on ICDAR2019-LSVT, end-to-end and word spotting on ICDAR 2015 and Total-Text, the ablations with a part of the text annotations of SynthText, and the detectors without oCLIP. The abstract gives a gain of 3.2 points over other pretraining on Total-Text, the text of Section 4.3 gives 3.3.'

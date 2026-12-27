@@ -1,0 +1,20 @@
+schema: literature/1
+paper:
+  type: method
+  title: Accurate Scene Text Detection through Border Semantics Awareness and Bootstrapping
+  authors:
+  - Chuhui Xue
+  - Shijian Lu
+  - Fangneng Zhan
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01270-0_22
+  arxiv: '1807.03547'
+method: Aug.+Border
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: Read arXiv v3. The paper reports no value on ICDAR 2015, Total-Text or CTW1500. It reports recall, precision and f-score on MSRA-TD500, ICDAR 2013, ICDAR 2017 RCTW and ICDAR 2017 MLT; images of ICDAR 2015 are used only as additional training data for ICDAR 2013. The method has no short name, and the tables call the full version Aug.+Border.

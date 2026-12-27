@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: Mask R-CNN with Pyramid Attention Network for Scene Text Detection
+  authors:
+  - Zhida Huang
+  - Zhuoyao Zhong
+  - Lei Sun
+  - Qiang Huo
+  year: 2019
+  venue: IEEE Winter Conference on Applications of Computer Vision (WACV)
+  doi: 10.1109/wacv.2019.00086
+  arxiv: '1811.09058'
+method: Mask R-CNN with Pyramid Attention Network
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: IoU 0.5. No extra data. Single scale. ResNeXt-50, backbone pretrained on ImageNet, short side 1024. Printed as 0.859.
+  protocol_id: null
+  metric: f1
+  value: 85.9
+  source: Table 5
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNeXt-50, backbone pretrained on ImageNet, short side 512. Printed as 0.850.
+  protocol_id: null
+  metric: f1
+  value: 85.0
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v1. The comparison tables call the method Proposed; it is Mask R-CNN with ResNeXt50 and a Pyramid Attention Network. Also reported and not recorded: ICDAR 2017 MLT, and the component tables with ResNet50 and with FPN. Total-Text is not tested.'

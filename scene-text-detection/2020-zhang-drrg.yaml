@@ -1,0 +1,45 @@
+schema: literature/1
+paper:
+  type: method
+  title: Deep Relational Reasoning Graph Network for Arbitrary Shape Text Detection
+  authors:
+  - Shi-Xue Zhang
+  - Xiaobin Zhu
+  - Jie-Bo Hou
+  - Chang Liu
+  - Chun Yang
+  - Hongfa Wang
+  - Xu-Cheng Yin
+  year: 2020
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr42600.2020.00972
+  arxiv: '2003.07493'
+method: DRRG
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/GXYM/DRRG
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: ICDAR2017-MLT. Single scale. VGG16, shortest side at least 512 and longest side at most 1280, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 85.73
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: ICDAR2017-MLT. Single scale. VGG16, shortest side at least 512 and longest side at most 1024, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 84.45
+  source: Table 2
+  checked: false
+- dataset: IC15-Detection
+  protocol_stated: 'Matching not stated. Extra data: ICDAR2017-MLT. Single scale. VGG16, shortest side at least 960 and longest side at most 1960, rectangular boxes, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 86.56
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: MSRA-TD500, ICDAR 2017 MLT, and the ablation of Table 1, where the models for Total-Text and CTW1500 are pretrained on SynthText. The running text of Section 4.4 gives the ICDAR 2017 MLT result under the name IC15. The name DRRG appears only in the code link; the tables write Ours.'

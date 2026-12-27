@@ -1,0 +1,30 @@
+schema: literature/1
+paper:
+  type: method
+  title: Single Shot Text Detector with Regional Attention
+  authors:
+  - Pan He
+  - Weilin Huang
+  - Tong He
+  - Qile Zhu
+  - Yu Qiao
+  - Xiaolin Li
+  year: 2017
+  venue: IEEE International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2017.331
+  arxiv: '1709.00138'
+method: Single Shot Text Detector
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'IoU 0.5. Extra data: ICDAR 2013 and images harvested from the Internet. Single scale. VGG-16, initialized with the pre-trained SSD model. Printed as 0.77.'
+  protocol_id: null
+  metric: f1
+  value: 77.0
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. The paper gives no short name; the file name takes sstd from the address of its demo page. Also reported and not recorded: ICDAR 2013 with two protocols, a word spotting result on ICDAR 2013, and COCO-Text. The training set has 13,090 images, with labels made by the authors for the images from the Internet.'

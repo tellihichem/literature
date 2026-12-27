@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Few Could Be Better Than All: Feature Sampling and Grouping for Scene Text Detection'
+  authors:
+  - Jingqun Tang
+  - Wenqing Zhang
+  - Hongye Liu
+  - MingKun Yang
+  - Bo Jiang
+  - Guanglong Hu
+  - Xiang Bai
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00452
+  arxiv: '2203.15221'
+method: Feature Sampling and Grouping
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: Ours (RBox)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with FPN, short side 1024, long side at most 2048, rotated boxes.'
+  protocol_id: null
+  metric: f1
+  value: 89.1
+  source: Table 1
+  checked: false
+- dataset: IC15-Detection
+  method: Ours (Bezier)
+  protocol_stated: 'Matching not stated. Extra data: Bezier Curve Synthetic Dataset. Single scale. ResNet-50 with FPN, short side 1024, long side at most 2048, Bezier curves, other settings follow ABC-Net.'
+  protocol_id: null
+  metric: f1
+  value: 88.8
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: Ours (Bezier)
+  protocol_stated: 'Matching not stated. Extra data: Bezier Curve Synthetic Dataset. Single scale. ResNet-50 with FPN, short side 1024, long side at most 2048, Bezier curves, other settings follow ABC-Net.'
+  protocol_id: null
+  metric: f1
+  value: 88.1
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: Ours (Bezier)
+  protocol_stated: 'Matching not stated. Extra data: Bezier Curve Synthetic Dataset. Single scale. ResNet-50 with FPN, short side 1024, long side at most 2048, Bezier curves, other settings follow ABC-Net.'
+  protocol_id: null
+  metric: f1
+  value: 85.2
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: MSRA-TD500, ICDAR 2017 MLT, MTWI, oriented object detection on DOTA-v1.0, and ablations on ICDAR 2015, among them a variant with Swin Transformer layers (F-measure 89.5 in Table 5). The paper calls its two models Ours (RBox) and Ours (Bezier) and gives no short name.'

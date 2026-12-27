@@ -1,0 +1,51 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SwinTextSpotter: Scene Text Spotting via Better Synergy between Text Detection and Text Recognition'
+  authors:
+  - Mingxin Huang
+  - Yuliang Liu
+  - Zhenghao Peng
+  - Chongyu Liu
+  - Dahua Lin
+  - Shenggao Zhu
+  - Nicholas Yuan
+  - Kai Ding
+  - Lianwen Jin
+  year: 2022
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52688.2022.00455
+  arxiv: '2203.10209'
+  coverage: partial
+method: SwinTextSpotter
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/mxin262/SwinTextSpotter
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: SwinTextSpotter-Res
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2017 MLT and ICDAR 2013. Test scale not stated. ResNet-50 with FPN, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 87.2
+  source: Table 5
+  checked: false
+- dataset: Total-Text-Detection
+  method: SwinTextSpotter
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2017 MLT and ICDAR 2013. Test scale not stated. Dilated Swin-Transformer, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 88.0
+  source: Table 5
+  checked: false
+- dataset: CTW1500-Detection
+  method: SwinTextSpotter
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2017 MLT, ICDAR 2013 and Total-Text. Test scale not stated. Dilated Swin-Transformer, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 88.0
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v1. The paper is on text spotting, and only the detection columns of Tables 5 and 6 are recorded. Also reported and not recorded: the end-to-end results on ICDAR 2015 (no detection value there), Total-Text, CTW1500, RoIC13 and VinText, the detection on ReCTS, and the ablation rows without fine-tuning. Table 9 of the appendix gives 87.3 for the detection with the Swin-Transformer backbone without naming the dataset, while Table 5 gives 88.0 on Total-Text.'

@@ -1,0 +1,96 @@
+schema: literature/1
+paper:
+  type: method
+  title: Shape Robust Text Detection with Progressive Scale Expansion Network
+  authors:
+  - Wenhai Wang
+  - Enze Xie
+  - Xiang Li
+  - Wenbo Hou
+  - Tong Lu
+  - Gang Yu
+  - Shuai Shao
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00956
+  arxiv: '1903.12473'
+method: PSENet
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: PSENet-1s
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50, long side 2240, backbone pretrained on ImageNet, trained from scratch.
+  protocol_id: null
+  metric: f1
+  value: 80.6
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: PSENet-1s
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side 2240, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 85.7
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: PSENet-4s
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side 2240, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 84.9
+  source: Table 4
+  checked: false
+- dataset: Total-Text-Detection
+  method: PSENet-1s
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50, long side 1280, backbone pretrained on ImageNet, trained from scratch.
+  protocol_id: null
+  metric: f1
+  value: 78.3
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: PSENet-1s
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side 1280, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 80.9
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: PSENet-4s
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side 1280, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 79.6
+  source: Table 3
+  checked: false
+- dataset: CTW1500-Detection
+  method: PSENet-1s
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50, long side 1280, backbone pretrained on ImageNet, trained from scratch.
+  protocol_id: null
+  metric: f1
+  value: 78.0
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: PSENet-1s
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side 1280, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 82.2
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: PSENet-4s
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side 1280, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 79.9
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. 1s and 4s give the size of the output map, 1/1 and 1/4 of the input. Also reported and not recorded: ICDAR 2017 MLT, and the speed study on CTW1500 with smaller inputs and a ResNet-18 model (Table 6). The running text gives two decimals for the best ICDAR 2015 and Total-Text results, 85.69 and 80.87.'

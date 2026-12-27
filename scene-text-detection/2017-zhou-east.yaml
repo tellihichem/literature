@@ -1,0 +1,56 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'EAST: An Efficient and Accurate Scene Text Detector'
+  authors:
+  - Xinyu Zhou
+  - Cong Yao
+  - He Wen
+  - Yuzhi Wang
+  - Shuchang Zhou
+  - Weiran He
+  - Jiajun Liang
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.283
+  arxiv: '1704.03155'
+method: EAST
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: EAST + PVANET2x RBOX MS
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2013. Multi-scale test. PVANET2x, backbone pretrained on ImageNet, relative scales 0.5, 0.7, 1.0, 1.4 and 2.0, rotated boxes. Printed as 0.8072.'
+  protocol_id: null
+  metric: f1
+  value: 80.72
+  source: Table 3
+  checked: false
+- dataset: IC15-Detection
+  method: EAST + PVANET2x RBOX
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2013. Single scale. PVANET2x, backbone pretrained on ImageNet, 1280 x 720, rotated boxes. Printed as 0.7820.'
+  protocol_id: null
+  metric: f1
+  value: 78.2
+  source: Table 3
+  checked: false
+- dataset: IC15-Detection
+  method: EAST + PVANET2x QUAD
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2013. Single scale. PVANET2x, backbone pretrained on ImageNet, 1280 x 720, quadrangles. Printed as 0.7707.'
+  protocol_id: null
+  metric: f1
+  value: 77.07
+  source: Table 3
+  checked: false
+- dataset: IC15-Detection
+  method: EAST + VGG16 RBOX
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2013. Single scale. VGG16, backbone pretrained on ImageNet, 1280 x 720, rotated boxes. Printed as 0.7641.'
+  protocol_id: null
+  metric: f1
+  value: 76.41
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Table 3 has seven variants, written as Ours with the base network and the output geometry; the four best are recorded, and PVANET RBOX, PVANET QUAD and VGG16 QUAD are left out. The training adds the 229 training images of ICDAR 2013. Also reported and not recorded: COCO-Text, MSRA-TD500 and ICDAR 2013.'

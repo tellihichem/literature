@@ -1,0 +1,66 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'CT-Net: Arbitrary-Shaped Text Detection via Contour Transformer'
+  authors:
+  - Zhiwen Shao
+  - Yuchen Su
+  - Yong Zhou
+  - Fanrong Meng
+  - Hancheng Zhu
+  - Bing Liu
+  - Rui Yao
+  year: 2024
+  venue: IEEE Transactions on Circuits and Systems for Video Technology
+  doi: 10.1109/tcsvt.2023.3299087
+  arxiv: '2307.13310'
+method: CT-Net
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: CTW1500-Detection
+  protocol_stated: Matching not stated. No extra data. Test scale not stated. ResNet50 backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: f1
+  value: 85.2
+  source: Table VI
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet50 backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 86.1
+  source: Table VI
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: Matching not stated. No extra data. Test scale not stated. ResNet50 backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: f1
+  value: 86.3
+  source: Table VI
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet50 backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 87.8
+  source: Table VI
+  checked: false
+- dataset: IC15-Detection
+  protocol_stated: IoU 0.5. No extra data. Test scale not stated. ResNet50 backbone pretrained on ImageNet. The paper writes standard evaluation metric.
+  protocol_id: null
+  metric: f1
+  value: 86.8
+  source: Table VII
+  checked: false
+- dataset: IC15-Detection
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Test scale not stated. ResNet50 backbone pretrained on ImageNet. The paper writes standard evaluation metric.'
+  protocol_id: null
+  metric: f1
+  value: 88.6
+  source: Table VII
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: MSRA-TD500 (Table VII) and the ablations on CTW1500 and Total-Text (Tables I to V). The image sizes that the paper gives belong to the random scaling in training; no size of the test images is printed.'

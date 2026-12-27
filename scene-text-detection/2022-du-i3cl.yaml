@@ -1,0 +1,54 @@
+schema: literature/1
+paper:
+  type: method
+  title: I3CL:Intra- and Inter-Instance Collaborative Learning for Arbitrary-shaped Scene Text Detection
+  authors:
+  - Bo Du
+  - Jian Ye
+  - Jing Zhang
+  - Juhua Liu
+  - Dacheng Tao
+  year: 2022
+  venue: International Journal of Computer Vision
+  doi: 10.1007/s11263-022-01616-6
+  arxiv: '2108.01343'
+method: I3CL
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/ViTAE-Transformer/ViTAE-Transformer-Scene-Text-Detection
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: I3CL
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with FPN, short side 1000, long side at most 1875.'
+  protocol_id: null
+  metric: f1
+  value: 86.3
+  source: Table 7
+  checked: false
+- dataset: Total-Text-Detection
+  method: I3CL + SSL
+  protocol_stated: 'Matching not stated. Extra data: SynthText and CTW-1500 without labels. Single scale. ResNet-50 with FPN, short side 1000, long side at most 1875.'
+  protocol_id: null
+  metric: f1
+  value: 86.9
+  source: Table 7
+  checked: false
+- dataset: CTW1500-Detection
+  method: I3CL
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with FPN, short side 1000, long side at most 1800.'
+  protocol_id: null
+  metric: f1
+  value: 85.9
+  source: Table 8
+  checked: false
+- dataset: CTW1500-Detection
+  method: I3CL + SSL
+  protocol_stated: 'Matching not stated. Extra data: SynthText and Total-Text without labels. Single scale. ResNet-50 with FPN, short side 1000, long side at most 1800.'
+  protocol_id: null
+  metric: f1
+  value: 86.5
+  source: Table 8
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the results on ICDAR 2019 ArT, the ablation rows and the results on subsets of difficult images. SSL is a further fine-tuning in which Total-Text and CTW-1500 serve as unlabeled data for each other, on top of the training with the full labels. The abstract gives 86.4 for CTW-1500, Table 8 gives 86.5.'

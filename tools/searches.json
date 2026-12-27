@@ -159,6 +159,10 @@
     "query": "cat:cs.CV AND (ti:\"scene text recognition\" OR abs:\"scene text recognition\") AND (abs:IIIT5K OR abs:IIIT OR abs:SVT OR abs:ICDAR OR abs:CUTE OR abs:Union14M)",
     "words": ["scene text recognition", "text recognition", "text recognizer"]
   },
+  "scene-text-detection": {
+    "query": "cat:cs.CV AND (ti:\"text detection\" OR ti:\"text detector\" OR ti:\"text spotting\" OR abs:\"scene text detection\") AND (abs:ICDAR OR abs:\"Total-Text\" OR abs:CTW1500)",
+    "words": ["text detect", "text spotting"]
+  },
   "monocular-depth-estimation": {
     "query": "cat:cs.CV AND (ti:\"depth estimation\" OR ti:\"depth prediction\" OR abs:\"monocular depth estimation\") AND (abs:monocular OR abs:\"single image\") AND (abs:KITTI OR abs:NYU OR abs:NYUv2)",
     "words": ["monocular depth", "depth estimation", "depth prediction", "single image depth"]

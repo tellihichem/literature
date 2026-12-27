@@ -1,0 +1,80 @@
+schema: literature/1
+paper:
+  type: method
+  title: Real-time Scene Text Detection with Differentiable Binarization
+  authors:
+  - Minghui Liao
+  - Zhaoyi Wan
+  - Cong Yao
+  - Kai Chen
+  - Xiang Bai
+  year: 2020
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v34i07.6812
+  arxiv: '1911.08947'
+method: DB
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/MhLiao/DB
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: DB-ResNet-18 (800)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with deformable convolutions, height 800.'
+  protocol_id: null
+  metric: f1
+  value: 82.8
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: DB-ResNet-50 (800)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with deformable convolutions, height 800.'
+  protocol_id: null
+  metric: f1
+  value: 84.7
+  source: Table 3
+  checked: false
+- dataset: CTW1500-Detection
+  method: DB-ResNet-18 (1024)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with deformable convolutions, height 1024.'
+  protocol_id: null
+  metric: f1
+  value: 81.0
+  source: Table 4
+  checked: false
+  notes: The row is labelled Ours-ResNet18 (1024) in the table.
+- dataset: CTW1500-Detection
+  method: DB-ResNet-50 (1024)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with deformable convolutions, height 1024.'
+  protocol_id: null
+  metric: f1
+  value: 83.4
+  source: Table 4
+  checked: false
+  notes: The row is labelled Ours-ResNet50 (1024) in the table.
+- dataset: IC15-Detection
+  method: DB-ResNet-18 (736)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with deformable convolutions, height 736.'
+  protocol_id: null
+  metric: f1
+  value: 82.3
+  source: Table 5
+  checked: false
+- dataset: IC15-Detection
+  method: DB-ResNet-50 (736)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with deformable convolutions, height 736.'
+  protocol_id: null
+  metric: f1
+  value: 85.4
+  source: Table 5
+  checked: false
+- dataset: IC15-Detection
+  method: DB-ResNet-50 (1152)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with deformable convolutions, height 1152.'
+  protocol_id: null
+  metric: f1
+  value: 87.3
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v2. All rows of the method in the three comparison tables are recorded. Also reported and not recorded: MSRA-TD500, ICDAR 2017 MLT, speed, and the ablation rows without the binarization module or without deformable convolutions.'

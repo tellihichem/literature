@@ -1,0 +1,63 @@
+schema: literature/1
+paper:
+  type: method
+  title: Towards Unified Scene Text Spotting based on Sequence Generation
+  authors:
+  - Taeho Kil
+  - Seonghyeon Kim
+  - Sukmin Seo
+  - Yoonsik Kim
+  - Daehee Kim
+  year: 2023
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52729.2023.01461
+  arxiv: '2304.03435'
+  coverage: partial
+method: UNITS
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/clovaai/units
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: UNITSShared
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2013, MLT 2019, Total-Text, TextOCR and HierText. Single scale. Swin-B, backbone pretrained on ImageNet 22k, long side 1920, quadrilaterals, with the recognition task, one model for all benchmarks.'
+  protocol_id: null
+  metric: f1
+  value: 92.0
+  source: Table 1
+  checked: false
+- dataset: IC15-Detection
+  method: UNITS
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2013, MLT 2019, Total-Text, TextOCR and HierText. Single scale. Swin-B, backbone pretrained on ImageNet 22k, long side 1920, quadrilaterals, with the recognition task, fine-tuned on ICDAR 2015.'
+  protocol_id: null
+  metric: f1
+  value: 92.5
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: UNITSShared
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2013, ICDAR 2015, MLT 2019, TextOCR and HierText. Single scale. Swin-B, backbone pretrained on ImageNet 22k, long side 1920, 16-point polygons, with the recognition task, one model for all benchmarks.'
+  protocol_id: null
+  metric: f1
+  value: 88.4
+  source: Table 2
+  checked: false
+- dataset: Total-Text-Detection
+  method: UNITS
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2013, ICDAR 2015, MLT 2019, TextOCR and HierText. Single scale. Swin-B, backbone pretrained on ImageNet 22k, long side 1920, 16-point polygons, with the recognition task, fine-tuned on Total-Text.'
+  protocol_id: null
+  metric: f1
+  value: 89.8
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: UNITS
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2013, ICDAR 2015, MLT 2019, Total-Text, TextOCR and HierText. Test scale not stated. Swin-B, backbone pretrained on ImageNet 22k, 16-point polygons, with the recognition task, fine-tuned on CTW1500.'
+  protocol_id: null
+  metric: f1
+  value: 88.6
+  source: Table A3
+  checked: false
+notes: 'Read arXiv v1. The paper is about text spotting; only the detection columns are recorded. Also reported and not recorded: the end-to-end and word spotting results on ICDAR 2015, Total-Text and CTW1500, the results on ICDAR 2013, Rotated ICDAR 2013 and TextOCR, and the ablation tables. For the shared model, 40% of the training annotations are converted at random into boxes or central points.'

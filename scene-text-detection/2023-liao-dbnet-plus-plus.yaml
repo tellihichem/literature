@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: Real-Time Scene Text Detection with Differentiable Binarization and Adaptive Scale Fusion
+  authors:
+  - Minghui Liao
+  - Zhisheng Zou
+  - Zhaoyi Wan
+  - Cong Yao
+  - Xiang Bai
+  year: 2023
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2022.3155612
+  arxiv: '2202.10304'
+method: DBNet++
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: DBNet++ (ResNet-18) (736)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with deformable convolutions, height of the test image 736.'
+  protocol_id: null
+  metric: f1
+  value: 83.1
+  source: Table 7
+  checked: false
+- dataset: IC15-Detection
+  method: DBNet++ (ResNet-50) (1152)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with deformable convolutions, height of the test image 1152.'
+  protocol_id: null
+  metric: f1
+  value: 87.3
+  source: Table 7
+  checked: false
+- dataset: Total-Text-Detection
+  method: DBNet++ (ResNet-18) (800)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with deformable convolutions, height of the test image 800.'
+  protocol_id: null
+  metric: f1
+  value: 83.3
+  source: Table 5
+  checked: false
+- dataset: Total-Text-Detection
+  method: DBNet++ (ResNet-50) (800)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with deformable convolutions, height of the test image 800.'
+  protocol_id: null
+  metric: f1
+  value: 86.0
+  source: Table 5
+  checked: false
+- dataset: CTW1500-Detection
+  method: DBNet++ (ResNet-18) (1024)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with deformable convolutions, height of the test image 1024.'
+  protocol_id: null
+  metric: f1
+  value: 83.9
+  source: Table 6
+  checked: false
+- dataset: CTW1500-Detection
+  method: DBNet++ (ResNet-18) (800)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with deformable convolutions, height of the test image 800.'
+  protocol_id: null
+  metric: f1
+  value: 82.6
+  source: Table 6
+  checked: false
+- dataset: CTW1500-Detection
+  method: DBNet++ (ResNet-50) (1024)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with deformable convolutions, height of the test image 1024.'
+  protocol_id: null
+  metric: f1
+  value: 85.1
+  source: Table 6
+  checked: false
+- dataset: CTW1500-Detection
+  method: DBNet++ (ResNet-50) (800)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with deformable convolutions, height of the test image 800.'
+  protocol_id: null
+  metric: f1
+  value: 85.3
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: MSRA-TD500, MLT-2017, MLT-2019, the speed, the ablations, and the rows of DBNet, which the paper cites from its conference version. On CTW1500 the ablation tables give 85.3 for ResNet-50 at 21 FPS, while Table 6 gives 85.3 at 26 FPS for height 800 and 85.1 at 21 FPS for height 1024. The text names a ResNet-50 model with height 736 on ICDAR 2015 that Table 7 does not list.'

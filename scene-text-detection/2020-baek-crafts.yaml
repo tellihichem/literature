@@ -1,0 +1,39 @@
+schema: literature/1
+paper:
+  type: method
+  title: Character Region Attention For Text Spotting
+  authors:
+  - Youngmin Baek
+  - Seung Shin
+  - Jeonghun Baek
+  - Sungrae Park
+  - Junyeop Lee
+  - Daehyun Nam
+  - Hwalsuk Lee
+  year: 2020
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-58526-6_30
+  arxiv: '2007.09629'
+  coverage: partial
+method: CRAFTS
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText, IC13 and IC19-MLT. Single scale. ResNet-50, 2560 x 1440, with the recognition branch, evaluated with the IoU metric.'
+  protocol_id: null
+  metric: f1
+  value: 87.1
+  source: Table 2
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: 'DetEval. Extra data: SynthText, IC13 and IC19-MLT. Single scale. ResNet-50, long side 1920, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 87.4
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. The paper is on text spotting; the values are those of its detection columns. Also reported and not recorded: the detection on ICDAR 2013 and ICDAR 2019 MLT, and the end-to-end results. The detector learns the character regions from pseudo labels that are made from the word labels.'

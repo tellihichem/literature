@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: Character Region Awareness for Text Detection
+  authors:
+  - Youngmin Baek
+  - Bado Lee
+  - Dongyoon Han
+  - Sangdoo Yun
+  - Hwalsuk Lee
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00959
+  arxiv: '1904.01941'
+method: CRAFT
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. VGG-16 with batch normalization, long side 2240, the paper writes word-level IoU without the threshold.'
+  protocol_id: null
+  metric: f1
+  value: 86.9
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText, ICDAR 2013 and ICDAR 2017. Single scale. VGG-16 with batch normalization, long side 1024, with LinkRefiner.'
+  protocol_id: null
+  metric: f1
+  value: 83.5
+  source: Table 2
+  checked: false
+  notes: Only the LinkRefiner is trained on the CTW-1500 training set; the CRAFT network stays frozen.
+notes: 'Read arXiv v1. The H-mean of 83.6 on Total-Text (Table 2) is not recorded, because the model is trained on SynthText, ICDAR 2013 and ICDAR 2017 and is not fine-tuned on Total-Text. Also reported and not recorded: ICDAR 2013, ICDAR 2017 and MSRA-TD500. The training on ICDAR 2015 uses the word boxes and the length of the transcriptions to make character labels.'

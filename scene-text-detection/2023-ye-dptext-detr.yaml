@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'DPText-DETR: Towards Better Scene Text Detection with Dynamic Points in Transformer'
+  authors:
+  - Maoyuan Ye
+  - Jing Zhang
+  - Shanshan Zhao
+  - Juhua Liu
+  - Bo Du
+  - Dacheng Tao
+  year: 2023
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v37i3.25430
+  arxiv: '2207.04491'
+method: DPText-DETR
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/ymy-k/DPText-DETR
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText 150K and MLT. Test scale not stated. ResNet-50, MLT cited as the 2019 edition.'
+  protocol_id: null
+  metric: f1
+  value: 89.0
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText 150K, MLT and Total-Text. Test scale not stated. ResNet-50, MLT cited as the 2019 edition.'
+  protocol_id: null
+  metric: f1
+  value: 88.8
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: ICDAR 2019 ArT, the rotated Total-Text test set, the new Inverse-Text test set, and ablations on Total-Text without pretraining (best F-measure 86.79 in Table 2). The detection results of other spotters retrained by the authors are on Inverse-Text only.'

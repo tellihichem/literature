@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ReLaText: Exploiting Visual Relationships for Arbitrary-Shaped Scene Text Detection with Graph Convolutional Networks'
+  authors:
+  - Chixiang Ma
+  - Lei Sun
+  - Zhuoyao Zhong
+  - Qiang Huo
+  year: 2021
+  venue: Pattern Recognition
+  doi: 10.1016/j.patcog.2020.107684
+  arxiv: '2003.06999'
+method: ReLaText
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50, backbone pretrained on ImageNet, long side 1000.'
+  protocol_id: null
+  metric: f1
+  value: 84.0
+  source: Table 3
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50, backbone pretrained on ImageNet, long side 800.'
+  protocol_id: null
+  metric: f1
+  value: 84.8
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: the results on RCTW-17, MSRA-TD500 and DAST1500, and the ablation tables. Tables 3 and 4 also test the same model at the image sizes of other methods, with an F-measure not above the recorded one; these values are left out.'

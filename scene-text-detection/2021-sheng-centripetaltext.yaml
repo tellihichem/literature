@@ -1,0 +1,84 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'CentripetalText: An Efficient Text Instance Representation for Scene Text Detection'
+  authors:
+  - Tao Sheng
+  - Jie Chen
+  - Zhouhui Lian
+  year: 2021
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  doi: null
+  arxiv: '2107.05945'
+method: CentripetalText
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/shengtao96/CentripetalText
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: CT-640
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with FPEM, backbone pretrained on ImageNet, short side 640.'
+  protocol_id: null
+  metric: f1
+  value: 86.3
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: CT-512
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with FPEM, backbone pretrained on ImageNet, short side 512.'
+  protocol_id: null
+  metric: f1
+  value: 85.6
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: CT-640
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18 with FPEM, backbone pretrained on ImageNet, short side 640.
+  protocol_id: null
+  metric: f1
+  value: 84.9
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: CT-512
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18 with FPEM, backbone pretrained on ImageNet, short side 512.
+  protocol_id: null
+  metric: f1
+  value: 84.2
+  source: Table 3
+  checked: false
+- dataset: CTW1500-Detection
+  method: CT-640
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with FPEM, backbone pretrained on ImageNet, short side 640.'
+  protocol_id: null
+  metric: f1
+  value: 83.9
+  source: Table 3
+  checked: false
+- dataset: CTW1500-Detection
+  method: CT-512
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 with FPEM, backbone pretrained on ImageNet, short side 512.'
+  protocol_id: null
+  metric: f1
+  value: 83.2
+  source: Table 3
+  checked: false
+- dataset: CTW1500-Detection
+  method: CT-640
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18 with FPEM, backbone pretrained on ImageNet, short side 640.
+  protocol_id: null
+  metric: f1
+  value: 82.2
+  source: Table 3
+  checked: false
+- dataset: CTW1500-Detection
+  method: CT-512
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18 with FPEM, backbone pretrained on ImageNet, short side 512.
+  protocol_id: null
+  metric: f1
+  value: 81.7
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v3. Table 3 has six rows of the method for each dataset; the two CT-320 rows, without and with SynthText, are left out because of the limit of four. Also reported and not recorded: MSRA-TD500, the ablations with a ResNet-50 backbone, and the end-to-end results of Mask TextSpotter v3 with the proposal network of the paper on Total-Text and Rotated ICDAR 2013. There is no result on ICDAR 2015.'

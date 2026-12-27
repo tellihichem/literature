@@ -1,0 +1,69 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'SRFormer: Text Detection Transformer with Incorporated Segmentation and Regression'
+  authors:
+  - Qingwen Bu
+  - Sungrae Park
+  - Minsoo Khang
+  - Yichuan Cheng
+  year: 2024
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v38i2.27844
+  arxiv: '2308.10531'
+method: SRFormer
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/retsuh-bqw/SRFormer-Text-Det
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: SRFormer (#1Seg)
+  protocol_stated: 'Matching not stated. Extra data: SynthText150K and MLT17. Single scale. ResNet-50, deformable transformer encoder, shorter side 1000 and longer side within 1800.'
+  protocol_id: null
+  metric: f1
+  value: 89.3
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: SRFormer (#2Seg)
+  protocol_stated: 'Matching not stated. Extra data: SynthText150K and MLT17. Single scale. ResNet-50, deformable transformer encoder, shorter side 1000 and longer side within 1800.'
+  protocol_id: null
+  metric: f1
+  value: 90.0
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: SRFormer (#3Seg)
+  protocol_stated: 'Matching not stated. Extra data: SynthText150K and MLT17. Single scale. ResNet-50, deformable transformer encoder, shorter side 1000 and longer side within 1800.'
+  protocol_id: null
+  metric: f1
+  value: 89.7
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: SRFormer (#1Seg)
+  protocol_stated: 'Matching not stated. Extra data: SynthText150K, MLT17 and TotalText. Single scale. ResNet-50, deformable transformer encoder, shorter side 1000 and longer side within 1800.'
+  protocol_id: null
+  metric: f1
+  value: 89.6
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: SRFormer (#2Seg)
+  protocol_stated: 'Matching not stated. Extra data: SynthText150K, MLT17 and TotalText. Single scale. ResNet-50, deformable transformer encoder, shorter side 1000 and longer side within 1800.'
+  protocol_id: null
+  metric: f1
+  value: 89.5
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: SRFormer (#3Seg)
+  protocol_stated: 'Matching not stated. Extra data: SynthText150K, MLT17 and TotalText. Single scale. ResNet-50, deformable transformer encoder, shorter side 1000 and longer side within 1800.'
+  protocol_id: null
+  metric: f1
+  value: 89.6
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. #Seg is the number of decoder layers with segmentation. Also reported and not recorded: ICDAR19-ArT, a rotated Total-Text test set, training with 10% and 50% of Total-Text, tests across datasets with MLT17, and ablation rows without pretraining. LSVT is added to the pretraining only for ICDAR19-ArT.'

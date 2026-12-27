@@ -1,0 +1,32 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'R2CNN: Rotational Region CNN for Orientation Robust Scene Text Detection'
+  authors:
+  - Yingying Jiang
+  - Xiangyu Zhu
+  - Xiaobing Wang
+  - Shuli Yang
+  - Wei Li
+  - Hua Wang
+  - Pei Fu
+  - Zhenbo Luo
+  year: 2017
+  venue: null
+  doi: null
+  arxiv: '1706.09579'
+method: R2CNN
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'IoU 0.5. Extra data: 2000 focused scene text images collected by the authors. Multi-scale test. VGG16 backbone pretrained on ImageNet, short sides 720 and 1200, inclined boxes, results from the competition website.'
+  protocol_id: null
+  metric: f1
+  value: 82.54
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The comparison table holds one row, the version R2CNN-5 with inclined NMS and two test scales. Also reported and not recorded: the other versions and the single-scale tests of Table 1 (75.34 for R2CNN-5 with inclined NMS at a short side of 720), and ICDAR 2013. The authors say that their additional images do not raise the result on ICDAR 2015.'

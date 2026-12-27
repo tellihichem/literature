@@ -1,0 +1,48 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'IncepText: A New Inception-Text Module with Deformable PSROI Pooling for Multi-Oriented Scene Text Detection'
+  authors:
+  - Qiangpeng Yang
+  - Mengli Cheng
+  - Wenmeng Zhou
+  - Yan Chen
+  - Minghui Qiu
+  - Wei Lin
+  - Wei Chu
+  year: 2018
+  venue: International Joint Conference on Artificial Intelligence (IJCAI)
+  doi: 10.24963/ijcai.2018/149
+  arxiv: '1805.01167'
+method: IncepText
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: IncepText
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50, deformable PSROI pooling, short side 960. Printed as 0.853.
+  protocol_id: null
+  metric: f1
+  value: 85.3
+  source: Table 2
+  checked: false
+- dataset: IC15-Detection
+  method: IncepText MS
+  protocol_stated: Matching not stated. No extra data. Multi-scale test. ResNet-50, deformable PSROI pooling, short side 960 and 1120. Printed as 0.868.
+  protocol_id: null
+  metric: f1
+  value: 86.8
+  source: Table 2
+  checked: false
+- dataset: IC15-Detection
+  method: IncepText ensemble
+  protocol_stated: IoU 0.5. No extra data. Test scale not stated. Value of the official ICDAR 2015 leaderboard, as the paper says. Ensemble of 5 networks with ResNet101, ResNet50 and VGG backbones. Printed as 0.905.
+  protocol_id: null
+  metric: f1
+  value: 90.5
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. All three rows of the method in the comparison table of ICDAR 2015 are recorded. Also reported and not recorded: RCTW-17, MSRA-TD500, and the ablation rows without the proposed modules. The paper says that the method is available as an API of a commercial product, and it prints no code link.'

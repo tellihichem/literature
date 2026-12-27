@@ -1,0 +1,97 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TPSNet: Reverse Thinking of Thin Plate Splines for Arbitrary Shape Scene Text Representation'
+  authors:
+  - Wei Wang
+  - Yu Zhou
+  - Jiahao Lv
+  - Dayan Wu
+  - Guoqing Zhao
+  - Ning Jiang
+  - Weiping Wang
+  year: 2022
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3503161.3547882
+  arxiv: '2110.12826'
+  coverage: partial
+method: TPSNet
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: TPSNet
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50 with deformable convolutions, backbone pretrained on ImageNet, short side 1080, detection only.
+  protocol_id: null
+  metric: f1
+  value: 87.7
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: TPSNet
+  protocol_stated: 'Matching not stated. Extra data: SynthText-150K. Single scale. ResNet-50 with deformable convolutions, backbone pretrained on ImageNet, short side 1080, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 88.6
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: TPSNet*
+  protocol_stated: 'Matching not stated. Extra data: SynthText-150K and MLT17 (English only). Single scale. ResNet-50 with deformable convolutions, backbone pretrained on ImageNet, short side 1080, trained end-to-end with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 89.1
+  source: Table 4
+  checked: false
+- dataset: Total-Text-Detection
+  method: TPSNet
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50 with deformable convolutions, backbone pretrained on ImageNet, short side 736, detection only.
+  protocol_id: null
+  metric: f1
+  value: 86.6
+  source: Table 4
+  checked: false
+- dataset: Total-Text-Detection
+  method: TPSNet
+  protocol_stated: 'Matching not stated. Extra data: SynthText-150K. Single scale. ResNet-50 with deformable convolutions, backbone pretrained on ImageNet, short side 736, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 88.1
+  source: Table 4
+  checked: false
+- dataset: Total-Text-Detection
+  method: TPSNet*
+  protocol_stated: 'Matching not stated. Extra data: SynthText-150K and MLT17 (English only). Single scale. ResNet-50 with deformable convolutions, backbone pretrained on ImageNet, short side 736, trained end-to-end with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 88.5
+  source: Table 4
+  checked: false
+- dataset: CTW1500-Detection
+  method: TPSNet
+  protocol_stated: IoU 0.5. No extra data. Single scale. ResNet-50 with deformable convolutions, backbone pretrained on ImageNet, short side 736, detection only.
+  protocol_id: null
+  metric: f1
+  value: 85.9
+  source: Table 4
+  checked: false
+- dataset: CTW1500-Detection
+  method: TPSNet
+  protocol_stated: 'IoU 0.5. Extra data: SynthText-150K. Single scale. ResNet-50 with deformable convolutions, backbone pretrained on ImageNet, short side 736, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 86.4
+  source: Table 4
+  checked: false
+- dataset: CTW1500-Detection
+  method: TPSNet*
+  protocol_stated: 'IoU 0.5. Extra data: SynthText-150K and MLT17 (English only). Single scale. ResNet-50 with deformable convolutions, backbone pretrained on ImageNet, short side 736, trained end-to-end with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 87.5
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. The detection part is recorded (Section 4.4, Table 4); the text spotting part is not. Also reported and not recorded: the end-to-end results on Total-Text and CTW1500, the detection on ArT, the TIoU values and the F-measure at IoU 0.7 on CTW1500, and the ablation tables. The asterisk means end-to-end spotting training in Table 4 and multi-scale test in Table 6.'

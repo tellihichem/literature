@@ -1,0 +1,73 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MixNet: Toward Accurate Detection of Challenging Scene Text in the Wild'
+  authors:
+  - Yu-Xiang Zeng
+  - Jun-Wei Hsieh
+  - Xin Li
+  - Ming-Ching Chang
+  year: 2023
+  venue: null
+  doi: null
+  arxiv: '2308.12817'
+method: MixNet
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: MixNet (FSNet_S)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. FSNet_S backbone.'
+  protocol_id: null
+  metric: f1
+  value: 89.2
+  source: Table 7
+  checked: false
+- dataset: Total-Text-Detection
+  method: MixNet (FSNet_M)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. FSNet_M backbone.'
+  protocol_id: null
+  metric: f1
+  value: 90.5
+  source: Table 7
+  checked: false
+- dataset: CTW1500-Detection
+  method: MixNet (FSNet_S)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. FSNet_S backbone.'
+  protocol_id: null
+  metric: f1
+  value: 86.0
+  source: Table 4 (supplement, page 10)
+  checked: false
+  notes: Table 4 of the supplement; Table 5 gives another value for the same model with the score program of DPText-DETR.
+- dataset: CTW1500-Detection
+  method: MixNet (FSNet_M)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. FSNet_M backbone.'
+  protocol_id: null
+  metric: f1
+  value: 87.5
+  source: Table 4 (supplement, page 10)
+  checked: false
+  notes: Table 4 of the supplement; Table 5 gives another value for the same model with the score program of DPText-DETR.
+- dataset: CTW1500-Detection
+  method: MixNet (FSNet_S)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. FSNet_S backbone, score program of DPText-DETR.'
+  protocol_id: null
+  metric: f1
+  value: 88.2
+  source: Table 5 (supplement, page 10)
+  checked: false
+  notes: Table 5 of the supplement, with the score program of DPText-DETR; Table 4 gives another value for the same model without it.
+- dataset: CTW1500-Detection
+  method: MixNet (FSNet_M)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. FSNet_M backbone, score program of DPText-DETR.'
+  protocol_id: null
+  metric: f1
+  value: 89.8
+  source: Table 5 (supplement, page 10)
+  checked: false
+  notes: Table 5 of the supplement, with the score program of DPText-DETR; Table 4 gives another value for the same model without it.
+notes: 'Read arXiv v2. Also reported and not recorded: MSRA-TD500, ICDAR 2019 ArT, a test with impulse noise, and ablations on Total-Text (without pretraining, other backbones, the FSNet backbone inside PAN, DB and FAST). On CTW1500 the supplement prints two values for each model because the authors found that the score program of DPText-DETR differs from the official one.'

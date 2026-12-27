@@ -1,0 +1,26 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Deep Matching Prior Network: Toward Tighter Multi-oriented Text Detection'
+  authors:
+  - Yuliang Liu
+  - Lianwen Jin
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.368
+  arxiv: '1703.01425'
+method: DMPNet
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: IoU 0.5. No extra data. Single scale. VGG-16, 800 x 800, the paper names the online evaluation system of the competition.
+  protocol_id: null
+  metric: f1
+  value: 70.64
+  source: Table 2
+  checked: false
+notes: Read arXiv v1. ICDAR 2015 is the only dataset of the paper. The authors changed some rectangular training labels to quadrilaterals. The baseline (SSD with VGG) of Table 2 is not recorded.

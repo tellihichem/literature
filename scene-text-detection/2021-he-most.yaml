@@ -1,0 +1,33 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MOST: A Multi-Oriented Scene Text Detector with Localization Refinement'
+  authors:
+  - Minghang He
+  - Minghui Liao
+  - Zhibo Yang
+  - Humen Zhong
+  - Jun Tang
+  - Wenqing Cheng
+  - Cong Yao
+  - Yongpan Wang
+  - Xiang Bai
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00870
+  arxiv: '2104.01070'
+method: MOST
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Single scale. ResNet-50, short side 1152.'
+  protocol_id: null
+  metric: f1
+  value: 88.2
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the F-measure at IoU 0.7 on ICDAR 2015 (Table 4), the results on MSRA-TD500, MLT17 and MTWI, the baseline adapted from EAST, and the ablation tables. The paper has no result on Total-Text or CTW1500.'

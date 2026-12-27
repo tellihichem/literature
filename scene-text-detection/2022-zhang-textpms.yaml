@@ -1,0 +1,118 @@
+schema: literature/1
+paper:
+  type: method
+  title: Arbitrary Shape Text Detection via Segmentation with Probability Maps
+  authors:
+  - Shi-Xue Zhang
+  - Xiaobin Zhu
+  - Lei Chen
+  - Jie-Bo Hou
+  - Xu-Cheng Yin
+  year: 2022
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2022.3176122
+  arxiv: '2208.12419'
+method: TextPMs
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/GXYM/TextPMs
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: TextPMs-2s (M+pse)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side at most 1024, short side scaled to 256, progressive scale expansion.'
+  protocol_id: null
+  metric: f1
+  value: 87.37
+  source: Table 2
+  checked: false
+- dataset: Total-Text-Detection
+  method: TextPMs-1s (M+pse)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side at most 1024, short side scaled to 256, progressive scale expansion.'
+  protocol_id: null
+  metric: f1
+  value: 88.58
+  source: Table 2
+  checked: false
+- dataset: Total-Text-Detection
+  method: TextPMs-1s (M+pse, voting filtering)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side at most 1024, short side scaled to 256, progressive scale expansion, voting filtering.'
+  protocol_id: null
+  metric: f1
+  value: 88.72
+  source: Table 2
+  checked: false
+- dataset: Total-Text-Detection
+  method: TextPMs-1s (M+watershed)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side at most 1024, short side scaled to 256, watershed algorithm.'
+  protocol_id: null
+  metric: f1
+  value: 88.79
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: TextPMs-2s (M+pse)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side at most 1024, short side scaled to 512, progressive scale expansion.'
+  protocol_id: null
+  metric: f1
+  value: 84.1
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: TextPMs-1s (M+pse)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side at most 1024, short side scaled to 512, progressive scale expansion.'
+  protocol_id: null
+  metric: f1
+  value: 85.41
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: TextPMs-1s (M+pse, voting filtering)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side at most 1024, short side scaled to 512, progressive scale expansion, voting filtering.'
+  protocol_id: null
+  metric: f1
+  value: 86.09
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: TextPMs-1s (M+watershed)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, long side at most 1024, short side scaled to 512, watershed algorithm.'
+  protocol_id: null
+  metric: f1
+  value: 85.75
+  source: Table 2
+  checked: false
+- dataset: IC15-Detection
+  method: TextPMs-1s (S+pse)
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50, short side 960, progressive scale expansion.'
+  protocol_id: null
+  metric: f1
+  value: 85.66
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: TextPMs-1s (M+pse)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT and ICDAR 2013. Single scale. ResNet-50, short side 960, progressive scale expansion.'
+  protocol_id: null
+  metric: f1
+  value: 87.25
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: TextPMs-1s (M+pse, voting filtering)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT and ICDAR 2013. Single scale. ResNet-50, short side 960, progressive scale expansion, voting filtering.'
+  protocol_id: null
+  metric: f1
+  value: 86.83
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: TextPMs-1s (M+watershed)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT and ICDAR 2013. Single scale. ResNet-50, short side 960, watershed algorithm.'
+  protocol_id: null
+  metric: f1
+  value: 87.35
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. The tables label the rows Ours-1s and Ours-2s, and the name TextPMs is taken from the code link of the paper. The rows with SynthText pretraining on Total-Text (87.22) and CTW1500 (84.06) are left out because of the limit of four variants, and so are the smaller input sizes of the speed table (Table 5). Also reported and not recorded: MSRA-TD500, ICDAR 2017 MLT and speed. The abstract calls 85.75 the best F-measure on CTW1500, while Table 2 and the text give 86.09 with voting filtering.'
