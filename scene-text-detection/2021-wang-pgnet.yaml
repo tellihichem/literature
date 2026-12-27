@@ -1,0 +1,92 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PGNet: Real-time Arbitrarily-Shaped Text Spotting with Point Gathering Network'
+  authors:
+  - Pengfei Wang
+  - Chengquan Zhang
+  - Fei Qi
+  - Shanshan Liu
+  - Xiaoqiang Zhang
+  - Pengyuan Lyu
+  - Junyu Han
+  - Jingtuo Liu
+  - Errui Ding
+  - Guangming Shi
+  year: 2021
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v35i4.16383
+  arxiv: '2104.05458'
+  coverage: partial
+method: PGNet
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: PGNet-A
+  protocol_stated: 'Matching not stated. Extra data: SynthText and ICDAR2017-MLT-Latin. Single scale. ResNet-50, longer side 1536, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 88.1
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: PGNet-A with GRM
+  protocol_stated: 'Matching not stated. Extra data: SynthText and ICDAR2017-MLT-Latin. Single scale. ResNet-50, longer side 1536, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 88.2
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: PGNet-E
+  protocol_stated: 'Matching not stated. Extra data: SynthText and ICDAR2017-MLT-Latin. Single scale. EfficientNet-B0, longer side 1536, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 84.6
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: PGNet-E with GRM
+  protocol_stated: 'Matching not stated. Extra data: SynthText and ICDAR2017-MLT-Latin. Single scale. EfficientNet-B0, longer side 1536, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 84.7
+  source: Table 4
+  checked: false
+- dataset: Total-Text-Detection
+  method: PGNet-A
+  protocol_stated: 'Matching not stated. Extra data: SynthText and partial ICDAR2019 ArT. Single scale. ResNet-50-FPN, longer side 640, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 86.1
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: PGNet-A with GRM
+  protocol_stated: 'Matching not stated. Extra data: SynthText and partial ICDAR2019 ArT. Single scale. ResNet-50-FPN, longer side 640, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 86.1
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: PGNet-E
+  protocol_stated: 'Matching not stated. Extra data: SynthText and partial ICDAR2019 ArT. Single scale. EfficientNet-B0-FPN, longer side 640, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 84.8
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: PGNet-E with GRM
+  protocol_stated: 'Matching not stated. Extra data: SynthText and partial ICDAR2019 ArT. Single scale. EfficientNet-B0-FPN, longer side 640, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 84.8
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v1. The paper is on text spotting; only the detection columns of Tables 3 and 4 are recorded. GRM is a module that refines the recognition and is trained after the detector. Also reported and not recorded: the end-to-end F-measures without a lexicon and with the strong, weak and generic lexicons, and the speed.'

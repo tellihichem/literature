@@ -1,0 +1,103 @@
+schema: literature/1
+paper:
+  type: method
+  title: Efficient and Accurate Arbitrary-Shaped Text Detection with Pixel Aggregation Network
+  authors:
+  - Wenhai Wang
+  - Enze Xie
+  - Xiaoge Song
+  - Yuhang Zang
+  - Wenjia Wang
+  - Tong Lu
+  - Gang Yu
+  - Chunhua Shen
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00853
+  arxiv: '1908.05900'
+method: PAN
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: CTW1500-Detection
+  method: PAN-512
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18 pretrained on ImageNet, short side 512.
+  protocol_id: null
+  metric: f1
+  value: 80.3
+  source: Table 4
+  checked: false
+- dataset: CTW1500-Detection
+  method: PAN-640
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18 pretrained on ImageNet, short side 640.
+  protocol_id: null
+  metric: f1
+  value: 81.0
+  source: Table 4
+  checked: false
+- dataset: CTW1500-Detection
+  method: PAN-512
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 pretrained on ImageNet, short side 512.'
+  protocol_id: null
+  metric: f1
+  value: 83.5
+  source: Table 4
+  checked: false
+- dataset: CTW1500-Detection
+  method: PAN-640
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 pretrained on ImageNet, short side 640.'
+  protocol_id: null
+  metric: f1
+  value: 83.7
+  source: Table 4
+  checked: false
+- dataset: Total-Text-Detection
+  method: PAN-512
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18 pretrained on ImageNet, short side 512.
+  protocol_id: null
+  metric: f1
+  value: 82.4
+  source: Table 5
+  checked: false
+- dataset: Total-Text-Detection
+  method: PAN-640
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18 pretrained on ImageNet, short side 640.
+  protocol_id: null
+  metric: f1
+  value: 83.5
+  source: Table 5
+  checked: false
+- dataset: Total-Text-Detection
+  method: PAN-512
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 pretrained on ImageNet, short side 512.'
+  protocol_id: null
+  metric: f1
+  value: 84.3
+  source: Table 5
+  checked: false
+- dataset: Total-Text-Detection
+  method: PAN-640
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 pretrained on ImageNet, short side 640.'
+  protocol_id: null
+  metric: f1
+  value: 85.0
+  source: Table 5
+  checked: false
+- dataset: IC15-Detection
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18 pretrained on ImageNet, short side 736.
+  protocol_id: null
+  metric: f1
+  value: 80.3
+  source: Table 6
+  checked: false
+- dataset: IC15-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18 pretrained on ImageNet, short side 736.'
+  protocol_id: null
+  metric: f1
+  value: 82.9
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: PAN-320 on CTW1500 and Total-Text, the ablation rows with ResNet-50 and VGG16, the results on MSRA-TD500 and the tests across datasets. For ICDAR 2015 without extra data the text gives 80.4, Table 6 gives 80.3.'

@@ -1,0 +1,48 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'FOTS: Fast Oriented Text Spotting with a Unified Network'
+  authors:
+  - Xuebo Liu
+  - Ding Liang
+  - Shi Yan
+  - Dagui Chen
+  - Yu Qiao
+  - Junjie Yan
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00595
+  arxiv: '1801.01671'
+  coverage: partial
+method: FOTS
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: FOTS
+  protocol_stated: 'Matching not stated. Extra data: Synth800k, ICDAR 2017 MLT and ICDAR 2013. Single scale. ResNet-50, longer side 2240, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 87.99
+  source: Table 2
+  checked: false
+- dataset: IC15-Detection
+  method: FOTS RT
+  protocol_stated: 'Matching not stated. Extra data: Synth800k, ICDAR 2017 MLT and ICDAR 2013. Single scale. ResNet-34, 1280 x 720, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 82.78
+  source: Table 2
+  checked: false
+- dataset: IC15-Detection
+  method: FOTS MS
+  protocol_stated: 'Matching not stated. Extra data: Synth800k, ICDAR 2017 MLT and ICDAR 2013. Multi-scale test. ResNet-50, 3 to 5 scales, with the recognition branch, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 89.84
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The paper is on text spotting; only the detection columns of Table 2 are recorded. Also reported and not recorded: the end-to-end and word spotting F-measures, ICDAR 2013, ICDAR 2017 MLT, and the row Our Detection of Table 2, which is the baseline without the recognition branch.'

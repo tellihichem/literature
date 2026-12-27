@@ -1,0 +1,71 @@
+schema: literature/1
+paper:
+  type: method
+  title: Fourier Contour Embedding for Arbitrary-Shaped Text Detection
+  authors:
+  - Yiqin Zhu
+  - Jianyong Chen
+  - Lingyu Liang
+  - Zhanghui Kuang
+  - Lianwen Jin
+  - Wayne Zhang
+  year: 2021
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr46437.2021.00314
+  arxiv: '2104.10442'
+method: FCENet
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: FCENet†
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50, without deformable convolutions, long side 2020.
+  protocol_id: null
+  metric: f1
+  value: 84.6
+  source: Table 1
+  checked: false
+- dataset: IC15-Detection
+  method: FCENet
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50 with deformable convolutions, long side 2020.
+  protocol_id: null
+  metric: f1
+  value: 86.2
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: FCENet†
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50, without deformable convolutions, short side 960 and long side at most 1280.
+  protocol_id: null
+  metric: f1
+  value: 83.4
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: FCENet
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50 with deformable convolutions, short side 960 and long side at most 1280.
+  protocol_id: null
+  metric: f1
+  value: 85.8
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: FCENet†
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50, without deformable convolutions, short side 640 and long side at most 1280.
+  protocol_id: null
+  metric: f1
+  value: 83.1
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: FCENet
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50 with deformable convolutions, short side 640 and long side at most 1280.
+  protocol_id: null
+  metric: f1
+  value: 85.5
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v2. The dagger marks the model with ResNet50 without deformable convolutions. Also reported and not recorded: training with 50% and 25% of the CTW1500 images, a highly curved subset of CTW1500, and the ablation table. The recall of the dagger row on ICDAR 2015 is printed with a comma (84,2). The matching rule is not named.'

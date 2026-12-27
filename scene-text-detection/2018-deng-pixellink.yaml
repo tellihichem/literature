@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PixelLink: Detecting Scene Text via Instance Segmentation'
+  authors:
+  - Dan Deng
+  - Haifeng Liu
+  - Xuelong Li
+  - Deng Cai
+  year: 2018
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v32i1.12269
+  arxiv: '1801.01315'
+method: PixelLink
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: PixelLink+VGG16 2s
+  protocol_stated: IoU 0.5. No extra data. Single scale. VGG-16 trained from scratch, prediction at conv2_2, 1280 x 768.
+  protocol_id: null
+  metric: f1
+  value: 83.7
+  source: Table 1
+  checked: false
+- dataset: IC15-Detection
+  method: PixelLink+VGG16 4s
+  protocol_stated: IoU 0.5. No extra data. Single scale. VGG-16 trained from scratch, prediction at conv3_3, 1280 x 768.
+  protocol_id: null
+  metric: f1
+  value: 82.3
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. Both models are trained on the training images of ICDAR 2015 only, from a random initialization. Also reported and not recorded: ICDAR 2013, MSRA-TD500, a test on COCO-Text without fine-tuning, and ablations on ICDAR 2015. Total-Text and CTW1500 are not used.'

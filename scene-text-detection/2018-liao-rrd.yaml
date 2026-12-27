@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: Rotation-Sensitive Regression for Oriented Scene Text Detection
+  authors:
+  - Minghui Liao
+  - Zhen Zhu
+  - Baoguang Shi
+  - Gui-song Xia
+  - Xiang Bai
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00619
+  arxiv: '1803.05265'
+method: RRD
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: RRD
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. VGG-16, 1024 x 1024, without the inception block. Printed as 0.822.'
+  protocol_id: null
+  metric: f1
+  value: 82.2
+  source: Table 2
+  checked: false
+- dataset: IC15-Detection
+  method: RRD+MS
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Multi-scale test. VGG-16, scales 384, 768, 1024 and 1536, without the inception block. Printed as 0.838.'
+  protocol_id: null
+  metric: f1
+  value: 83.8
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: RCTW-17, MSRA-TD500, COCO-Text, ICDAR 2013, the ship dataset HRSC2016, and the baselines without the rotation-sensitive features. The link to a code repository in a footnote belongs to a compared method.'

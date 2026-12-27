@@ -1,0 +1,27 @@
+schema: literature/1
+paper:
+  type: method
+  title: Detecting Oriented Text in Natural Images by Linking Segments
+  authors:
+  - Baoguang Shi
+  - Xiang Bai
+  - Serge Belongie
+  year: 2017
+  venue: IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2017.371
+  arxiv: '1703.06520'
+method: SegLink
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Single scale. VGG-16, pretrained backbone, data not named, 1280 x 768.'
+  protocol_id: null
+  metric: f1
+  value: 75.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v3. The model is pretrained on SynthText and fine-tuned on the training images of ICDAR 2015; the result comes from the official submission server. Also reported and not recorded: MSRA-TD500 and ICDAR 2013. Total-Text and CTW1500 are not used.'

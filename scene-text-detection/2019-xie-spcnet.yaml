@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: Scene Text Detection with Supervised Pyramid Context Network
+  authors:
+  - Enze Xie
+  - Yuhang Zang
+  - Shuai Shao
+  - Gang Yu
+  - Cong Yao
+  - Guangyao Li
+  year: 2019
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v33i01.33019038
+  arxiv: '1811.08605'
+method: SPCNET
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'IoU 0.5. Extra data: SynthText and ICDAR 2017 MLT. Single scale. ResNet-50, short edge 848, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 87.2
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText and ICDAR 2017 MLT. Single scale. ResNet-50, short edge 848, backbone pretrained on ImageNet.'
+  protocol_id: null
+  metric: f1
+  value: 82.9
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: ICDAR 2013, ICDAR 2017 MLT (single scale and multi-scale), and the Mask R-CNN baseline of the authors (85.5 on ICDAR 2015 and 81.0 on Total-Text). The model for each dataset starts from the model trained on ICDAR 2017 MLT, which was pretrained on SynthText.'

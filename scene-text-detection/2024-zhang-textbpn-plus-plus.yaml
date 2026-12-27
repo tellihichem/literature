@@ -1,0 +1,85 @@
+schema: literature/1
+paper:
+  type: method
+  title: Arbitrary Shape Text Detection via Boundary Transformer
+  authors:
+  - Shi-Xue Zhang
+  - Chun Yang
+  - Xiaobin Zhu
+  - Xu-Cheng Yin
+  year: 2024
+  venue: IEEE Transactions on Multimedia
+  doi: 10.1109/tmm.2023.3286657
+  arxiv: '2205.05320'
+method: TextBPN++
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/GXYM/TextBPN-Puls-Plus
+weights: https://github.com/GXYM/TextBPN-Puls-Plus
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: TextBPN++ (Res18-4s-1024)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-18, both sides of the test image between 640 and 1024 with the aspect ratio kept, output map at 1/4 of the image.'
+  protocol_id: null
+  metric: f1
+  value: 85.7
+  source: Table VII
+  checked: false
+- dataset: Total-Text-Detection
+  method: TextBPN++ (Res50-1s-1024)
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50, both sides of the test image between 640 and 1024 with the aspect ratio kept, output map at the full size of the image.
+  protocol_id: null
+  metric: f1
+  value: 87.52
+  source: Table VII
+  checked: false
+- dataset: Total-Text-Detection
+  method: TextBPN++ (Res50-1s-1024)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, both sides of the test image between 640 and 1024 with the aspect ratio kept, output map at the full size of the image.'
+  protocol_id: null
+  metric: f1
+  value: 88.46
+  source: Table VII
+  checked: false
+- dataset: Total-Text-Detection
+  method: TextBPN++ (Res50-1s-1024*)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50 with deformable convolutions, both sides of the test image between 640 and 1024 with the aspect ratio kept, output map at the full size of the image.'
+  protocol_id: null
+  metric: f1
+  value: 90.13
+  source: Table VII
+  checked: false
+- dataset: CTW1500-Detection
+  method: TextBPN++ (Res18-4s-1024)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-18, both sides of the test image between 640 and 1024 with the aspect ratio kept, output map at 1/4 of the image.'
+  protocol_id: null
+  metric: f1
+  value: 84.48
+  source: Table VII
+  checked: false
+- dataset: CTW1500-Detection
+  method: TextBPN++ (Res50-1s-1024)
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50, both sides of the test image between 640 and 1024 with the aspect ratio kept, output map at the full size of the image.
+  protocol_id: null
+  metric: f1
+  value: 84.46
+  source: Table VII
+  checked: false
+- dataset: CTW1500-Detection
+  method: TextBPN++ (Res50-1s-1024)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, both sides of the test image between 640 and 1024 with the aspect ratio kept, output map at the full size of the image.'
+  protocol_id: null
+  metric: f1
+  value: 85.5
+  source: Table VII
+  checked: false
+- dataset: CTW1500-Detection
+  method: TextBPN++ (Res50-1s-1024*)
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50 with deformable convolutions, both sides of the test image between 640 and 1024 with the aspect ratio kept, output map at the full size of the image.'
+  protocol_id: null
+  metric: f1
+  value: 86.49
+  source: Table VII
+  checked: false
+notes: 'Read arXiv v4. Also reported and not recorded: MSRA-TD500, ICDAR-ArT, ICDAR 2017 MLT, the speed, and ablations on Total-Text and CTW1500 with other output resolutions, test sizes, iterations and losses. The TextBPN rows of the same table come from the earlier paper of the authors and are not recorded here. The PDF calls the method only Ours; the name TextBPN++ comes from the comment of the arXiv record and from the name of the code repository.'

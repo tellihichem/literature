@@ -1,0 +1,72 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Look More Than Once: An Accurate Detector for Text of Arbitrary Shapes'
+  authors:
+  - Chengquan Zhang
+  - Borong Liang
+  - Zuming Huang
+  - Mengyi En
+  - Junyu Han
+  - Errui Ding
+  - Xinghao Ding
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.01080
+  arxiv: '1904.06535'
+method: LOMO
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: LOMO
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Single scale. ResNet-50 with FPN, long side 1536, evaluation protocol based on the ICDAR 2015 competition.'
+  protocol_id: null
+  metric: f1
+  value: 87.2
+  source: Table 6
+  checked: false
+- dataset: IC15-Detection
+  method: LOMO MS
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Multi-scale test. ResNet-50 with FPN, long sides 1024, 1536 and 2048, evaluation protocol based on the ICDAR 2015 competition.'
+  protocol_id: null
+  metric: f1
+  value: 87.7
+  source: Table 6
+  checked: false
+- dataset: Total-Text-Detection
+  method: LOMO
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with FPN.'
+  protocol_id: null
+  metric: f1
+  value: 81.6
+  source: Table 5
+  checked: false
+- dataset: Total-Text-Detection
+  method: LOMO MS
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Multi-scale test. ResNet-50 with FPN.'
+  protocol_id: null
+  metric: f1
+  value: 83.3
+  source: Table 5
+  checked: false
+- dataset: CTW1500-Detection
+  method: LOMO
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50 with FPN.'
+  protocol_id: null
+  metric: f1
+  value: 78.4
+  source: Table 5
+  checked: false
+- dataset: CTW1500-Detection
+  method: LOMO MS
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Multi-scale test. ResNet-50 with FPN.'
+  protocol_id: null
+  metric: f1
+  value: 80.8
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: ICDAR 2017 RCTW, ICDAR 2017 MLT and ablations on RCTW and CTW1500. The ablation in Table 3 gives a precision of 89.79 on CTW1500 where Table 5 prints 89.2, with the same H-mean after rounding.'

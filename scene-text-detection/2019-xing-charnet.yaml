@@ -1,0 +1,86 @@
+schema: literature/1
+paper:
+  type: method
+  title: Convolutional Character Networks
+  authors:
+  - Linjie Xing
+  - Zhi Tian
+  - Weilin Huang
+  - Matthew R. Scott
+  year: 2019
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv.2019.00922
+  arxiv: '1910.07954'
+  coverage: partial
+method: CharNet
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/MalongTech/research-charnet
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: CharNet H-88 MS
+  protocol_stated: 'Matching not stated. Extra data: Synth800k. Multi-scale test. Hourglass-88, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 91.55
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: CharNet H-88
+  protocol_stated: 'Matching not stated. Extra data: Synth800k. Single scale. Hourglass-88, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 90.97
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: CharNet R-50 MS
+  protocol_stated: 'Matching not stated. Extra data: Synth800k. Multi-scale test. ResNet-50, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 90.16
+  source: Table 4
+  checked: false
+- dataset: IC15-Detection
+  method: CharNet H-57 MS
+  protocol_stated: 'Matching not stated. Extra data: Synth800k. Multi-scale test. Hourglass-57, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 90.06
+  source: Table 4
+  checked: false
+- dataset: Total-Text-Detection
+  method: CharNet H-88 MS
+  protocol_stated: 'Matching not stated. Extra data: Synth800k. Multi-scale test. Hourglass-88, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 86.5
+  source: Table 5
+  checked: false
+- dataset: Total-Text-Detection
+  method: CharNet H-57 MS
+  protocol_stated: 'Matching not stated. Extra data: Synth800k. Multi-scale test. Hourglass-57, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 86.1
+  source: Table 5
+  checked: false
+- dataset: Total-Text-Detection
+  method: CharNet H-88
+  protocol_stated: 'Matching not stated. Extra data: Synth800k. Single scale. Hourglass-88, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 85.6
+  source: Table 5
+  checked: false
+- dataset: Total-Text-Detection
+  method: CharNet H-57
+  protocol_stated: 'Matching not stated. Extra data: Synth800k. Single scale. Hourglass-57, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 84.6
+  source: Table 5
+  checked: false
+notes: 'Read arXiv v1. A text spotting paper: only the F-measure of the detection is recorded. Left out because of the limit of four variants: the single-scale rows with ResNet-50 (89.70) and Hourglass-57 (89.66) on ICDAR 2015. Also reported and not recorded: the detection without the recognition branch (Table 3), models trained on synthetic images only (Table 1), the end-to-end F-measures, and ICDAR 2017 MLT. The size of the test images is not given.'

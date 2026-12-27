@@ -1,0 +1,53 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'LRANet: Towards Accurate and Efficient Scene Text Detection with Low-Rank Approximation Network'
+  authors:
+  - Yuchen Su
+  - Zhineng Chen
+  - Zhiwen Shao
+  - Yuning Du
+  - Zhilong Ji
+  - Jinfeng Bai
+  - Yong Zhou
+  - Yu-Gang Jiang
+  year: 2024
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  doi: 10.1609/aaai.v38i5.28302
+  arxiv: '2306.15142'
+method: LRANet
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/ychensu/LRANet.git
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50 with deformable convolutions, short side 1000, trained from scratch.
+  protocol_id: null
+  metric: f1
+  value: 88.1
+  source: Table 7
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText-150K. Single scale. ResNet-50 with deformable convolutions, short side 1000.'
+  protocol_id: null
+  metric: f1
+  value: 89.0
+  source: Table 7
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-50 with deformable convolutions, short side 704, trained from scratch.
+  protocol_id: null
+  metric: f1
+  value: 86.9
+  source: Table 7
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText-150K. Single scale. ResNet-50 with deformable convolutions, short side 704.'
+  protocol_id: null
+  metric: f1
+  value: 87.4
+  source: Table 7
+  checked: false
+notes: 'Read arXiv v5. Also reported and not recorded: MSRA-TD500, smaller input sizes on both datasets (Table 5, an ablation), and the other ablation rows. The full-size rows of Table 5 agree with Table 7.'

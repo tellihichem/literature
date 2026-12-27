@@ -1,0 +1,19 @@
+schema: literature/1
+paper:
+  type: dataset
+  title: 'Total-Text: A Comprehensive Dataset for Scene Text Detection and Recognition'
+  authors:
+  - Chee Kheng Chng
+  - Chee Seng Chan
+  year: 2017
+  venue: 14th IAPR International Conference on Document Analysis and Recognition (ICDAR)
+  doi: 10.1109/icdar.2017.157
+  arxiv: '1710.10400'
+method: null
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v1. The paper introduces Total-Text and tests one existing network, DeconvNet, on it (Table I: recall 0.33, precision 0.40, F-score 0.36 with a modified DetEval). This value is not recorded, because the only training data that the paper names is COCO-text and not the training set of Total-Text. The other table compares ground truth formats on single images.'

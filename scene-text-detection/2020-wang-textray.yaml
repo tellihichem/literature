@@ -1,0 +1,35 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TextRay: Contour-based Geometric Modeling for Arbitrary-shaped Scene Text Detection'
+  authors:
+  - Fangfang Wang
+  - Yifeng Chen
+  - Fei Wu
+  - Xi Li
+  year: 2020
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3394171.3413819
+  arxiv: '2008.04851'
+method: TextRay
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/LianaWang/TextRay
+weights: null
+tysirai_model: null
+results:
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: ICDAR-ArT. Single scale. ResNet-50, backbone pretrained on ImageNet, maximum size 800 x 640, Chebyshev degree 44, ICDAR-ArT without the test set of CTW1500, the paper writes the standard evaluation metric of the ICDAR challenges.'
+  protocol_id: null
+  metric: f1
+  value: 81.56
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: ICDAR-ArT. Single scale. ResNet-50, backbone pretrained on ImageNet, maximum size 960 x 960, Chebyshev degree 33, ICDAR-ArT without the test set of Total-Text, the paper writes the standard evaluation metric of the ICDAR challenges.'
+  protocol_id: null
+  metric: f1
+  value: 80.59
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the results on ICDAR-ArT and the ablations of Tables 3 and 4, which are trained without pretraining and also contain CTW1500 and Total-Text. The paper has no result on ICDAR 2015.'

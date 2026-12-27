@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: Multi-Oriented Scene Text Detection via Corner Localization and Region Segmentation
+  authors:
+  - Pengyuan Lyu
+  - Cong Yao
+  - Wenhao Wu
+  - Shuicheng Yan
+  - Xiang Bai
+  year: 2018
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2018.00788
+  arxiv: '1802.08948'
+method: Corner Localization and Region Segmentation
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText and ICDAR2013. Single scale. VGG16, pretrained backbone, data not named, 768 x 1280.'
+  protocol_id: null
+  metric: f1
+  value: 80.7
+  source: Table 2
+  checked: false
+- dataset: IC15-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText and ICDAR2013. Multi-scale test. VGG16, pretrained backbone, data not named, 512 x 512, 768 x 768, 768 x 1280 and 1280 x 1280.'
+  protocol_id: null
+  metric: f1
+  value: 84.3
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. The paper gives its method no name; the name here is taken from the title. Also reported and not recorded: the results on ICDAR 2013, MSRA-TD500, ICDAR 2017 MLT and COCO-Text, and the baseline that regresses boxes.'

@@ -1,0 +1,44 @@
+schema: literature/1
+paper:
+  type: method
+  title: Arbitrary Shape Scene Text Detection with Adaptive Text Region Representation
+  authors:
+  - Xiaobing Wang
+  - Yingying Jiang
+  - Zhenbo Luo
+  - Cheng-Lin Liu
+  - Hyunsoo Choi
+  - Sungjin Kim
+  year: 2019
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr.2019.00661
+  arxiv: '1905.05980'
+method: Adaptive text region representation
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: IoU 0.5. No extra data. Single scale. SE-VGG16, backbone pretrained on ImageNet, 1200 x 2000.
+  protocol_id: null
+  metric: f1
+  value: 87.6
+  source: Table 7
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: Matching not stated. No extra data. Single scale. SE-VGG16, backbone pretrained on ImageNet, 720 x 1280.
+  protocol_id: null
+  metric: f1
+  value: 78.5
+  source: Table 5
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: Matching not stated. No extra data. Single scale. SE-VGG16, backbone pretrained on ImageNet, 720 x 1280.
+  protocol_id: null
+  metric: f1
+  value: 80.1
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. The method has no short name in the paper; the tables call it Proposed. One model per dataset, trained with the training images of that dataset only. Also reported and not recorded: ICDAR 2013, MSRA-TD500, and ablations of the backbone and of the text region representation on CTW1500 and ICDAR 2015.'

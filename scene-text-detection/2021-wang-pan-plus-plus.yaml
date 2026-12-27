@@ -1,0 +1,122 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'PAN++: Towards Efficient and Accurate End-to-End Spotting of Arbitrarily-Shaped Text'
+  authors:
+  - Wenhai Wang
+  - Enze Xie
+  - Xiang Li
+  - Xuebo Liu
+  - Ding Liang
+  - Zhibo Yang
+  - Tong Lu
+  - Chunhua Shen
+  year: 2021
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2021.3077555
+  arxiv: '2105.00405'
+  coverage: partial
+method: PAN++
+taxonomy:
+  task: scene-text-detection
+code: https://git.io/PAN
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: 'PAN++ (S: 640)'
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 640, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 85.3
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: 'PAN++ (S: 640)'
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 640, detection only.
+  protocol_id: null
+  metric: f1
+  value: 84.5
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: 'PAN++ (S: 512)'
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 512, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 84.2
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: 'PAN++ (S: 512)'
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 512, detection only.
+  protocol_id: null
+  metric: f1
+  value: 82.8
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: 'PAN++ (S: 640)'
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 640, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 84.0
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: 'PAN++ (S: 512)'
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 512, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 83.5
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: 'PAN++ (S: 640)'
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 640, detection only.
+  protocol_id: null
+  metric: f1
+  value: 83.1
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: 'PAN++ (S: 512)'
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 512, detection only.
+  protocol_id: null
+  metric: f1
+  value: 82.7
+  source: Table 1
+  checked: false
+- dataset: IC15-Detection
+  method: 'PAN++ (ResNet50, S: 896)'
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, backbone pretrained on ImageNet, short side 896, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 87.5
+  source: Table 3
+  checked: false
+- dataset: IC15-Detection
+  method: 'PAN++ (ResNet18, S: 896)'
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 896, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 84.5
+  source: Table 3
+  checked: false
+- dataset: IC15-Detection
+  method: 'PAN++ (ResNet18, S: 736)'
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 736, detection only.'
+  protocol_id: null
+  metric: f1
+  value: 83.1
+  source: Table 3
+  checked: false
+- dataset: IC15-Detection
+  method: 'PAN++ (ResNet18, S: 896)'
+  protocol_stated: Matching not stated. No extra data. Single scale. ResNet-18, backbone pretrained on ImageNet, short side 896, detection only.
+  protocol_id: null
+  metric: f1
+  value: 82.3
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v4. A text spotting paper: only the detection part is recorded, for the models trained without the recognition head. Left out because of the limit of four variants: the short side of 320 on Total-Text and CTW1500, with and without SynthText, and the short side of 736 without extra data on ICDAR 2015. Also reported and not recorded: the detection F-measure of the end-to-end model on Total-Text in the ablation of Table 10 (86.0), the end-to-end F-measures on Total-Text and ICDAR 2015, cross-dataset tests, MSRA-TD500 and RCTW-17.'

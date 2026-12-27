@@ -1,0 +1,94 @@
+schema: literature/1
+paper:
+  type: method
+  title: Kernel Proposal Network for Arbitrary Shape Text Detection
+  authors:
+  - Shi-Xue Zhang
+  - Xiaobin Zhu
+  - Jie-Bo Hou
+  - Chun Yang
+  - Xu-Cheng Yin
+  year: 2023
+  venue: IEEE Transactions on Neural Networks and Learning Systems
+  doi: 10.1109/tnnls.2022.3152596
+  arxiv: '2203.06410'
+method: KPN
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/GXYM/KPN
+weights: https://github.com/GXYM/KPN
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: KPN-640
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, test size range 512 to 640, pretrained backbone, data not named.'
+  protocol_id: null
+  metric: f1
+  value: 85.07
+  source: Table IV
+  checked: false
+- dataset: Total-Text-Detection
+  method: KPN-832
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, test size range 512 to 832, pretrained backbone, data not named.'
+  protocol_id: null
+  metric: f1
+  value: 87.11
+  source: Table IV
+  checked: false
+- dataset: Total-Text-Detection
+  method: KPN MS
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Multi-scale test. ResNet-50, pretrained backbone, data not named.'
+  protocol_id: null
+  metric: f1
+  value: 87.6
+  source: Table IV
+  checked: false
+- dataset: CTW1500-Detection
+  method: KPN-640
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, test size range 512 to 640, pretrained backbone, data not named.'
+  protocol_id: null
+  metric: f1
+  value: 83.44
+  source: Table V
+  checked: false
+- dataset: CTW1500-Detection
+  method: KPN-832
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, test size range 512 to 832, pretrained backbone, data not named.'
+  protocol_id: null
+  metric: f1
+  value: 84.27
+  source: Table V
+  checked: false
+- dataset: CTW1500-Detection
+  method: KPN MS
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Multi-scale test. ResNet-50, pretrained backbone, data not named.'
+  protocol_id: null
+  metric: f1
+  value: 85.22
+  source: Table V
+  checked: false
+- dataset: IC15-Detection
+  method: KPN-1280
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, longest side 1280, pretrained backbone, data not named.'
+  protocol_id: null
+  metric: f1
+  value: 83.61
+  source: Table VI
+  checked: false
+- dataset: IC15-Detection
+  method: KPN-1920
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. ResNet-50, longest side 1920, pretrained backbone, data not named.'
+  protocol_id: null
+  metric: f1
+  value: 86.52
+  source: Table VI
+  checked: false
+- dataset: IC15-Detection
+  method: KPN MS
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Multi-scale test. ResNet-50, pretrained backbone, data not named.'
+  protocol_id: null
+  metric: f1
+  value: 87.4
+  source: Table VI
+  checked: false
+notes: 'Read arXiv v2. All rows of the method in Tables IV, V and VI are recorded. Not recorded: the ablation models that are trained only on Total-Text for 300 epochs (Tables I to III). The scales of the multi-scale test are not given.'

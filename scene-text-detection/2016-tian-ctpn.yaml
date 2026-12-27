@@ -1,0 +1,22 @@
+schema: literature/1
+paper:
+  type: method
+  title: Detecting Text in Natural Image with Connectionist Text Proposal Network
+  authors:
+  - Zhi Tian
+  - Weilin Huang
+  - Tong He
+  - Pan He
+  - Yu Qiao
+  year: 2016
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-319-46484-8_4
+  arxiv: '1609.03605'
+method: CTPN
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results: []
+notes: 'Read arXiv v1. The paper reports detection on ICDAR 2015 (precision 0.74, recall 0.52, F-measure 0.61 in Table 2), which is not recorded because the model is trained on 3,000 images, 229 of ICDAR 2013 and the others collected by the authors, and the training set of ICDAR 2015 is not named among them. Also reported and not recorded: ICDAR 2011, ICDAR 2013, SWT and a multilingual dataset. The paper links a demo and no code.'

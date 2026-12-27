@@ -1,0 +1,111 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ODM: A Text-Image Further Alignment Pre-training Approach for Scene Text Detection and Spotting'
+  authors:
+  - Chen Duan
+  - Pei Fu
+  - Shan Guo
+  - Qianyi Jiang
+  - Xiaoming Wei
+  year: 2024
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  doi: 10.1109/cvpr52733.2024.01476
+  arxiv: '2403.00303'
+  coverage: partial
+method: ODM
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/PriNing/ODM
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: DBNet++ + ODM
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText.'
+  protocol_id: null
+  metric: f1
+  value: 88.81
+  source: Table 1
+  checked: false
+- dataset: IC15-Detection
+  method: PSENet + ODM
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText.'
+  protocol_id: null
+  metric: f1
+  value: 86.9
+  source: Table 2
+  checked: false
+- dataset: IC15-Detection
+  method: ABCNet + ODM
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 87.56
+  source: Table 3
+  checked: false
+- dataset: IC15-Detection
+  method: DeepSolo + ODM
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 88.08
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: FCENet + ODM
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText.'
+  protocol_id: null
+  metric: f1
+  value: 82.32
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: DBNet++ + ODM
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText.'
+  protocol_id: null
+  metric: f1
+  value: 85.03
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  method: PSENet + ODM
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText.'
+  protocol_id: null
+  metric: f1
+  value: 85.94
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: FCENet + ODM
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText.'
+  protocol_id: null
+  metric: f1
+  value: 83.6
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: PSENet + ODM
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText.'
+  protocol_id: null
+  metric: f1
+  value: 85.62
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: ABCNet + ODM
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 85.4
+  source: Table 4
+  checked: false
+- dataset: CTW1500-Detection
+  method: DeepSolo + ODM
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Test scale not stated. ResNet-50, backbone pretrained with ODM on SynthText, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 86.58
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. A pretraining of the backbone for text detection and text spotting; the recorded part is the detection of existing models that start from it. Five models are reported on ICDAR 2015 and on CTW1500, and the lowest one is left out in each case: FCENet + ODM on ICDAR 2015 (86.54) and DBNet++ + ODM on CTW1500 (81.97). Also reported and not recorded: detection on LSVT, the end-to-end results, the ablation tables and the reproduced baselines. The paper compares by IoU following ICDAR 2015 and prints no threshold.'

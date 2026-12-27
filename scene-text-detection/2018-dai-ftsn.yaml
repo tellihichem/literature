@@ -1,0 +1,48 @@
+schema: literature/1
+paper:
+  type: method
+  title: Fused Text Segmentation Networks for Multi-oriented Scene Text Detection
+  authors:
+  - Yuchen Dai
+  - Zheng Huang
+  - Yuting Gao
+  - Youxuan Xu
+  - Kai Chen
+  - Jie Guo
+  - Weidong Qiu
+  year: 2018
+  venue: 24th International Conference on Pattern Recognition (ICPR)
+  doi: 10.1109/icpr.2018.8546066
+  arxiv: '1709.03272'
+method: FTSN
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: FTSN+SNMS
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Single scale. ResNet-101, 848 x 1500, a subset of 160,000 images of SynthText, standard NMS.'
+  protocol_id: null
+  metric: f1
+  value: 83.4
+  source: Table I
+  checked: false
+- dataset: IC15-Detection
+  method: FTSN+MNMS
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Single scale. ResNet-101, 848 x 1500, a subset of 160,000 images of SynthText, Mask-NMS.'
+  protocol_id: null
+  metric: f1
+  value: 84.1
+  source: Table I
+  checked: false
+- dataset: Total-Text-Detection
+  method: FTSN
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Single scale. ResNet-101, 848 x 1500, a subset of 160,000 images of SynthText, IoU between the masks.'
+  protocol_id: null
+  metric: f1
+  value: 81.3
+  source: Table III
+  checked: false
+notes: 'Read arXiv v4. The ICDAR 2015 values come from the official submission server; for Total-Text the paper names an IoU of 0.5 between instance masks. Also reported and not recorded: MSRA-TD500 and the speed. The Total-Text row does not say which NMS is used.'

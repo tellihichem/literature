@@ -1,0 +1,50 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ESTextSpotter: Towards Better Scene Text Spotting with Explicit Synergy in Transformer'
+  authors:
+  - Mingxin Huang
+  - Jiaxin Zhang
+  - Dezhi Peng
+  - Hao Lu
+  - Can Huang
+  - Yuliang Liu
+  - Xiang Bai
+  - Lianwen Jin
+  year: 2023
+  venue: IEEE/CVF International Conference on Computer Vision (ICCV)
+  doi: 10.1109/iccv51070.2023.01786
+  arxiv: '2308.10147'
+  coverage: partial
+method: ESTextSpotter
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/mxin262/ESTextSpotter
+weights: null
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: ESTextSpotter-Polygon
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2017 MLT and ICDAR 2013. Single scale. ResNet-50, short side 1000, long side at most 1824, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 90.0
+  source: Table 1
+  checked: false
+- dataset: CTW1500-Detection
+  method: ESTextSpotter-Polygon
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2017 MLT, ICDAR 2013 and Total-Text. Single scale. ResNet-50, short side 1000, long side at most 1824, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 90.0
+  source: Table 1
+  checked: false
+- dataset: IC15-Detection
+  method: ESTextSpotter-Polygon
+  protocol_stated: 'Matching not stated. Extra data: Curved SynthText, ICDAR 2017 MLT, ICDAR 2013 and Total-Text. Single scale. ResNet-50, short side 1000, long side at most 1824, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 91.0
+  source: Table 1
+  checked: false
+notes: 'Read arXiv v1. The paper is on text spotting; the values are those of its detection table. Also reported and not recorded: the end-to-end results, the detection on MSRA-TD500, ReCTS, HUST-ART and ICDAR 2019 MLT, and the ablation on Total-Text with the pretrained model. The variant ESTextSpotter-Bezier has only end-to-end results.'

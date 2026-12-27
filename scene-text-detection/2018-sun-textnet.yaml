@@ -1,0 +1,38 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TextNet: Irregular Text Reading from Images with an End-to-End Trainable Network'
+  authors:
+  - Yipeng Sun
+  - Chengquan Zhang
+  - Zuming Huang
+  - Jiaming Liu
+  - Junyu Han
+  - Errui Ding
+  year: 2018
+  venue: Computer Vision – ACCV 2018
+  doi: 10.1007/978-3-030-20893-6_6
+  arxiv: '1812.09900'
+  coverage: partial
+method: TextNet
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'IoU 0.5. Extra data: VGG-Synth 800k. Test scale not stated. ResNet-50, backbone pretrained on ImageNet, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 87.37
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: VGG-Synth 800k. Test scale not stated. ResNet-50, backbone pretrained on ImageNet, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 63.53
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. The paper is about end-to-end text reading; only the detection columns of Tables 1 and 4 are recorded. Also reported and not recorded: the detection-only baseline, ICDAR 2013, and the end-to-end and word spotting results. The synthetic dataset that the paper calls VGG-Synth is cited to the paper on synthetic data for text localisation of Gupta and others.'

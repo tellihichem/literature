@@ -1,0 +1,44 @@
+schema: literature/1
+paper:
+  type: method
+  title: Edge Approximation Text Detector
+  authors:
+  - Chuang Yang
+  - Xu Han
+  - Tao Han
+  - Han Han
+  - Bingxuan Zhao
+  - Qi Wang
+  year: 2025
+  venue: IEEE Transactions on Circuits and Systems for Video Technology
+  doi: 10.1109/tcsvt.2025.3558634
+  arxiv: '2504.04001'
+method: EdgeText
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: Matching not stated. Extra data not stated. Test scale not stated. ResNet-50 backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: f1
+  value: 86.6
+  source: Table IV
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: Matching not stated. Extra data not stated. Test scale not stated. ResNet-50 backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: f1
+  value: 87.6
+  source: Table IV
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: Matching not stated. Extra data not stated. Test scale not stated. ResNet-50 backbone pretrained on ImageNet.
+  protocol_id: null
+  metric: f1
+  value: 85.6
+  source: Table IV
+  checked: false
+notes: 'Read arXiv v1. Also reported and not recorded: MSRA-TD500 and the ablations on Total-Text (Tables I to III). The paper names neither extra training data nor the size of the test images. Table I shows that the Total-Text value belongs to the curve function without the lower parameters, while the MSRA-TD500 value belongs to another setting; the setting for ICDAR2015 and CTW1500 is not printed.'

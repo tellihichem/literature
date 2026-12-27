@@ -1,0 +1,120 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'FAST: Faster Arbitrarily-Shaped Text Detector with Minimalist Kernel Representation'
+  authors:
+  - Zhe Chen
+  - Jiahao Wang
+  - Wenhai Wang
+  - Guo Chen
+  - Enze Xie
+  - Ping Luo
+  - Tong Lu
+  year: 2021
+  venue: null
+  doi: null
+  arxiv: '2111.02394'
+method: FAST
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/czczup/FAST
+weights: https://github.com/czczup/FAST
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  method: FAST-S-512
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-S backbone, short side 512.'
+  protocol_id: null
+  metric: f1
+  value: 84.9
+  source: Table IV
+  checked: false
+- dataset: Total-Text-Detection
+  method: FAST-B-512
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-B backbone, short side 512.'
+  protocol_id: null
+  metric: f1
+  value: 85.8
+  source: Table IV
+  checked: false
+- dataset: Total-Text-Detection
+  method: FAST-B-640
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-B backbone, short side 640.'
+  protocol_id: null
+  metric: f1
+  value: 86.4
+  source: Table IV
+  checked: false
+- dataset: Total-Text-Detection
+  method: FAST-B-800
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-B backbone, short side 800.'
+  protocol_id: null
+  metric: f1
+  value: 87.5
+  source: Table IV
+  checked: false
+- dataset: CTW1500-Detection
+  method: FAST-T-512
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-T backbone, short side 512.'
+  protocol_id: null
+  metric: f1
+  value: 81.5
+  source: Table V
+  checked: false
+- dataset: CTW1500-Detection
+  method: FAST-S-512
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-S backbone, short side 512.'
+  protocol_id: null
+  metric: f1
+  value: 82.0
+  source: Table V
+  checked: false
+- dataset: CTW1500-Detection
+  method: FAST-B-512
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-B backbone, short side 512.'
+  protocol_id: null
+  metric: f1
+  value: 82.9
+  source: Table V
+  checked: false
+- dataset: CTW1500-Detection
+  method: FAST-B-640
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-B backbone, short side 640.'
+  protocol_id: null
+  metric: f1
+  value: 84.2
+  source: Table V
+  checked: false
+- dataset: IC15-Detection
+  method: FAST-S-736
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-S backbone, short side 736.'
+  protocol_id: null
+  metric: f1
+  value: 82.9
+  source: Table VI
+  checked: false
+- dataset: IC15-Detection
+  method: FAST-B-736
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-B backbone, short side 736.'
+  protocol_id: null
+  metric: f1
+  value: 84.7
+  source: Table VI
+  checked: false
+- dataset: IC15-Detection
+  method: FAST-B-896
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-B backbone, short side 896.'
+  protocol_id: null
+  metric: f1
+  value: 86.3
+  source: Table VI
+  checked: false
+- dataset: IC15-Detection
+  method: FAST-B-1280
+  protocol_stated: 'Matching not stated. Extra data: ICDAR 2017 MLT. Single scale. TextNet-B backbone, short side 1280.'
+  protocol_id: null
+  metric: f1
+  value: 87.1
+  source: Table VI
+  checked: false
+notes: 'Read arXiv v2. The four best rows of each comparison table are recorded; FAST-T-448 on Total-Text and FAST-T-736 on ICDAR 2015 are left out, and so are the further input sizes of the efficiency table (Table VIII) and the ablation rows with a ResNet-18 backbone. Also reported and not recorded: MSRA-TD500, speed, parameters and FLOPs. The backbones come from an architecture search that trains on ICDAR 2017 MLT and validates on training images of ICDAR 2015 and Total-Text.'

@@ -1,0 +1,41 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'MSR: Multi-Scale Shape Regression for Scene Text Detection'
+  authors:
+  - Chuhui Xue
+  - Shijian Lu
+  - Wei Zhang
+  year: 2019
+  venue: International Joint Conference on Artificial Intelligence (IJCAI)
+  doi: 10.24963/ijcai.2019/139
+  arxiv: '1901.02596'
+method: MSR
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50.'
+  protocol_id: null
+  metric: f1
+  value: 81.5
+  source: Table 1
+  checked: false
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50.'
+  protocol_id: null
+  metric: f1
+  value: 79.0
+  source: Table 1
+  checked: false
+- dataset: IC15-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50, rotated boxes.'
+  protocol_id: null
+  metric: f1
+  value: 82.3
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v2. Also reported and not recorded: the results on MSRA-TD500 and the ablation on CTW1500. The size of the test images is not given.'

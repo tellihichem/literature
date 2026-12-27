@@ -1,0 +1,75 @@
+schema: literature/1
+paper:
+  type: method
+  title: A Single-Shot Arbitrarily-Shaped Text Detector based on Context Attended Multi-Task Learning
+  authors:
+  - Pengfei Wang
+  - Chengquan Zhang
+  - Fei Qi
+  - Zuming Huang
+  - Mengyi En
+  - Junyu Han
+  - Jingtuo Liu
+  - Errui Ding
+  - Guangming Shi
+  year: 2019
+  venue: ACM International Conference on Multimedia
+  doi: 10.1145/3343031.3350988
+  arxiv: '1908.05498'
+method: SAST
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: SAST
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Single scale. ResNet-50, backbone pretrained on ImageNet, long side 1536.'
+  protocol_id: null
+  metric: f1
+  value: 86.91
+  source: Table 6
+  checked: false
+- dataset: IC15-Detection
+  method: SAST MS
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Multi-scale test. ResNet-50, backbone pretrained on ImageNet, long sides 512, 768, 1536 and 2048.'
+  protocol_id: null
+  metric: f1
+  value: 87.44
+  source: Table 6
+  checked: false
+- dataset: Total-Text-Detection
+  method: SAST
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50, backbone pretrained on ImageNet, long side 512.'
+  protocol_id: null
+  metric: f1
+  value: 80.17
+  source: Table 5
+  checked: false
+  notes: The running text gives 78.08 for this result.
+- dataset: Total-Text-Detection
+  method: SAST MS
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Multi-scale test. ResNet-50, backbone pretrained on ImageNet, long sides 512, 768, 1536 and 2048.'
+  protocol_id: null
+  metric: f1
+  value: 80.21
+  source: Table 5
+  checked: false
+- dataset: CTW1500-Detection
+  method: SAST
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50, backbone pretrained on ImageNet, long side 512.'
+  protocol_id: null
+  metric: f1
+  value: 80.97
+  source: Table 4
+  checked: false
+- dataset: CTW1500-Detection
+  method: SAST MS
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Multi-scale test. ResNet-50, backbone pretrained on ImageNet, long sides 512, 768, 1536 and 2048.'
+  protocol_id: null
+  metric: f1
+  value: 81.45
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v1. For Total-Text at a single scale, Table 5 prints 80.17 and the running text 78.08; the table is recorded. The abstract rounds the single scale result on SCUT-CTW1500 to 81.0. Also reported and not recorded: ICDAR 2017 MLT and the ablation tables.'

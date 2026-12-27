@@ -1,0 +1,37 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Detecting Curve Text in the Wild: New Dataset and New Solution'
+  authors:
+  - Yuliang Liu
+  - Lianwen Jin
+  - Shuaitao Zhang
+  - Sheng Zhang
+  year: 2017
+  venue: null
+  doi: null
+  arxiv: '1712.02170'
+method: CTD
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/Yuliang-Liu/Curve-Text-Detector
+weights: null
+tysirai_model: null
+results:
+- dataset: CTW1500-Detection
+  method: CTD
+  protocol_stated: IoU 0.5. No extra data. Test scale not stated. Reduced ResNet-50, IoU between polygons.
+  protocol_id: null
+  metric: f1
+  value: 69.5
+  source: Table 2
+  checked: false
+- dataset: CTW1500-Detection
+  method: CTD + TLOC
+  protocol_stated: IoU 0.5. No extra data. Test scale not stated. Reduced ResNet-50, IoU between polygons.
+  protocol_id: null
+  metric: f1
+  value: 73.4
+  source: Table 2
+  checked: false
+notes: 'Read arXiv v1. The paper introduces the CTW1500 dataset together with the detector CTD, and only the two rows of its own method on the whole test set are recorded. Also reported and not recorded: the scores on the curve and the non-curve subset, the comparison of the suppression methods (Table 3), and the detectors of others that the authors implemented again or ran on the dataset (Seglink, SWT, CTPN, EAST, DMPNet, AdaBoost).'

@@ -1,0 +1,47 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'Mask TextSpotter: An End-to-End Trainable Neural Network for Spotting Text with Arbitrary Shapes'
+  authors:
+  - Pengyuan Lyu
+  - Minghui Liao
+  - Cong Yao
+  - Wenhao Wu
+  - Xiang Bai
+  year: 2018
+  venue: European Conference on Computer Vision (ECCV)
+  doi: 10.1007/978-3-030-01264-9_5
+  arxiv: '1807.02242'
+  coverage: partial
+method: Mask TextSpotter
+taxonomy:
+  task: scene-text-detection
+code: null
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: Mask TextSpotter
+  protocol_stated: 'Matching not stated. Extra data: SynthText, ICDAR2013, Total-Text and 1162 images for character detection. Single scale. ResNet-50 with FPN, short side 1000, with the recognition branch, evaluated on-line.'
+  protocol_id: null
+  metric: f1
+  value: 86.0
+  source: Table 3
+  checked: false
+- dataset: IC15-Detection
+  method: Mask TextSpotter (det only)
+  protocol_stated: 'Matching not stated. Extra data: SynthText, ICDAR2013, Total-Text and 1162 images for character detection. Single scale. ResNet-50 with FPN, short side 1000, detection only, evaluated on-line.'
+  protocol_id: null
+  metric: f1
+  value: 83.4
+  source: Table 3
+  checked: false
+- dataset: Total-Text-Detection
+  method: Mask TextSpotter
+  protocol_stated: 'Matching not stated. Extra data: SynthText, ICDAR2013, ICDAR2015 and 1162 images for character detection. Single scale. ResNet-50 with FPN, short side 1000, with the recognition branch.'
+  protocol_id: null
+  metric: f1
+  value: 61.3
+  source: Table 4
+  checked: false
+notes: 'Read arXiv v2. The paper is on text spotting; the values are those of its detection columns. Also reported and not recorded: the detection on ICDAR 2013, and the word spotting and end-to-end results. The text also gives a detection F-measure of 84% on ICDAR 2015 at the original scale of 720 x 1280, which is in no table.'

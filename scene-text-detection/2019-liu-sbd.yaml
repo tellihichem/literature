@@ -1,0 +1,30 @@
+schema: literature/1
+paper:
+  type: method
+  title: Omnidirectional Scene Text Detection with Sequential-free Box Discretization
+  authors:
+  - Yuliang Liu
+  - Sheng Zhang
+  - Lianwen Jin
+  - Lele Xie
+  - Yaqiang Wu
+  - Zhepeng Wang
+  year: 2019
+  venue: International Joint Conference on Artificial Intelligence (IJCAI)
+  doi: 10.24963/ijcai.2019/423
+  arxiv: '1906.02371'
+method: SBD
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/Yuliang-Liu/Box_Discretization_Network
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  protocol_stated: 'Matching not stated. Extra data: SynthText. Single scale. ResNet-50-FPN, scale 1200 and maximum size 1600, the paper writes synthetic data and cites Gupta et al. 2016.'
+  protocol_id: null
+  metric: f1
+  value: 86.5
+  source: Table 3
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: ICDAR 2017 MLT, MSRA-TD500, the ship detection dataset HRSC2016, the ablation on ICDAR 2015 without SBD or without rescoring, and a test with rotated training images. The table for ICDAR 2015 lists only results with one test scale and without recognition labels.'

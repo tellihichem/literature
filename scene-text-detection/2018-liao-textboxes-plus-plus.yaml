@@ -1,0 +1,36 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'TextBoxes++: A Single-Shot Oriented Scene Text Detector'
+  authors:
+  - Minghui Liao
+  - Baoguang Shi
+  - Xiang Bai
+  year: 2018
+  venue: IEEE Transactions on Image Processing
+  doi: 10.1109/tip.2018.2825107
+  arxiv: '1801.02765'
+method: TextBoxes++
+taxonomy:
+  task: scene-text-detection
+code: https://github.com/MhLiao/TextBoxes_plusplus
+weights: null
+tysirai_model: null
+results:
+- dataset: IC15-Detection
+  method: TextBoxes++
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Single scale. VGG-16, 1024 x 1024, quadrilaterals. Printed as 0.817.'
+  protocol_id: null
+  metric: f1
+  value: 81.7
+  source: Table III
+  checked: false
+- dataset: IC15-Detection
+  method: TextBoxes++ MS
+  protocol_stated: 'IoU 0.5. Extra data: SynthText. Multi-scale test. VGG-16, 384 x 384, 768 x 768, 1024 x 1024 and 1536 x 1536, quadrilaterals. Printed as 0.829.'
+  protocol_id: null
+  metric: f1
+  value: 82.9
+  source: Table III
+  checked: false
+notes: 'Read arXiv v3. Also reported and not recorded: the version with rotated rectangles and the scores at IoU 0.7 (Table II), the detection refined with the scores of a text recognizer on ICDAR 2015 (Table IX: 0.842 without and 0.848 with the strong lexicon), COCO-Text, ICDAR 2013, and the word spotting and end-to-end scores.'

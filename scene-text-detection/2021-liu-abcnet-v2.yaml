@@ -1,0 +1,46 @@
+schema: literature/1
+paper:
+  type: method
+  title: 'ABCNet v2: Adaptive Bezier-Curve Network for Real-time End-to-end Text Spotting'
+  authors:
+  - Yuliang Liu
+  - Chunhua Shen
+  - Lianwen Jin
+  - Tong He
+  - Peng Chen
+  - Chongyu Liu
+  - Hao Chen
+  year: 2021
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  doi: 10.1109/tpami.2021.3107437
+  arxiv: '2105.03620'
+  coverage: partial
+method: ABCNet v2
+taxonomy:
+  task: scene-text-detection
+code: https://git.io/AdelaiDet
+weights: https://git.io/AdelaiDet
+tysirai_model: null
+results:
+- dataset: Total-Text-Detection
+  protocol_stated: 'Matching not stated. Extra data: Bezier Curve Synthetic Dataset 150k and ICDAR-MLT. Test scale not stated. ResNet-50 with FPN, inference thresholds and test scale chosen by grid search, detection of the text spotting model.'
+  protocol_id: null
+  metric: f1
+  value: 87.0
+  source: Table 6
+  checked: false
+- dataset: CTW1500-Detection
+  protocol_stated: 'Matching not stated. Extra data: Bezier Curve Synthetic Dataset 150k and ICDAR-MLT. Test scale not stated. ResNet-50 with FPN, inference thresholds and test scale chosen by grid search, detection of the text spotting model.'
+  protocol_id: null
+  metric: f1
+  value: 84.7
+  source: Table 6
+  checked: false
+- dataset: IC15-Detection
+  protocol_stated: 'Matching not stated. Extra data: Bezier Curve Synthetic Dataset 150k and ICDAR-MLT. Test scale not stated. ResNet-50 with FPN, inference thresholds and test scale chosen by grid search, detection of the text spotting model.'
+  protocol_id: null
+  metric: f1
+  value: 88.1
+  source: Table 6
+  checked: false
+notes: 'Read arXiv v3. The paper is about text spotting; only the detection part (Table 6) is recorded. Also reported and not recorded: detection on MSRA-TD500 and ReCTS, the end-to-end results of Table 7, and the detection results of the quantized ResNet-18 models on Total-Text and CTW1500 in Table 9. The text gives 7K images for the ICDAR-MLT data and cites the 2019 edition of the challenge.'
